@@ -1,0 +1,278 @@
+{
+  "id": "sdAprobarEnviar1",
+  "name": "W-aprobar (Aprobar y enviar)",
+  "active": false,
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "sd/aprobar",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      },
+      "id": "68a184ab-0a12-4d82-a613-2b81962a73b8",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        300
+      ],
+      "webhookId": "d7d1cb89-04f4-4c9a-8460-cfc37ee9f28e"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// Validacion pura del pedido de la web. No envia nada ni guarda nada.\nconst entrada = $input.all()[0];\nconst body = entrada && entrada.json ? entrada.json.body : undefined;\n\nconst rechazar = (error) => [{ json: { ok: false, error, mensaje: '' } }];\nconst sinTildes = (s) => s.normalize('NFKD').replace(/\\p{M}/gu, '').toUpperCase();\n// DECE como sigla (tambien \"D.E.C.E.\"); no coincide con palabras como \"padece\" o \"decena\".\nconst mencionaDece = (s) => /(?<![A-Z])D\\.?E\\.?C\\.?E(?![A-Z])/.test(sinTildes(s));\nconst codigosEn = (s) => (s.match(/EST-\\d{3,}/gi) || []).map((c) => c.toUpperCase());\n// El nodo Telegram siempre usa un parse_mode: se usa HTML y se escapan estos tres\n// caracteres para que Telegram muestre el texto tal cual.\nconst escaparHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\n\nif (!body || typeof body !== 'object' || Array.isArray(body)) return rechazar('El cuerpo debe ser un objeto JSON');\n\nconst { code, recipient, reason, text, approved, approvedAt } = body;\n\nif (approved !== true) return rechazar('El mensaje no está aprobado por el docente');\nif (typeof code !== 'string' || !/^EST-\\d{3}$/.test(code)) return rechazar('Código de estudiante no válido');\nif (typeof text !== 'string') return rechazar('El texto es obligatorio');\nconst texto = text.trim();\nif (texto.length < 10 || texto.length > 1000) return rechazar('El texto debe tener entre 10 y 1000 caracteres');\nif (typeof approvedAt !== 'string' || Number.isNaN(Date.parse(approvedAt))) return rechazar('Fecha de aprobación no válida');\nif (typeof recipient !== 'string' || recipient.length > 200) return rechazar('Destinatario no válido (máximo 200 caracteres)');\nif (typeof reason !== 'string' || reason.length > 200) return rechazar('Motivo no válido (máximo 200 caracteres)');\nif (mencionaDece(recipient) || mencionaDece(reason) || mencionaDece(text.trim())) return rechazar('Los mensajes del DECE no se envían desde la app');\nif (!codigosEn(recipient).includes(code)) return rechazar('El destinatario no corresponde al código del estudiante');\nif (codigosEn(texto).some((c) => c !== code)) return rechazar('El texto menciona el código de otro estudiante');\n\nconst destinatario = recipient.replace(/\\s+/g, ' ').trim();\nconst mensaje = escaparHtml('NextLink · mensaje aprobado por el docente\\nPara: ' + destinatario + '\\n\\n' + texto);\n\nreturn [{ json: { ok: true, error: null, mensaje } }];"
+      },
+      "id": "1591d786-b7e4-47aa-87b4-5b4f349ba99b",
+      "name": "Validar",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "pedido-valido",
+              "leftValue": "={{ $json.ok }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "0d2cd4a4-735c-40c0-a221-15b0858a719c",
+      "name": "¿Pedido válido?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "sendMessage",
+        "chatId": "REEMPLAZAR_CHAT_ID",
+        "text": "={{ $json.mensaje }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "id": "68570ced-e2b0-45b4-8888-216b5281b851",
+      "name": "Enviar por Telegram",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        680,
+        200
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "telegram-confirmo",
+              "leftValue": "={{ Boolean($json.result && $json.result.message_id) }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "062e314b-9388-4449-ab28-d6bb503f77a6",
+      "name": "¿Telegram confirmó?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        920,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{ \"ok\": true, \"envio\": \"enviado\" }",
+        "options": {
+          "responseCode": 200
+        }
+      },
+      "id": "afc12ff0-8ca5-4e87-973d-59175d720f76",
+      "name": "Responder 200 enviado",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        1160,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{ \"ok\": false, \"error\": \"No se pudo enviar por Telegram\" }",
+        "options": {
+          "responseCode": 502
+        }
+      },
+      "id": "89360300-5fcf-4d7d-966e-5cc9f8334baa",
+      "name": "Responder 502 error Telegram",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        1160,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: false, error: $json.error }) }}",
+        "options": {
+          "responseCode": 400
+        }
+      },
+      "id": "789014b3-5d30-4d83-a43c-43bff0cda1b2",
+      "name": "Responder 400 inválido",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        680,
+        460
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## W-aprobar: botón «Aprobar y enviar»\n\n**Configuración**\n1. En el nodo **Enviar por Telegram**, elige la credencial de Telegram (tipo `telegramApi`).\n2. En ese nodo, reemplaza `REEMPLAZAR_CHAT_ID` por el ID del chat de demo.\n3. Publica el workflow.\n4. En la web, usa la **Production URL**: `/webhook/sd/aprobar`.\n\n**Aviso:** la URL es pública y no pide autenticación: cualquiera que la conozca puede enviar mensajes al chat configurado. Usa **solo un chat de demo**.\n\n**Respuestas:** 200 solo si Telegram devolvió `result.message_id`; 400 si el pedido no pasa la validación; 502 si Telegram falla.\n\nEl nodo de Telegram usa `parse_mode: HTML` (si se deja vacío, n8n usa Markdown). **Validar** escapa `& < >`. No cambies ese modo.\n\nNo se registra el envío en Data Tables: la base de datos del equipo aún no está decidida. n8n puede guardar el historial de ejecuciones según su configuración.",
+        "height": 500,
+        "width": 620
+      },
+      "id": "f30f4805-8ffd-4f1c-822a-30b85797f63f",
+      "name": "Nota de configuración",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Validar",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar": {
+      "main": [
+        [
+          {
+            "node": "¿Pedido válido?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Pedido válido?": {
+      "main": [
+        [
+          {
+            "node": "Enviar por Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Responder 400 inválido",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar por Telegram": {
+      "main": [
+        [
+          {
+            "node": "¿Telegram confirmó?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Responder 502 error Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Telegram confirmó?": {
+      "main": [
+        [
+          {
+            "node": "Responder 200 enviado",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Responder 502 error Telegram",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
