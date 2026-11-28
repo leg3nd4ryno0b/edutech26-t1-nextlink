@@ -1,0 +1,23 @@
+[
+  {
+    "id": "D-T-013998",
+    "code": "EST-100",
+    "recipient": "Estudiante EST-100",
+    "reason": "Entrega vence hoy",
+    "text": "Hola, EST-100. Te escribe tu docente de Matemática. La tarea con fecha límite del jueves 8 de enero aún no aparece como entregada. Todavía estás a tiempo: puedes entregarla hasta hoy, jueves 15 de enero. Si ya la entregaste, avísame para revisarlo. Si algo te está dificultando avanzar, cuéntame y buscamos juntos cómo apoyarte. Gracias."
+  },
+  {
+    "id": "D-T-013438",
+    "code": "EST-096",
+    "recipient": "Estudiante EST-096",
+    "reason": "Entrega en plazo (día 4 de 5)",
+    "text": "Hola, EST-096. Te escribe tu docente de Matemática. La tarea con fecha límite del viernes 9 de enero aún no aparece como entregada. Todavía estás a tiempo: puedes entregarla hasta el viernes 16 de enero. Si ya la entregaste, avísame para revisarlo. Si algo te está dificultando avanzar, cuéntame y buscamos juntos cómo apoyarte. Gracias."
+  },
+  {
+    "id": "D-T-012879",
+    "code": "EST-092",
+    "recipient": "Estudiante EST-092",
+    "reason": "Entrega en plazo (día 2 de 5)",
+    "text": "Hola, EST-092. Te escribe tu docente de Matemática. La tarea con fecha límite del martes 13 de enero aún no aparece como entregada. Todavía estás a tiempo: puedes entregarla hasta el martes 20 de enero. Si ya la entregaste, avísame para revisarlo. Si algo te está dificultando avanzar, cuéntame y buscamos juntos cómo apoyarte. Gracias."
+  }
+]

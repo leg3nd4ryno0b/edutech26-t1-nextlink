@@ -1,0 +1,4638 @@
+[
+  {
+    "code": "EST-015",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 4.58,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      4.5,
+      5.31,
+      3.94
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-015: promedio 4,58; parciales 4,50 → 5,31 → 3,94 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-015",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        4.5,
+        5.31,
+        3.94
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-086",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 4.72,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      5.39,
+      4.31,
+      4.45
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-086: promedio 4,72; parciales 5,39 → 4,31 → 4,45 (tendencia a la baja); 0 entregas en plazo; 1 vencida; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-012035",
+        "dueDate": "2025-12-19",
+        "day": 19,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-086",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        5.39,
+        4.31,
+        4.45
+      ],
+      "pendientes": 1,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-100",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 5.63,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "attention",
+    "reason": "Entrega vence hoy",
+    "day": 5,
+    "grades": [
+      4.99,
+      4.87,
+      7.04
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Una entrega vence hoy (día 5 de 5)",
+      "Promedio bajo 7 y entrega pendiente en plazo"
+    ],
+    "explanation": "EST-100: promedio 5,63; parciales 4,99 → 4,87 → 7,04 (tendencia al alza); 1 entrega en plazo (vence hoy); 0 vencidas; caso en Docente, día 5 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: el plazo vence hoy (día 5 de 5); dar seguimiento hoy.",
+    "pending": [
+      {
+        "id": "T-013998",
+        "dueDate": "2026-01-08",
+        "day": 5,
+        "daysLeft": 0,
+        "state": "en_plazo",
+        "dueToday": true
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-100",
+      "materia": "Matemática",
+      "motivo": "tarea_no_entregada",
+      "notas": [
+        4.99,
+        4.87,
+        7.04
+      ],
+      "pendientes": 1,
+      "dia_plazo": 5
+    }
+  },
+  {
+    "code": "EST-082",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 5.68,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      5.43,
+      6.72,
+      4.88
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-082: promedio 5,68; parciales 5,43 → 6,72 → 4,88 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-082",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        5.43,
+        6.72,
+        4.88
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-121",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 5.69,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      6.7,
+      4.67,
+      5.7
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-121: promedio 5,69; parciales 6,70 → 4,67 → 5,70 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-121",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.7,
+        4.67,
+        5.7
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-042",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 5.86,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      6.37,
+      5.91,
+      5.31
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-042: promedio 5,86; parciales 6,37 → 5,91 → 5,31 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-042",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.37,
+        5.91,
+        5.31
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-088",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 6.09,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      6.81,
+      6.35,
+      5.1
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-088: promedio 6,09; parciales 6,81 → 6,35 → 5,10 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-088",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.81,
+        6.35,
+        5.1
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-214",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.56,
+    "absences": 1,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      6.95,
+      6.28,
+      6.44
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-214: promedio 6,56; parciales 6,95 → 6,28 → 6,44 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-03"
+    ],
+    "aiView": {
+      "est": "EST-214",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.95,
+        6.28,
+        6.44
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-093",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 6.63,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "attention",
+    "reason": "Caso vencido en nivel Padre",
+    "day": 0,
+    "grades": [
+      5.54,
+      6.25,
+      8.09
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Caso en nivel Padre o superior con plazo vencido"
+    ],
+    "explanation": "EST-093: promedio 6,63; parciales 5,54 → 6,25 → 8,09 (tendencia al alza); 0 entregas en plazo; 1 vencida; caso en Padre con plazo vencido.",
+    "level": 3,
+    "levelName": "Padre",
+    "nextStep": "Plazo vencido en nivel Padre: el paso al DECE no es automático y requiere la decisión del docente.",
+    "pending": [
+      {
+        "id": "T-013014",
+        "dueDate": "2025-12-10",
+        "day": 26,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": null
+  },
+  {
+    "code": "EST-046",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 6.64,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      7.7,
+      5.9,
+      6.32
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-046: promedio 6,64; parciales 7,70 → 5,90 → 6,32 (tendencia a la baja); 0 entregas en plazo; 2 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-006434",
+        "dueDate": "2025-12-08",
+        "day": 28,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      },
+      {
+        "id": "T-006436",
+        "dueDate": "2025-12-22",
+        "day": 18,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-046",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.7,
+        5.9,
+        6.32
+      ],
+      "pendientes": 2,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-132",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.71,
+    "absences": 1,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      7.48,
+      7.19,
+      5.47
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-132: promedio 6,71; parciales 7,48 → 7,19 → 5,47 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [
+      "2025-11-14"
+    ],
+    "aiView": {
+      "est": "EST-132",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.48,
+        7.19,
+        5.47
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-051",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 6.77,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      7.57,
+      5.96,
+      6.77
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-051: promedio 6,77; parciales 7,57 → 5,96 → 6,77 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-051",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.57,
+        5.96,
+        6.77
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-212",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.79,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      7.23,
+      6.43,
+      6.7
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-212: promedio 6,79; parciales 7,23 → 6,43 → 6,70 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-212",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.23,
+        6.43,
+        6.7
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-208",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.8,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      6.62,
+      7.78,
+      6.01
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-208: promedio 6,80; parciales 6,62 → 7,78 → 6,01 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-208",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.62,
+        7.78,
+        6.01
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-083",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 6.99,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "attention",
+    "reason": "Promedio bajo 7 y a la baja",
+    "day": 4,
+    "grades": [
+      6.92,
+      8.18,
+      5.87
+    ],
+    "priority": "alta",
+    "reasons": [
+      "Promedio bajo 7 y tendencia a la baja"
+    ],
+    "explanation": "EST-083: promedio 6,99; parciales 6,92 → 8,18 → 5,87 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-083",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.92,
+        8.18,
+        5.87
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-099",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 2.71,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      2.79,
+      2.22,
+      3.11
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-099: promedio 2,71; parciales 2,79 → 2,22 → 3,11 (tendencia estable); 0 entregas en plazo; 1 vencida; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-013856",
+        "dueDate": "2025-12-22",
+        "day": 18,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-099",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        2.79,
+        2.22,
+        3.11
+      ],
+      "pendientes": 1,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-127",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 3.19,
+    "absences": 1,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      3.1,
+      3.44,
+      3.03
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-127: promedio 3,19; parciales 3,10 → 3,44 → 3,03 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [
+      "2025-11-07"
+    ],
+    "aiView": {
+      "est": "EST-127",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        3.1,
+        3.44,
+        3.03
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-089",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 4.53,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      4.04,
+      4.8,
+      4.75
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-089: promedio 4,53; parciales 4,04 → 4,80 → 4,75 (tendencia al alza); 0 entregas en plazo; 1 vencida; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-012455",
+        "dueDate": "2025-12-17",
+        "day": 21,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-089",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        4.04,
+        4.8,
+        4.75
+      ],
+      "pendientes": 1,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-178",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 4.98,
+    "absences": 1,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      4.47,
+      4.45,
+      6.03
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-178: promedio 4,98; parciales 4,47 → 4,45 → 6,03 (tendencia al alza); 0 entregas en plazo; 1 vencida; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-024917",
+        "dueDate": "2025-12-29",
+        "day": 13,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [
+      "2025-11-27"
+    ],
+    "aiView": {
+      "est": "EST-178",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        4.47,
+        4.45,
+        6.03
+      ],
+      "pendientes": 1,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-125",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 5.44,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      4.55,
+      5.77,
+      6
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-125: promedio 5,44; parciales 4,55 → 5,77 → 6,00 (tendencia al alza); 0 entregas en plazo; 2 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-017494",
+        "dueDate": "2025-12-10",
+        "day": 26,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      },
+      {
+        "id": "T-017496",
+        "dueDate": "2025-12-24",
+        "day": 16,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-125",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        4.55,
+        5.77,
+        6
+      ],
+      "pendientes": 2,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-163",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 5.48,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      5.61,
+      5.65,
+      5.17
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-163: promedio 5,48; parciales 5,61 → 5,65 → 5,17 (tendencia estable); 0 entregas en plazo; 1 vencida; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-022815",
+        "dueDate": "2025-12-17",
+        "day": 21,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-163",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        5.61,
+        5.65,
+        5.17
+      ],
+      "pendientes": 1,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-124",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 5.61,
+    "absences": 1,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      5.54,
+      5.1,
+      6.2
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-124: promedio 5,61; parciales 5,54 → 5,10 → 6,20 (tendencia al alza); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [
+      "2025-11-21"
+    ],
+    "aiView": {
+      "est": "EST-124",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        5.54,
+        5.1,
+        6.2
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-059",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 5.86,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      6.11,
+      5.09,
+      6.39
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-059: promedio 5,86; parciales 6,11 → 5,09 → 6,39 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-059",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.11,
+        5.09,
+        6.39
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-009",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 6.14,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      6.33,
+      5.59,
+      6.51
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-009: promedio 6,14; parciales 6,33 → 5,59 → 6,51 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-009",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.33,
+        5.59,
+        6.51
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-020",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 6.16,
+    "absences": 1,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      5.74,
+      5.88,
+      6.85
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-020: promedio 6,16; parciales 5,74 → 5,88 → 6,85 (tendencia al alza); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-06"
+    ],
+    "aiView": {
+      "est": "EST-020",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        5.74,
+        5.88,
+        6.85
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-058",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 6.29,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 0,
+    "grades": [
+      5.49,
+      6.36,
+      7.01
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-058: promedio 6,29; parciales 5,49 → 6,36 → 7,01 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-058",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        5.49,
+        6.36,
+        7.01
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-005",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 6.35,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      6.26,
+      6.3,
+      6.5
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-005: promedio 6,35; parciales 6,26 → 6,30 → 6,50 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-005",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.26,
+        6.3,
+        6.5
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-170",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.42,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 0,
+    "grades": [
+      6.23,
+      5.81,
+      7.22
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-170: promedio 6,42; parciales 6,23 → 5,81 → 7,22 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-170",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.23,
+        5.81,
+        7.22
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-161",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.43,
+    "absences": 2,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 0,
+    "grades": [
+      6.09,
+      5.88,
+      7.33
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-161: promedio 6,43; parciales 6,09 → 5,88 → 7,33 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-23",
+      "2025-12-18"
+    ],
+    "aiView": {
+      "est": "EST-161",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.09,
+        5.88,
+        7.33
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-209",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.7,
+    "absences": 1,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 0,
+    "grades": [
+      6.95,
+      5.53,
+      7.61
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-209: promedio 6,70; parciales 6,95 → 5,53 → 7,61 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-12-03"
+    ],
+    "aiView": {
+      "est": "EST-209",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.95,
+        5.53,
+        7.61
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-172",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.72,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      6.92,
+      6.8,
+      6.44
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-172: promedio 6,72; parciales 6,92 → 6,80 → 6,44 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-172",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.92,
+        6.8,
+        6.44
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-180",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.87,
+    "absences": 2,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      6.97,
+      6.72,
+      6.92
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-180: promedio 6,87; parciales 6,97 → 6,72 → 6,92 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-18",
+      "2025-11-06"
+    ],
+    "aiView": {
+      "est": "EST-180",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.97,
+        6.72,
+        6.92
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-122",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 6.95,
+    "absences": 2,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 0,
+    "grades": [
+      6.72,
+      6.41,
+      7.72
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-122: promedio 6,95; parciales 6,72 → 6,41 → 7,72 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-05",
+      "2025-10-03"
+    ],
+    "aiView": {
+      "est": "EST-122",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.72,
+        6.41,
+        7.72
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-002",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 6.96,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      6.45,
+      7.5,
+      6.93
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-002: promedio 6,96; parciales 6,45 → 7,50 → 6,93 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-002",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        6.45,
+        7.5,
+        6.93
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-016",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 6.99,
+    "absences": 1,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Promedio bajo 7",
+    "day": 4,
+    "grades": [
+      7.33,
+      6.75,
+      6.9
+    ],
+    "priority": "media",
+    "reasons": [
+      "Promedio bajo 7"
+    ],
+    "explanation": "EST-016: promedio 6,99; parciales 7,33 → 6,75 → 6,90 (tendencia estable); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-06"
+    ],
+    "aiView": {
+      "est": "EST-016",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.33,
+        6.75,
+        6.9
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-096",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 7.4,
+    "absences": 0,
+    "trend": "estable",
+    "status": "following",
+    "reason": "Entrega pendiente en plazo",
+    "day": 4,
+    "grades": [
+      6.87,
+      8.13,
+      7.19
+    ],
+    "priority": "media",
+    "reasons": [
+      "Entrega pendiente en plazo"
+    ],
+    "explanation": "EST-096: promedio 7,40; parciales 6,87 → 8,13 → 7,19 (tendencia estable); 1 entrega en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [
+      {
+        "id": "T-013438",
+        "dueDate": "2026-01-09",
+        "day": 4,
+        "daysLeft": 1,
+        "state": "en_plazo",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-096",
+      "materia": "Matemática",
+      "motivo": "tarea_no_entregada",
+      "notas": [
+        6.87,
+        8.13,
+        7.19
+      ],
+      "pendientes": 1,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-092",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 7.69,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Entrega pendiente en plazo",
+    "day": 2,
+    "grades": [
+      7.07,
+      7.79,
+      8.21
+    ],
+    "priority": "media",
+    "reasons": [
+      "Entrega pendiente en plazo"
+    ],
+    "explanation": "EST-092: promedio 7,69; parciales 7,07 → 7,79 → 8,21 (tendencia al alza); 1 entrega en plazo; 0 vencidas; caso en Docente, día 2 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 2 de 5).",
+    "pending": [
+      {
+        "id": "T-012879",
+        "dueDate": "2026-01-13",
+        "day": 2,
+        "daysLeft": 3,
+        "state": "en_plazo",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-092",
+      "materia": "Matemática",
+      "motivo": "tarea_no_entregada",
+      "notas": [
+        7.07,
+        7.79,
+        8.21
+      ],
+      "pendientes": 1,
+      "dia_plazo": 2
+    }
+  },
+  {
+    "code": "EST-177",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.28,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "following",
+    "reason": "Último parcial bajo 7",
+    "day": 4,
+    "grades": [
+      5.98,
+      9.01,
+      6.85
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Último parcial bajo 7"
+    ],
+    "explanation": "EST-177: promedio 7,28; parciales 5,98 → 9,01 → 6,85 (tendencia al alza); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-177",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        5.98,
+        9.01,
+        6.85
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-050",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 7.37,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 4,
+    "grades": [
+      7.71,
+      7.61,
+      6.78
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja",
+      "Último parcial bajo 7"
+    ],
+    "explanation": "EST-050: promedio 7,37; parciales 7,71 → 7,61 → 6,78 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-050",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.71,
+        7.61,
+        6.78
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-094",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 7.4,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 4,
+    "grades": [
+      7.59,
+      8.42,
+      6.2
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja",
+      "Último parcial bajo 7"
+    ],
+    "explanation": "EST-094: promedio 7,40; parciales 7,59 → 8,42 → 6,20 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-094",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.59,
+        8.42,
+        6.2
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-128",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.43,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 4,
+    "grades": [
+      8.27,
+      7.47,
+      6.55
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja",
+      "Último parcial bajo 7"
+    ],
+    "explanation": "EST-128: promedio 7,43; parciales 8,27 → 7,47 → 6,55 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-128",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        8.27,
+        7.47,
+        6.55
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-097",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 7.44,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.05,
+      6.73,
+      7.55
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-097: promedio 7,44; parciales 8,05 → 6,73 → 7,55 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-097",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.05,
+        6.73,
+        7.55
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-219",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.57,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 4,
+    "grades": [
+      7.68,
+      8.38,
+      6.65
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja",
+      "Último parcial bajo 7"
+    ],
+    "explanation": "EST-219: promedio 7,57; parciales 7,68 → 8,38 → 6,65 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; caso en Docente, día 4 de 5.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Nivel Docente: dar seguimiento dentro del plazo (día 4 de 5).",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-219",
+      "materia": "Matemática",
+      "motivo": "nota_baja",
+      "notas": [
+        7.68,
+        8.38,
+        6.65
+      ],
+      "pendientes": 0,
+      "dia_plazo": 4
+    }
+  },
+  {
+    "code": "EST-135",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.85,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.12,
+      7.83,
+      7.59
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-135: promedio 7,85; parciales 8,12 → 7,83 → 7,59 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-135",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.12,
+        7.83,
+        7.59
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-218",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.85,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.09,
+      7.88,
+      7.57
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-218: promedio 7,85; parciales 8,09 → 7,88 → 7,57 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-218",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.09,
+        7.88,
+        7.57
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-041",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 7.87,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.64,
+      7.42,
+      7.54
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-041: promedio 7,87; parciales 8,64 → 7,42 → 7,54 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-041",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.64,
+        7.42,
+        7.54
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-006",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 8.01,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.19,
+      8.41,
+      7.43
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-006: promedio 8,01; parciales 8,19 → 8,41 → 7,43 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-006",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.19,
+        8.41,
+        7.43
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-165",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.11,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.53,
+      8.27,
+      7.53
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-165: promedio 8,11; parciales 8,53 → 8,27 → 7,53 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-165",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.53,
+        8.27,
+        7.53
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-007",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 8.16,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.63,
+      8.77,
+      7.08
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-007: promedio 8,16; parciales 8,63 → 8,77 → 7,08 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-007",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.63,
+        8.77,
+        7.08
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-090",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 8.22,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.28,
+      9.1,
+      7.27
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-090: promedio 8,22; parciales 8,28 → 9,10 → 7,27 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-090",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.28,
+        9.1,
+        7.27
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-207",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.31,
+    "absences": 1,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.88,
+      8.15,
+      7.91
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-207: promedio 8,31; parciales 8,88 → 8,15 → 7,91 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-08"
+    ],
+    "aiView": {
+      "est": "EST-207",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.88,
+        8.15,
+        7.91
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-014",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 8.55,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.69,
+      9.04,
+      7.92
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-014: promedio 8,55; parciales 8,69 → 9,04 → 7,92 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-014",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.69,
+        9.04,
+        7.92
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-084",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 8.56,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      9.08,
+      8.29,
+      8.32
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-084: promedio 8,56; parciales 9,08 → 8,29 → 8,32 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-084",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        9.08,
+        8.29,
+        8.32
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-138",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.67,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      8.99,
+      8.55,
+      8.46
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-138: promedio 8,67; parciales 8,99 → 8,55 → 8,46 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-138",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.99,
+        8.55,
+        8.46
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-004",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 9.12,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      9.83,
+      9.49,
+      8.05
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-004: promedio 9,12; parciales 9,83 → 9,49 → 8,05 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-004",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        9.83,
+        9.49,
+        8.05
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-049",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 9.37,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      10,
+      9.11,
+      8.99
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-049: promedio 9,37; parciales 10,00 → 9,11 → 8,99 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-049",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        10,
+        9.11,
+        8.99
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-169",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 9.73,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      10,
+      10,
+      9.19
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-169: promedio 9,73; parciales 10,00 → 10,00 → 9,19 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-169",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        10,
+        10,
+        9.19
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-217",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 9.82,
+    "absences": 0,
+    "trend": "bajando",
+    "status": "following",
+    "reason": "Tendencia a la baja",
+    "day": 0,
+    "grades": [
+      10,
+      10,
+      9.45
+    ],
+    "priority": "baja",
+    "reasons": [
+      "Tendencia a la baja"
+    ],
+    "explanation": "EST-217: promedio 9,82; parciales 10,00 → 10,00 → 9,45 (tendencia a la baja); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-217",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        10,
+        10,
+        9.45
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-215",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.2,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      6.39,
+      6.96,
+      8.24
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-215: promedio 7,20; parciales 6,39 → 6,96 → 8,24 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-215",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.39,
+        6.96,
+        8.24
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-162",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.21,
+    "absences": 2,
+    "trend": "estable",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      7.34,
+      6.96,
+      7.34
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-162: promedio 7,21; parciales 7,34 → 6,96 → 7,34 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Informativo: entrega tardía por olvido ya recibida (nota máxima 7).",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-04",
+      "2025-12-11"
+    ],
+    "aiView": {
+      "est": "EST-162",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.34,
+        6.96,
+        7.34
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-001",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 7.25,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      6.64,
+      7.16,
+      7.96
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-001: promedio 7,25; parciales 6,64 → 7,16 → 7,96 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-001",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.64,
+        7.16,
+        7.96
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-013",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 7.26,
+    "absences": 0,
+    "trend": "estable",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      7.7,
+      6.81,
+      7.26
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-013: promedio 7,26; parciales 7,70 → 6,81 → 7,26 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-013",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.7,
+        6.81,
+        7.26
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-175",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.27,
+    "absences": 0,
+    "trend": "estable",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      6.89,
+      7.69,
+      7.24
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-175: promedio 7,27; parciales 6,89 → 7,69 → 7,24 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-175",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.89,
+        7.69,
+        7.24
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-052",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 7.34,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      6.58,
+      7.93,
+      7.51
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-052: promedio 7,34; parciales 6,58 → 7,93 → 7,51 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-052",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.58,
+        7.93,
+        7.51
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-171",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.45,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      6.76,
+      7.38,
+      8.21
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-171: promedio 7,45; parciales 6,76 → 7,38 → 8,21 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-171",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.76,
+        7.38,
+        8.21
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-206",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.46,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      6.52,
+      8.24,
+      7.61
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-206: promedio 7,46; parciales 6,52 → 8,24 → 7,61 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-206",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.52,
+        8.24,
+        7.61
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-129",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.51,
+    "absences": 1,
+    "trend": "estable",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      8.11,
+      6.69,
+      7.74
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-129: promedio 7,51; parciales 8,11 → 6,69 → 7,74 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-24"
+    ],
+    "aiView": {
+      "est": "EST-129",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.11,
+        6.69,
+        7.74
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-091",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 7.54,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      7.27,
+      6.94,
+      8.42
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-091: promedio 7,54; parciales 7,27 → 6,94 → 8,42 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-091",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.27,
+        6.94,
+        8.42
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-008",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 7.57,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "recovered",
+    "reason": "Volvió a 7 o más",
+    "day": 0,
+    "grades": [
+      6.07,
+      8.19,
+      8.46
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-008: promedio 7,57; parciales 6,07 → 8,19 → 8,46 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-008",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        6.07,
+        8.19,
+        8.46
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-202",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.2,
+    "absences": 3,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.02,
+      7.58,
+      7
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-202: promedio 7,20; parciales 7,02 → 7,58 → 7,00 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-24",
+      "2025-10-01",
+      "2025-11-12"
+    ],
+    "aiView": {
+      "est": "EST-202",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.02,
+        7.58,
+        7
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-057",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 7.48,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.14,
+      7.37,
+      7.92
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-057: promedio 7,48; parciales 7,14 → 7,37 → 7,92 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-057",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.14,
+        7.37,
+        7.92
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-081",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 7.51,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "1 entrega vencida",
+    "day": 0,
+    "grades": [
+      7.99,
+      6.66,
+      7.87
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-081: promedio 7,51; parciales 7,99 → 6,66 → 7,87 (tendencia estable); 0 entregas en plazo; 1 vencida; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: revisar con el estudiante las entregas vencidas.",
+    "pending": [
+      {
+        "id": "T-011334",
+        "dueDate": "2025-12-12",
+        "day": 24,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-081",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.99,
+        6.66,
+        7.87
+      ],
+      "pendientes": 1,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-126",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.55,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.19,
+      7.44,
+      8.03
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-126: promedio 7,55; parciales 7,19 → 7,44 → 8,03 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-126",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.19,
+        7.44,
+        8.03
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-130",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.58,
+    "absences": 1,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.04,
+      8.54,
+      7.16
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-130: promedio 7,58; parciales 7,04 → 8,54 → 7,16 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-12"
+    ],
+    "aiView": {
+      "est": "EST-130",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.04,
+        8.54,
+        7.16
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-048",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 7.62,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.59,
+      7.1,
+      8.18
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-048: promedio 7,62; parciales 7,59 → 7,10 → 8,18 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-048",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.59,
+        7.1,
+        8.18
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-137",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.66,
+    "absences": 2,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.31,
+      8.32,
+      7.36
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-137: promedio 7,66; parciales 7,31 → 8,32 → 7,36 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-11-28",
+      "2025-12-12"
+    ],
+    "aiView": {
+      "est": "EST-137",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.31,
+        8.32,
+        7.36
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-204",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.66,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.69,
+      7.11,
+      8.17
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-204: promedio 7,66; parciales 7,69 → 7,11 → 8,17 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-204",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.69,
+        7.11,
+        8.17
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-213",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.73,
+    "absences": 3,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.8,
+      7.23,
+      8.15
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-213: promedio 7,73; parciales 7,80 → 7,23 → 8,15 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-24",
+      "2025-11-12",
+      "2025-11-26"
+    ],
+    "aiView": {
+      "est": "EST-213",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.8,
+        7.23,
+        8.15
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-018",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 7.76,
+    "absences": 1,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.87,
+      7.7,
+      7.7
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-018: promedio 7,76; parciales 7,87 → 7,70 → 7,70 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-22"
+    ],
+    "aiView": {
+      "est": "EST-018",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.87,
+        7.7,
+        7.7
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-010",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 7.79,
+    "absences": 2,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.58,
+      7.51,
+      8.27
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-010: promedio 7,79; parciales 7,58 → 7,51 → 8,27 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-22",
+      "2025-12-01"
+    ],
+    "aiView": {
+      "est": "EST-010",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.58,
+        7.51,
+        8.27
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-017",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 7.8,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.18,
+      7.24,
+      7.99
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-017: promedio 7,80; parciales 8,18 → 7,24 → 7,99 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-017",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.18,
+        7.24,
+        7.99
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-203",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.84,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.97,
+      7.24,
+      8.32
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-203: promedio 7,84; parciales 7,97 → 7,24 → 8,32 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-203",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.97,
+        7.24,
+        8.32
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-168",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 7.89,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.48,
+      7.79,
+      8.41
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-168: promedio 7,89; parciales 7,48 → 7,79 → 8,41 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-168",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.48,
+        7.79,
+        8.41
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-047",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 7.93,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.93,
+      8.07,
+      7.79
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-047: promedio 7,93; parciales 7,93 → 8,07 → 7,79 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-047",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.93,
+        8.07,
+        7.79
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-087",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 7.93,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.21,
+      9.04,
+      7.53
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-087: promedio 7,93; parciales 7,21 → 9,04 → 7,53 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-087",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.21,
+        9.04,
+        7.53
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-054",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 8.01,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.31,
+      7.83,
+      8.9
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-054: promedio 8,01; parciales 7,31 → 7,83 → 8,90 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-054",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.31,
+        7.83,
+        8.9
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-176",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.02,
+    "absences": 2,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "1 entrega vencida",
+    "day": 0,
+    "grades": [
+      8.58,
+      7.38,
+      8.11
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-176: promedio 8,02; parciales 8,58 → 7,38 → 8,11 (tendencia estable); 0 entregas en plazo; 1 vencida; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: revisar con el estudiante las entregas vencidas.",
+    "pending": [
+      {
+        "id": "T-024636",
+        "dueDate": "2025-12-25",
+        "day": 15,
+        "daysLeft": 0,
+        "state": "vencido",
+        "dueToday": false
+      }
+    ],
+    "absenceDates": [
+      "2025-09-04",
+      "2025-10-02"
+    ],
+    "aiView": {
+      "est": "EST-176",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.58,
+        7.38,
+        8.11
+      ],
+      "pendientes": 1,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-179",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.08,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.49,
+      8.21,
+      8.55
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-179: promedio 8,08; parciales 7,49 → 8,21 → 8,55 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-179",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.49,
+        8.21,
+        8.55
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-131",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.11,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.07,
+      8.59,
+      7.67
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-131: promedio 8,11; parciales 8,07 → 8,59 → 7,67 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-131",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.07,
+        8.59,
+        7.67
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-164",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.16,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.42,
+      8.02,
+      8.03
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-164: promedio 8,16; parciales 8,42 → 8,02 → 8,03 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-164",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.42,
+        8.02,
+        8.03
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-098",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 8.18,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.36,
+      7.71,
+      8.48
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-098: promedio 8,18; parciales 8,36 → 7,71 → 8,48 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-098",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.36,
+        7.71,
+        8.48
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-216",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.23,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8,
+      8.97,
+      7.71
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-216: promedio 8,23; parciales 8,00 → 8,97 → 7,71 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-216",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8,
+        8.97,
+        7.71
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-134",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.25,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.16,
+      8.68,
+      7.9
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-134: promedio 8,25; parciales 8,16 → 8,68 → 7,90 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-134",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.16,
+        8.68,
+        7.9
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-011",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 8.27,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.08,
+      7.94,
+      8.78
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-011: promedio 8,27; parciales 8,08 → 7,94 → 8,78 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-011",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.08,
+        7.94,
+        8.78
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-167",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.29,
+    "absences": 1,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.91,
+      8.75,
+      8.22
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-167: promedio 8,29; parciales 7,91 → 8,75 → 8,22 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-09"
+    ],
+    "aiView": {
+      "est": "EST-167",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.91,
+        8.75,
+        8.22
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-012",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 8.32,
+    "absences": 1,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.16,
+      7.92,
+      8.87
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-012: promedio 8,32; parciales 8,16 → 7,92 → 8,87 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-13"
+    ],
+    "aiView": {
+      "est": "EST-012",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.16,
+        7.92,
+        8.87
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-123",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.35,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.42,
+      8,
+      8.64
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-123: promedio 8,35; parciales 8,42 → 8,00 → 8,64 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-123",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.42,
+        8,
+        8.64
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-133",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.38,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.48,
+      8.06,
+      8.61
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-133: promedio 8,38; parciales 8,48 → 8,06 → 8,61 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-133",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.48,
+        8.06,
+        8.61
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-173",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.45,
+    "absences": 1,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.34,
+      8.07,
+      8.95
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-173: promedio 8,45; parciales 8,34 → 8,07 → 8,95 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-04"
+    ],
+    "aiView": {
+      "est": "EST-173",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.34,
+        8.07,
+        8.95
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-043",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 8.48,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.62,
+      8.15,
+      8.68
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-043: promedio 8,48; parciales 8,62 → 8,15 → 8,68 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-043",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.62,
+        8.15,
+        8.68
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-136",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.52,
+    "absences": 2,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.72,
+      8.29,
+      8.55
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-136: promedio 8,52; parciales 8,72 → 8,29 → 8,55 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-09-05",
+      "2025-11-28"
+    ],
+    "aiView": {
+      "est": "EST-136",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.72,
+        8.29,
+        8.55
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-140",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.52,
+    "absences": 2,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.82,
+      8.13,
+      8.62
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-140: promedio 8,52; parciales 8,82 → 8,13 → 8,62 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-11-21",
+      "2025-12-05"
+    ],
+    "aiView": {
+      "est": "EST-140",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.82,
+        8.13,
+        8.62
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-166",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.52,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.32,
+      8.83,
+      8.41
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-166: promedio 8,52; parciales 8,32 → 8,83 → 8,41 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-166",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.32,
+        8.83,
+        8.41
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-201",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.6,
+    "absences": 1,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.64,
+      8.28,
+      8.87
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-201: promedio 8,60; parciales 8,64 → 8,28 → 8,87 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-08"
+    ],
+    "aiView": {
+      "est": "EST-201",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.64,
+        8.28,
+        8.87
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-139",
+    "group": "1.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.61,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.36,
+      8.14,
+      9.33
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-139: promedio 8,61; parciales 8,36 → 8,14 → 9,33 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-139",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.36,
+        8.14,
+        9.33
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-085",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 8.68,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.83,
+      9.1,
+      9.1
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-085: promedio 8,68; parciales 7,83 → 9,10 → 9,10 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-085",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.83,
+        9.1,
+        9.1
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-205",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 8.68,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      7.8,
+      8.8,
+      9.43
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-205: promedio 8,68; parciales 7,80 → 8,80 → 9,43 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-205",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        7.8,
+        8.8,
+        9.43
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-045",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 8.93,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.52,
+      9.89,
+      8.37
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-045: promedio 8,93; parciales 8,52 → 9,89 → 8,37 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-045",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.52,
+        9.89,
+        8.37
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-095",
+    "group": "10.º A",
+    "subject": "Matemática",
+    "grade": 8.94,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      9.1,
+      9.1,
+      8.61
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-095: promedio 8,94; parciales 9,10 → 9,10 → 8,61 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-095",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        9.1,
+        9.1,
+        8.61
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-044",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 9.05,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.53,
+      9.55,
+      9.06
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-044: promedio 9,05; parciales 8,53 → 9,55 → 9,06 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-044",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.53,
+        9.55,
+        9.06
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-003",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 9.17,
+    "absences": 1,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.47,
+      9.1,
+      9.94
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-003: promedio 9,17; parciales 8,47 → 9,10 → 9,94 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Informativo: entrega tardía por olvido ya recibida (nota máxima 7).",
+    "pending": [],
+    "absenceDates": [
+      "2025-12-01"
+    ],
+    "aiView": {
+      "est": "EST-003",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.47,
+        9.1,
+        9.94
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-060",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 9.44,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      8.82,
+      10,
+      9.49
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-060: promedio 9,44; parciales 8,82 → 10,00 → 9,49 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-060",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        8.82,
+        10,
+        9.49
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-053",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 9.52,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      10,
+      8.55,
+      10
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-053: promedio 9,52; parciales 10,00 → 8,55 → 10,00 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-053",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        10,
+        8.55,
+        10
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-174",
+    "group": "2.º BGU A",
+    "subject": "Matemática",
+    "grade": 9.66,
+    "absences": 1,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      9.77,
+      9.87,
+      9.35
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-174: promedio 9,66; parciales 9,77 → 9,87 → 9,35 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-23"
+    ],
+    "aiView": {
+      "est": "EST-174",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        9.77,
+        9.87,
+        9.35
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-211",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 9.74,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      9.21,
+      10,
+      10
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-211: promedio 9,74; parciales 9,21 → 10,00 → 10,00 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-211",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        9.21,
+        10,
+        10
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-019",
+    "group": "8.º A",
+    "subject": "Matemática",
+    "grade": 9.76,
+    "absences": 0,
+    "trend": "mejorando",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      9.29,
+      10,
+      10
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-019: promedio 9,76; parciales 9,29 → 10,00 → 10,00 (tendencia al alza); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-019",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        9.29,
+        10,
+        10
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-210",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 9.98,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      9.95,
+      10,
+      10
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-210: promedio 9,98; parciales 9,95 → 10,00 → 10,00 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-210",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        9.95,
+        10,
+        10
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-055",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 10,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      10,
+      10,
+      10
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-055: promedio 10,00; parciales 10,00 → 10,00 → 10,00 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-055",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        10,
+        10,
+        10
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-056",
+    "group": "9.º A",
+    "subject": "Matemática",
+    "grade": 10,
+    "absences": 0,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      10,
+      10,
+      10
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-056: promedio 10,00; parciales 10,00 → 10,00 → 10,00 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [],
+    "aiView": {
+      "est": "EST-056",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        10,
+        10,
+        10
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  },
+  {
+    "code": "EST-220",
+    "group": "3.º BGU A",
+    "subject": "Matemática",
+    "grade": 10,
+    "absences": 1,
+    "trend": "estable",
+    "status": "ok",
+    "reason": "Sin alertas",
+    "day": 0,
+    "grades": [
+      10,
+      10,
+      10
+    ],
+    "priority": null,
+    "reasons": [],
+    "explanation": "EST-220: promedio 10,00; parciales 10,00 → 10,00 → 10,00 (tendencia estable); 0 entregas en plazo; 0 vencidas; sin caso abierto.",
+    "level": 0,
+    "levelName": "Docente",
+    "nextStep": "Sin caso abierto: seguimiento habitual.",
+    "pending": [],
+    "absenceDates": [
+      "2025-10-22"
+    ],
+    "aiView": {
+      "est": "EST-220",
+      "materia": "Matemática",
+      "motivo": "sin_caso",
+      "notas": [
+        10,
+        10,
+        10
+      ],
+      "pendientes": 0,
+      "dia_plazo": 0
+    }
+  }
+]
