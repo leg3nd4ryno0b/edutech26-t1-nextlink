@@ -30,18 +30,25 @@ Notas sobre la región y el plan:
 | --- | --- |
 | `AllowAzureServices` (0.0.0.0) | Servicios de Azure, incluida Cloud Shell |
 | `CloudShell` | IP de la sesión de Cloud Shell usada en la carga inicial |
+| `n8nCloud` (0.0.0.0–255.255.255.255) | n8n Cloud, que no tiene IP de salida fija |
 
-Para conectarte desde tu computadora, agrega tu IP en **Portal → servidor SQL → Redes**. Para n8n Cloud, agrega las IP de salida de n8n Cloud que publica la documentación de n8n. Usa el rango completo `0.0.0.0–255.255.255.255` solo de forma temporal, y solo con estos datos sintéticos.
+> ⚠️ **La regla `n8nCloud` abre el servidor a cualquier IP.** La protección queda en el usuario con permisos mínimos, la contraseña y TLS. Se acepta solo porque la base tiene **datos sintéticos**. Con datos reales hay que quitarla y usar un proxy con IP fija o un backend propio.
+
+Para conectarte desde tu computadora con VS Code o SSMS, ya no necesitas agregar tu IP mientras exista `n8nCloud`. Si se elimina esa regla, agrégala en **Portal → servidor SQL → Seguridad → Redes**.
 
 ## Conectar n8n
 
-1. Habilita la autenticación SQL. El servidor se creó solo con Microsoft Entra:
+**Estado (28‑nov‑2026): ✅ conectado.** La credencial **Azure SQL NextLink** de n8n Cloud prueba la conexión correctamente, y `EXEC api.Panel` devuelve los datos de DOC‑01.
+
+Pasos que se hicieron, por si hay que repetirlos:
+
+1. **Autenticación SQL activada.** El servidor se creó solo con Microsoft Entra. En **Portal → servidor SQL → Configuración → Microsoft Entra ID**, se desmarcó *"Admitir solo la autenticación de Microsoft Entra"*. Equivale a:
 
    ```bash
    az sql server ad-only-auth disable -g rg-nextlink -n nextlink-francecentral-29921
    ```
 
-2. Crea el usuario del backend. Elige tú la contraseña:
+2. **Usuario del backend creado.** Se creó desde **Portal → base de datos → Editor de consultas**, con sesión de Entra. La contraseña no está en el repo:
 
    ```sql
    CREATE USER n8n_backend WITH PASSWORD = '<contraseña fuerte>';
@@ -51,14 +58,39 @@ Para conectarte desde tu computadora, agrega tu IP en **Portal → servidor SQL 
 
    Con estos roles, el usuario solo puede ejecutar los procedimientos `api.*`. No puede leer las tablas directamente.
 
-3. En n8n, crea la credencial **Microsoft SQL**:
+3. **Credencial Microsoft SQL en n8n**, llamada *Azure SQL NextLink*:
    - Server: `nextlink-francecentral-29921.database.windows.net`
    - Database: `NextLinkSeguimiento`
    - User: `n8n_backend`
    - Port: `1433`
    - TLS: activado
+   - Ignore SSL Issues: desactivado
 
-4. Llama a los procedimientos desde el nodo **Microsoft SQL → Execute Query**. Por ejemplo: `EXEC api.Panel ...`. Los parámetros de cada uno están en `03_backend.sql`.
+   Si la base está en pausa automática, la primera conexión puede tardar hasta un minuto. Usa timeouts de 30.000 ms.
+
+### Leer el panel desde n8n
+
+Usa el nodo **Microsoft SQL → Execute Query**:
+
+```sql
+EXEC api.Panel @Docente = 'DOC-01', @Hoy = '2025-11-10';
+```
+
+`api.Panel` devuelve **dos tablas**: los grupos del docente y sus casos. n8n las junta en una sola lista. En la vista *Table*, las filas de casos se ven con `undefined` en las columnas de grupos; en la vista *JSON* se ven completas. Para separarlas, agrega un nodo **Code** (*Run Once for All Items*):
+
+```javascript
+const filas = $input.all().map(i => i.json);
+return [{
+  json: {
+    grupos: filas.filter(f => f.CasoId === undefined),
+    casos:  filas.filter(f => f.CasoId !== undefined),
+  }
+}];
+```
+
+Con los datos de la demo, el resultado tiene 6 grupos y 3 casos.
+
+**Pendiente:** convertir esta prueba en el webhook del panel. `@Docente` debe salir del token validado de `W-login`, **nunca** de un valor que mande el navegador. El workflow se exportará sin credenciales a `n8n/W-panel.json`. Los parámetros de los demás procedimientos están en `03_backend.sql`.
 
 ## Scripts
 
