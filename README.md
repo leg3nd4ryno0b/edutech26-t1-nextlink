@@ -46,7 +46,8 @@ Resumen de las entrevistas: [`docs/entrevistas/resumen.md`](docs/entrevistas/res
 > - ✅ **En este repo** (`npm test`, 70 pruebas): reglas de detección, generador de datos sintéticos, base de conocimiento y buscador, lógica del panel (`src/panel.mjs`) y workflow de aprobación (`n8n/W-aprobar.json`).
 > - ✅ **En n8n Cloud:** inicio de sesión del docente (`W-login`, contraseña con hash PBKDF2 y token de 8 h) y agente del docente (`W-agente-web`), que valida el token antes de responder. _Pendiente exportarlos a `n8n/`._
 > - ✅ **Web del docente:** repositorio aparte conectado a Lovable ([eight-academy-student-studio](https://github.com/Cristopher5917K/eight-academy-student-studio)), con pantalla de acceso y chat conectados a n8n.
-> - 🛠️ **En construcción:** base académica en SQL Server en la nube (procedimientos por docente), las pantallas de la web con datos reales y el MCP.
+> - ✅ **Base académica en Azure SQL Database** (`NextLinkSeguimiento`): modelo, datos sintéticos, procedimientos por docente y los 3 casos de la demo. Conexión y scripts en [`sqlserver/`](sqlserver/README.md).
+> - 🛠️ **En construcción:** conexión de n8n a la base, las pantallas de la web con datos reales y el MCP.
 > - 📁 `supabase/` es una **propuesta alternativa** (PostgreSQL con permisos por docente). La base elegida es SQL Server.
 
 Un **agente de IA para el docente**, construido en **n8n**, que responderá con los datos de sus cursos y conocerá las reglas del colegio.

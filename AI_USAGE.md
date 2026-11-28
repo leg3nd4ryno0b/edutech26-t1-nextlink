@@ -35,6 +35,7 @@
 | `PRIOR_WORK.md`, `AI_USAGE.md`, `.env.example`, `package.json`, `LICENSE`, `.gitignore`, `.gitattributes` | Borrador (Claude) | _pendiente_ | — |
 | `src/panel.mjs`, `src/build-panel.mjs`, `src/panel.test.mjs`, `data/panel/*` | Código y datos generados (Claude) | _pendiente_ | — |
 | `n8n/W-aprobar.json`, `src/w-aprobar.test.mjs` | Workflow y pruebas (Claude) | _pendiente_ | — |
+| `sqlserver/README.md`, adaptación de los scripts a Azure SQL | Guía y despliegue en Azure (Claude) | _pendiente_ | — |
 | `supabase/*` (propuesta alternativa, no usada) | SQL, generador y guía (Claude) | _pendiente_ | El equipo eligió SQL Server |
 | Web del docente: login y chat (repo `eight-academy-student-studio`) | Interfaz generada con Lovable; login y chat con Claude | _pendiente_ | — |
 | Workflows `W-login`, `W-agente-web` (n8n Cloud) | _completar por quien los hizo_ | _pendiente_ | — |
