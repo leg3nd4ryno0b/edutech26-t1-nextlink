@@ -1,0 +1,707 @@
+est,materia,fecha
+EST-001,Ciencias Naturales,2025-09-10
+EST-001,Lengua y Literatura,2025-10-14
+EST-001,Estudios Sociales,2025-10-23
+EST-002,Ciencias Naturales,2025-09-03
+EST-002,Ciencias Naturales,2025-09-24
+EST-002,Inglés,2025-11-07
+EST-002,Estudios Sociales,2025-11-20
+EST-002,Lengua y Literatura,2025-12-02
+EST-003,Ciencias Naturales,2025-09-17
+EST-003,Ciencias Naturales,2025-11-05
+EST-003,Matemática,2025-12-01
+EST-003,Inglés,2025-12-05
+EST-004,Ciencias Naturales,2025-09-10
+EST-005,Lengua y Literatura,2025-09-09
+EST-005,Inglés,2025-09-26
+EST-005,Estudios Sociales,2025-11-20
+EST-005,Ciencias Naturales,2025-12-10
+EST-007,Ciencias Naturales,2025-10-15
+EST-007,Inglés,2025-12-12
+EST-009,Lengua y Literatura,2025-10-07
+EST-010,Matemática,2025-09-22
+EST-010,Inglés,2025-09-26
+EST-010,Estudios Sociales,2025-10-30
+EST-010,Inglés,2025-11-21
+EST-010,Matemática,2025-12-01
+EST-010,Estudios Sociales,2025-12-18
+EST-012,Ciencias Naturales,2025-09-17
+EST-012,Matemática,2025-10-13
+EST-012,Estudios Sociales,2025-11-20
+EST-012,Ciencias Naturales,2025-12-03
+EST-012,Inglés,2025-12-12
+EST-013,Estudios Sociales,2025-09-04
+EST-014,Inglés,2025-10-17
+EST-016,Inglés,2025-09-12
+EST-016,Matemática,2025-10-06
+EST-016,Inglés,2025-11-14
+EST-016,Estudios Sociales,2025-12-11
+EST-018,Estudios Sociales,2025-09-04
+EST-018,Matemática,2025-09-22
+EST-018,Estudios Sociales,2025-10-23
+EST-018,Ciencias Naturales,2025-11-26
+EST-018,Lengua y Literatura,2025-12-09
+EST-020,Estudios Sociales,2025-09-11
+EST-020,Matemática,2025-10-06
+EST-020,Ciencias Naturales,2025-10-08
+EST-020,Lengua y Literatura,2025-10-28
+EST-020,Inglés,2025-12-19
+EST-021,Ciencias Naturales,2025-09-03
+EST-021,Ciencias Naturales,2025-11-26
+EST-021,Estudios Sociales,2025-12-04
+EST-021,Estudios Sociales,2025-12-18
+EST-022,Estudios Sociales,2025-09-11
+EST-022,Ciencias Naturales,2025-11-26
+EST-023,Lengua y Literatura,2025-09-16
+EST-023,Inglés,2025-11-14
+EST-023,Ciencias Naturales,2025-12-17
+EST-024,Estudios Sociales,2025-09-04
+EST-025,Ciencias Naturales,2025-09-17
+EST-025,Matemática,2025-09-22
+EST-025,Inglés,2025-10-03
+EST-025,Inglés,2025-10-24
+EST-025,Lengua y Literatura,2025-11-11
+EST-025,Inglés,2025-11-14
+EST-026,Matemática,2025-09-29
+EST-026,Lengua y Literatura,2025-12-09
+EST-028,Inglés,2025-12-05
+EST-029,Matemática,2025-09-08
+EST-029,Lengua y Literatura,2025-09-30
+EST-029,Estudios Sociales,2025-10-09
+EST-029,Matemática,2025-10-20
+EST-029,Ciencias Naturales,2025-10-22
+EST-029,Lengua y Literatura,2025-11-25
+EST-029,Ciencias Naturales,2025-12-03
+EST-029,Matemática,2025-12-15
+EST-029,Ciencias Naturales,2025-12-17
+EST-030,Inglés,2025-09-05
+EST-030,Ciencias Naturales,2025-10-01
+EST-030,Inglés,2025-12-19
+EST-033,Inglés,2025-11-21
+EST-033,Matemática,2025-12-08
+EST-034,Lengua y Literatura,2025-10-28
+EST-036,Ciencias Naturales,2025-09-03
+EST-036,Inglés,2025-10-17
+EST-036,Matemática,2025-10-20
+EST-036,Lengua y Literatura,2025-10-28
+EST-036,Ciencias Naturales,2025-11-19
+EST-037,Lengua y Literatura,2025-09-02
+EST-037,Estudios Sociales,2025-09-11
+EST-037,Lengua y Literatura,2025-09-16
+EST-037,Lengua y Literatura,2025-09-23
+EST-037,Estudios Sociales,2025-10-16
+EST-037,Ciencias Naturales,2025-10-22
+EST-037,Ciencias Naturales,2025-12-10
+EST-038,Ciencias Naturales,2025-10-15
+EST-039,Ciencias Naturales,2025-11-26
+EST-040,Matemática,2025-09-01
+EST-040,Inglés,2025-09-26
+EST-040,Matemática,2025-10-06
+EST-040,Ciencias Naturales,2025-10-29
+EST-040,Estudios Sociales,2025-11-20
+EST-041,Lengua y Literatura,2025-09-08
+EST-041,Inglés,2025-09-18
+EST-041,Lengua y Literatura,2025-09-22
+EST-041,Ciencias Naturales,2025-11-18
+EST-041,Inglés,2025-11-20
+EST-041,Lengua y Literatura,2025-11-24
+EST-042,Estudios Sociales,2025-10-08
+EST-042,Lengua y Literatura,2025-10-27
+EST-042,Ciencias Naturales,2025-10-28
+EST-042,Inglés,2025-11-20
+EST-042,Estudios Sociales,2025-12-03
+EST-044,Lengua y Literatura,2025-09-01
+EST-044,Ciencias Naturales,2025-09-16
+EST-045,Inglés,2025-10-23
+EST-045,Inglés,2025-11-27
+EST-046,Ciencias Naturales,2025-09-16
+EST-046,Inglés,2025-11-13
+EST-046,Educación Física,2025-11-21
+EST-046,Inglés,2025-11-27
+EST-046,Lengua y Literatura,2025-12-15
+EST-047,Educación Física,2025-09-05
+EST-047,Inglés,2025-09-25
+EST-047,Estudios Sociales,2025-10-08
+EST-047,Educación Física,2025-10-24
+EST-047,Inglés,2025-11-06
+EST-047,Educación Física,2025-12-19
+EST-048,Estudios Sociales,2025-09-03
+EST-048,Inglés,2025-10-02
+EST-048,Inglés,2025-10-16
+EST-048,Inglés,2025-11-06
+EST-049,Estudios Sociales,2025-09-03
+EST-051,Estudios Sociales,2025-09-17
+EST-051,Educación Física,2025-10-03
+EST-051,Estudios Sociales,2025-10-08
+EST-051,Educación Física,2025-10-17
+EST-051,Educación Física,2025-10-24
+EST-052,Inglés,2025-09-18
+EST-052,Educación Física,2025-11-14
+EST-052,Educación Física,2025-12-19
+EST-053,Educación Física,2025-10-31
+EST-053,Inglés,2025-11-20
+EST-053,Ciencias Naturales,2025-11-25
+EST-054,Inglés,2025-09-04
+EST-054,Educación Física,2025-09-05
+EST-054,Estudios Sociales,2025-09-10
+EST-054,Inglés,2025-09-25
+EST-054,Lengua y Literatura,2025-10-20
+EST-056,Lengua y Literatura,2025-09-01
+EST-056,Estudios Sociales,2025-09-17
+EST-056,Estudios Sociales,2025-11-05
+EST-056,Educación Física,2025-11-07
+EST-056,Ciencias Naturales,2025-12-09
+EST-056,Inglés,2025-12-11
+EST-056,Lengua y Literatura,2025-12-15
+EST-057,Inglés,2025-10-09
+EST-058,Inglés,2025-10-23
+EST-058,Lengua y Literatura,2025-10-27
+EST-058,Ciencias Naturales,2025-10-28
+EST-059,Ciencias Naturales,2025-10-28
+EST-059,Estudios Sociales,2025-10-29
+EST-059,Inglés,2025-11-13
+EST-059,Inglés,2025-12-11
+EST-060,Inglés,2025-09-11
+EST-060,Estudios Sociales,2025-09-17
+EST-060,Inglés,2025-09-25
+EST-060,Inglés,2025-10-02
+EST-060,Educación Física,2025-10-03
+EST-060,Lengua y Literatura,2025-11-10
+EST-060,Ciencias Naturales,2025-12-02
+EST-060,Lengua y Literatura,2025-12-15
+EST-061,Educación Física,2025-11-14
+EST-061,Inglés,2025-12-18
+EST-062,Estudios Sociales,2025-09-17
+EST-062,Lengua y Literatura,2025-09-29
+EST-062,Ciencias Naturales,2025-10-07
+EST-062,Inglés,2025-11-20
+EST-062,Inglés,2025-11-27
+EST-062,Educación Física,2025-12-05
+EST-063,Ciencias Naturales,2025-11-11
+EST-063,Inglés,2025-12-18
+EST-064,Ciencias Naturales,2025-09-02
+EST-064,Estudios Sociales,2025-09-03
+EST-064,Inglés,2025-09-04
+EST-064,Educación Física,2025-09-12
+EST-064,Educación Física,2025-09-19
+EST-064,Lengua y Literatura,2025-10-13
+EST-064,Ciencias Naturales,2025-10-14
+EST-064,Educación Física,2025-11-14
+EST-064,Ciencias Naturales,2025-12-09
+EST-066,Estudios Sociales,2025-09-17
+EST-066,Ciencias Naturales,2025-09-30
+EST-066,Ciencias Naturales,2025-10-07
+EST-066,Ciencias Naturales,2025-10-14
+EST-066,Educación Física,2025-10-31
+EST-066,Educación Física,2025-11-07
+EST-066,Estudios Sociales,2025-11-12
+EST-066,Educación Física,2025-11-21
+EST-066,Educación Física,2025-12-05
+EST-068,Lengua y Literatura,2025-10-13
+EST-068,Lengua y Literatura,2025-12-15
+EST-069,Estudios Sociales,2025-09-24
+EST-069,Lengua y Literatura,2025-09-29
+EST-069,Inglés,2025-12-04
+EST-070,Inglés,2025-11-06
+EST-071,Ciencias Naturales,2025-09-16
+EST-071,Ciencias Naturales,2025-11-11
+EST-071,Estudios Sociales,2025-12-17
+EST-072,Educación Física,2025-09-26
+EST-073,Inglés,2025-09-04
+EST-073,Educación Física,2025-10-17
+EST-073,Inglés,2025-11-13
+EST-074,Estudios Sociales,2025-09-17
+EST-074,Estudios Sociales,2025-10-29
+EST-074,Lengua y Literatura,2025-11-24
+EST-074,Educación Física,2025-12-05
+EST-075,Estudios Sociales,2025-10-08
+EST-077,Lengua y Literatura,2025-10-27
+EST-078,Educación Física,2025-09-12
+EST-078,Estudios Sociales,2025-10-01
+EST-078,Inglés,2025-11-20
+EST-078,Inglés,2025-12-04
+EST-081,Educación Cultural y Artística,2025-12-05
+EST-081,Ciencias Naturales,2025-12-15
+EST-082,Ciencias Naturales,2025-09-01
+EST-082,Educación Cultural y Artística,2025-09-05
+EST-082,Estudios Sociales,2025-09-09
+EST-082,Educación Física,2025-09-11
+EST-082,Educación Cultural y Artística,2025-10-03
+EST-082,Estudios Sociales,2025-10-07
+EST-082,Educación Cultural y Artística,2025-10-17
+EST-082,Ciencias Naturales,2025-10-27
+EST-082,Inglés,2025-10-29
+EST-082,Inglés,2025-11-05
+EST-083,Inglés,2025-09-24
+EST-083,Inglés,2025-10-15
+EST-084,Inglés,2025-10-29
+EST-084,Educación Cultural y Artística,2025-11-07
+EST-085,Ciencias Naturales,2025-09-08
+EST-085,Estudios Sociales,2025-11-11
+EST-085,Estudios Sociales,2025-11-18
+EST-086,Inglés,2025-12-03
+EST-087,Estudios Sociales,2025-09-02
+EST-087,Inglés,2025-09-03
+EST-087,Educación Física,2025-09-25
+EST-087,Ciencias Naturales,2025-10-06
+EST-087,Inglés,2025-10-29
+EST-087,Estudios Sociales,2025-11-11
+EST-087,Ciencias Naturales,2025-12-08
+EST-088,Inglés,2025-09-03
+EST-088,Inglés,2025-09-17
+EST-088,Estudios Sociales,2025-10-07
+EST-088,Educación Física,2025-10-16
+EST-088,Educación Cultural y Artística,2025-10-17
+EST-088,Educación Cultural y Artística,2025-10-24
+EST-088,Estudios Sociales,2025-10-28
+EST-088,Inglés,2025-10-29
+EST-088,Estudios Sociales,2025-11-11
+EST-088,Inglés,2025-11-12
+EST-088,Educación Física,2025-11-13
+EST-088,Educación Física,2025-12-18
+EST-089,Educación Cultural y Artística,2025-09-19
+EST-089,Inglés,2025-09-24
+EST-089,Inglés,2025-10-22
+EST-089,Inglés,2025-11-05
+EST-089,Educación Cultural y Artística,2025-11-07
+EST-089,Estudios Sociales,2025-11-25
+EST-089,Inglés,2025-12-17
+EST-091,Educación Física,2025-09-11
+EST-091,Educación Cultural y Artística,2025-11-28
+EST-092,Educación Física,2025-09-11
+EST-093,Ciencias Naturales,2025-09-01
+EST-093,Estudios Sociales,2025-09-02
+EST-093,Inglés,2025-09-03
+EST-093,Ciencias Naturales,2025-09-29
+EST-093,Inglés,2025-10-08
+EST-093,Ciencias Naturales,2025-10-27
+EST-093,Educación Física,2025-11-06
+EST-093,Educación Cultural y Artística,2025-11-14
+EST-093,Estudios Sociales,2025-12-16
+EST-094,Ciencias Naturales,2025-09-15
+EST-094,Ciencias Naturales,2025-10-27
+EST-094,Educación Cultural y Artística,2025-11-07
+EST-094,Inglés,2025-11-19
+EST-094,Educación Física,2025-12-11
+EST-095,Estudios Sociales,2025-09-16
+EST-095,Estudios Sociales,2025-09-23
+EST-095,Educación Cultural y Artística,2025-10-24
+EST-095,Educación Cultural y Artística,2025-11-07
+EST-095,Ciencias Naturales,2025-11-17
+EST-095,Educación Física,2025-12-18
+EST-096,Educación Física,2025-09-25
+EST-097,Educación Física,2025-10-02
+EST-098,Estudios Sociales,2025-09-02
+EST-098,Educación Cultural y Artística,2025-11-21
+EST-098,Educación Física,2025-12-11
+EST-099,Educación Cultural y Artística,2025-09-05
+EST-099,Inglés,2025-09-10
+EST-100,Educación Cultural y Artística,2025-09-05
+EST-100,Estudios Sociales,2025-09-16
+EST-100,Educación Física,2025-10-09
+EST-100,Estudios Sociales,2025-10-14
+EST-100,Educación Física,2025-12-11
+EST-101,Ciencias Naturales,2025-09-01
+EST-101,Inglés,2025-10-15
+EST-101,Ciencias Naturales,2025-11-17
+EST-101,Educación Cultural y Artística,2025-12-12
+EST-103,Educación Cultural y Artística,2025-09-12
+EST-103,Estudios Sociales,2025-10-14
+EST-103,Educación Cultural y Artística,2025-12-05
+EST-103,Inglés,2025-12-17
+EST-104,Educación Física,2025-12-11
+EST-105,Educación Física,2025-09-04
+EST-105,Educación Cultural y Artística,2025-09-05
+EST-105,Inglés,2025-11-26
+EST-106,Educación Cultural y Artística,2025-09-19
+EST-107,Ciencias Naturales,2025-10-27
+EST-107,Educación Cultural y Artística,2025-11-07
+EST-107,Inglés,2025-11-26
+EST-107,Educación Cultural y Artística,2025-12-05
+EST-107,Estudios Sociales,2025-12-09
+EST-107,Inglés,2025-12-10
+EST-107,Educación Física,2025-12-11
+EST-108,Educación Física,2025-10-09
+EST-108,Inglés,2025-11-12
+EST-108,Inglés,2025-11-26
+EST-108,Estudios Sociales,2025-12-02
+EST-109,Inglés,2025-10-01
+EST-109,Ciencias Naturales,2025-11-24
+EST-109,Estudios Sociales,2025-12-09
+EST-110,Estudios Sociales,2025-09-30
+EST-111,Ciencias Naturales,2025-09-29
+EST-111,Ciencias Naturales,2025-12-01
+EST-111,Educación Cultural y Artística,2025-12-19
+EST-112,Educación Cultural y Artística,2025-10-24
+EST-113,Inglés,2025-09-03
+EST-113,Inglés,2025-10-08
+EST-113,Educación Física,2025-10-09
+EST-113,Educación Física,2025-11-13
+EST-113,Inglés,2025-11-19
+EST-113,Educación Cultural y Artística,2025-11-21
+EST-114,Educación Cultural y Artística,2025-10-24
+EST-114,Educación Cultural y Artística,2025-11-14
+EST-115,Educación Física,2025-09-25
+EST-115,Educación Física,2025-10-30
+EST-115,Inglés,2025-12-10
+EST-115,Educación Física,2025-12-18
+EST-117,Ciencias Naturales,2025-10-06
+EST-117,Educación Física,2025-10-16
+EST-117,Ciencias Naturales,2025-10-27
+EST-117,Estudios Sociales,2025-11-18
+EST-117,Educación Física,2025-12-04
+EST-119,Inglés,2025-10-15
+EST-119,Educación Física,2025-12-11
+EST-120,Ciencias Naturales,2025-09-01
+EST-120,Educación Cultural y Artística,2025-09-26
+EST-120,Ciencias Naturales,2025-11-10
+EST-120,Educación Cultural y Artística,2025-11-21
+EST-120,Ciencias Naturales,2025-12-08
+EST-120,Educación Cultural y Artística,2025-12-12
+EST-122,Matemática,2025-09-05
+EST-122,Matemática,2025-10-03
+EST-122,Educación Física,2025-10-08
+EST-122,Educación Física,2025-10-15
+EST-122,Estudios Sociales,2025-10-20
+EST-122,Educación Cultural y Artística,2025-10-23
+EST-122,Estudios Sociales,2025-11-10
+EST-122,Estudios Sociales,2025-12-08
+EST-122,Inglés,2025-12-16
+EST-123,Educación Cultural y Artística,2025-10-23
+EST-123,Educación Cultural y Artística,2025-10-30
+EST-124,Estudios Sociales,2025-09-22
+EST-124,Estudios Sociales,2025-10-20
+EST-124,Inglés,2025-10-21
+EST-124,Estudios Sociales,2025-10-27
+EST-124,Matemática,2025-11-21
+EST-124,Educación Física,2025-12-03
+EST-125,Estudios Sociales,2025-11-24
+EST-127,Estudios Sociales,2025-09-01
+EST-127,Estudios Sociales,2025-09-08
+EST-127,Educación Cultural y Artística,2025-09-18
+EST-127,Educación Física,2025-10-01
+EST-127,Estudios Sociales,2025-10-27
+EST-127,Matemática,2025-11-07
+EST-127,Educación Física,2025-11-12
+EST-127,Educación Cultural y Artística,2025-11-27
+EST-128,Educación Física,2025-10-01
+EST-128,Inglés,2025-10-14
+EST-128,Estudios Sociales,2025-10-27
+EST-128,Educación Física,2025-11-05
+EST-128,Inglés,2025-12-09
+EST-128,Educación Cultural y Artística,2025-12-11
+EST-129,Matemática,2025-10-24
+EST-130,Educación Física,2025-09-03
+EST-130,Matemática,2025-09-12
+EST-130,Inglés,2025-10-28
+EST-130,Educación Física,2025-11-05
+EST-130,Educación Cultural y Artística,2025-11-20
+EST-131,Educación Cultural y Artística,2025-09-18
+EST-131,Educación Cultural y Artística,2025-12-18
+EST-132,Educación Física,2025-09-24
+EST-132,Inglés,2025-10-28
+EST-132,Educación Física,2025-11-05
+EST-132,Matemática,2025-11-14
+EST-132,Educación Cultural y Artística,2025-11-27
+EST-133,Educación Física,2025-10-22
+EST-133,Estudios Sociales,2025-11-24
+EST-136,Estudios Sociales,2025-09-01
+EST-136,Educación Cultural y Artística,2025-09-04
+EST-136,Matemática,2025-09-05
+EST-136,Estudios Sociales,2025-09-15
+EST-136,Estudios Sociales,2025-10-27
+EST-136,Matemática,2025-11-28
+EST-137,Educación Cultural y Artística,2025-09-04
+EST-137,Educación Cultural y Artística,2025-09-11
+EST-137,Inglés,2025-11-25
+EST-137,Matemática,2025-11-28
+EST-137,Inglés,2025-12-02
+EST-137,Matemática,2025-12-12
+EST-138,Estudios Sociales,2025-10-20
+EST-140,Educación Física,2025-09-03
+EST-140,Inglés,2025-09-23
+EST-140,Inglés,2025-10-21
+EST-140,Matemática,2025-11-21
+EST-140,Matemática,2025-12-05
+EST-140,Estudios Sociales,2025-12-08
+EST-141,Matemática,2025-10-03
+EST-141,Estudios Sociales,2025-10-20
+EST-141,Inglés,2025-10-28
+EST-141,Educación Cultural y Artística,2025-11-20
+EST-141,Educación Física,2025-12-03
+EST-141,Educación Cultural y Artística,2025-12-18
+EST-142,Educación Física,2025-09-24
+EST-142,Estudios Sociales,2025-11-24
+EST-142,Estudios Sociales,2025-12-08
+EST-145,Matemática,2025-09-19
+EST-145,Estudios Sociales,2025-11-10
+EST-145,Educación Cultural y Artística,2025-11-27
+EST-146,Estudios Sociales,2025-09-29
+EST-146,Inglés,2025-10-07
+EST-146,Matemática,2025-10-24
+EST-149,Educación Cultural y Artística,2025-11-20
+EST-150,Matemática,2025-10-03
+EST-150,Estudios Sociales,2025-12-15
+EST-152,Inglés,2025-09-16
+EST-152,Inglés,2025-10-07
+EST-152,Matemática,2025-11-07
+EST-153,Educación Cultural y Artística,2025-09-04
+EST-153,Educación Física,2025-09-17
+EST-153,Inglés,2025-10-07
+EST-153,Matemática,2025-10-17
+EST-153,Estudios Sociales,2025-11-24
+EST-153,Inglés,2025-11-25
+EST-153,Inglés,2025-12-16
+EST-155,Estudios Sociales,2025-11-17
+EST-155,Estudios Sociales,2025-12-15
+EST-156,Educación Física,2025-10-01
+EST-156,Matemática,2025-10-03
+EST-157,Estudios Sociales,2025-09-01
+EST-157,Matemática,2025-09-19
+EST-157,Inglés,2025-10-21
+EST-157,Educación Cultural y Artística,2025-11-20
+EST-157,Educación Cultural y Artística,2025-12-11
+EST-157,Inglés,2025-12-16
+EST-158,Educación Física,2025-10-15
+EST-158,Inglés,2025-10-28
+EST-159,Educación Física,2025-10-15
+EST-159,Inglés,2025-10-28
+EST-159,Educación Física,2025-12-10
+EST-160,Educación Cultural y Artística,2025-10-02
+EST-160,Inglés,2025-10-21
+EST-161,Educación Cultural y Artística,2025-09-03
+EST-161,Educación Cultural y Artística,2025-10-22
+EST-161,Matemática,2025-10-23
+EST-161,Matemática,2025-12-18
+EST-162,Matemática,2025-09-04
+EST-162,Lengua y Literatura,2025-10-24
+EST-162,Matemática,2025-12-11
+EST-163,Inglés,2025-10-20
+EST-164,Lengua y Literatura,2025-09-05
+EST-164,Educación Física,2025-09-23
+EST-164,Inglés,2025-10-20
+EST-164,Lengua y Literatura,2025-10-24
+EST-164,Inglés,2025-11-24
+EST-166,Inglés,2025-09-01
+EST-166,Educación Cultural y Artística,2025-09-10
+EST-166,Educación Física,2025-10-21
+EST-166,Inglés,2025-11-17
+EST-167,Matemática,2025-10-09
+EST-168,Inglés,2025-09-08
+EST-168,Educación Física,2025-09-30
+EST-168,Inglés,2025-10-06
+EST-168,Educación Cultural y Artística,2025-10-15
+EST-169,Inglés,2025-09-01
+EST-169,Lengua y Literatura,2025-10-03
+EST-169,Lengua y Literatura,2025-11-07
+EST-170,Educación Cultural y Artística,2025-11-26
+EST-172,Educación Cultural y Artística,2025-11-12
+EST-172,Lengua y Literatura,2025-11-21
+EST-173,Matemática,2025-09-04
+EST-173,Educación Cultural y Artística,2025-11-12
+EST-173,Lengua y Literatura,2025-11-21
+EST-174,Matemática,2025-10-23
+EST-175,Educación Cultural y Artística,2025-09-24
+EST-175,Educación Física,2025-10-21
+EST-176,Matemática,2025-09-04
+EST-176,Educación Física,2025-09-16
+EST-176,Matemática,2025-10-02
+EST-176,Lengua y Literatura,2025-11-14
+EST-177,Inglés,2025-12-01
+EST-178,Educación Física,2025-10-21
+EST-178,Educación Cultural y Artística,2025-10-29
+EST-178,Matemática,2025-11-27
+EST-178,Lengua y Literatura,2025-12-12
+EST-179,Lengua y Literatura,2025-09-05
+EST-179,Educación Física,2025-09-23
+EST-179,Educación Cultural y Artística,2025-11-26
+EST-179,Educación Cultural y Artística,2025-12-10
+EST-180,Educación Física,2025-09-02
+EST-180,Matemática,2025-09-18
+EST-180,Educación Física,2025-09-23
+EST-180,Educación Física,2025-09-30
+EST-180,Educación Cultural y Artística,2025-10-01
+EST-180,Educación Física,2025-10-14
+EST-180,Matemática,2025-11-06
+EST-180,Educación Física,2025-11-11
+EST-180,Lengua y Literatura,2025-11-14
+EST-180,Inglés,2025-11-17
+EST-180,Educación Física,2025-11-18
+EST-180,Inglés,2025-11-24
+EST-180,Educación Física,2025-11-25
+EST-180,Educación Física,2025-12-16
+EST-182,Lengua y Literatura,2025-09-05
+EST-182,Matemática,2025-09-25
+EST-182,Matemática,2025-10-16
+EST-182,Lengua y Literatura,2025-10-24
+EST-182,Inglés,2025-11-17
+EST-182,Educación Cultural y Artística,2025-11-19
+EST-182,Matemática,2025-12-11
+EST-184,Matemática,2025-09-04
+EST-184,Inglés,2025-09-22
+EST-184,Matemática,2025-10-16
+EST-184,Matemática,2025-11-20
+EST-184,Lengua y Literatura,2025-11-28
+EST-185,Lengua y Literatura,2025-09-12
+EST-186,Matemática,2025-10-23
+EST-187,Educación Física,2025-10-07
+EST-187,Inglés,2025-11-17
+EST-187,Inglés,2025-12-08
+EST-188,Educación Física,2025-09-30
+EST-189,Lengua y Literatura,2025-09-12
+EST-189,Educación Física,2025-10-14
+EST-189,Educación Cultural y Artística,2025-11-12
+EST-190,Matemática,2025-11-06
+EST-190,Educación Cultural y Artística,2025-12-10
+EST-192,Lengua y Literatura,2025-09-12
+EST-192,Lengua y Literatura,2025-09-26
+EST-192,Matemática,2025-11-06
+EST-192,Educación Física,2025-11-11
+EST-194,Inglés,2025-09-22
+EST-194,Educación Cultural y Artística,2025-12-17
+EST-194,Matemática,2025-12-18
+EST-195,Matemática,2025-12-04
+EST-196,Educación Cultural y Artística,2025-09-17
+EST-196,Matemática,2025-11-13
+EST-196,Inglés,2025-12-08
+EST-196,Educación Física,2025-12-16
+EST-198,Lengua y Literatura,2025-10-03
+EST-200,Educación Física,2025-09-09
+EST-200,Educación Cultural y Artística,2025-11-05
+EST-201,Lengua y Literatura,2025-09-04
+EST-201,Educación Cultural y Artística,2025-09-09
+EST-201,Lengua y Literatura,2025-09-11
+EST-201,Educación Física,2025-09-15
+EST-201,Matemática,2025-10-08
+EST-201,Ciencias Naturales,2025-10-17
+EST-201,Ciencias Naturales,2025-11-07
+EST-201,Educación Física,2025-11-10
+EST-201,Ciencias Naturales,2025-12-12
+EST-202,Educación Física,2025-09-01
+EST-202,Lengua y Literatura,2025-09-18
+EST-202,Matemática,2025-09-24
+EST-202,Matemática,2025-10-01
+EST-202,Lengua y Literatura,2025-11-06
+EST-202,Matemática,2025-11-12
+EST-202,Educación Física,2025-12-01
+EST-202,Ciencias Naturales,2025-12-12
+EST-205,Educación Física,2025-09-22
+EST-205,Lengua y Literatura,2025-11-27
+EST-206,Educación Cultural y Artística,2025-09-02
+EST-206,Educación Física,2025-09-08
+EST-207,Matemática,2025-10-08
+EST-207,Lengua y Literatura,2025-10-30
+EST-207,Educación Física,2025-11-17
+EST-208,Ciencias Naturales,2025-09-26
+EST-208,Educación Cultural y Artística,2025-10-21
+EST-208,Educación Cultural y Artística,2025-11-11
+EST-209,Lengua y Literatura,2025-09-04
+EST-209,Ciencias Naturales,2025-10-03
+EST-209,Educación Física,2025-10-27
+EST-209,Lengua y Literatura,2025-11-06
+EST-209,Educación Cultural y Artística,2025-11-11
+EST-209,Matemática,2025-12-03
+EST-209,Lengua y Literatura,2025-12-11
+EST-209,Ciencias Naturales,2025-12-12
+EST-209,Ciencias Naturales,2025-12-19
+EST-210,Educación Física,2025-10-20
+EST-210,Educación Física,2025-11-10
+EST-212,Educación Física,2025-09-15
+EST-212,Ciencias Naturales,2025-09-19
+EST-212,Lengua y Literatura,2025-10-09
+EST-213,Educación Física,2025-09-01
+EST-213,Ciencias Naturales,2025-09-19
+EST-213,Matemática,2025-09-24
+EST-213,Ciencias Naturales,2025-09-26
+EST-213,Educación Física,2025-10-06
+EST-213,Matemática,2025-11-12
+EST-213,Matemática,2025-11-26
+EST-213,Educación Cultural y Artística,2025-12-09
+EST-214,Matemática,2025-09-03
+EST-214,Educación Cultural y Artística,2025-10-21
+EST-214,Educación Física,2025-11-17
+EST-214,Lengua y Literatura,2025-12-04
+EST-216,Educación Cultural y Artística,2025-09-09
+EST-216,Educación Física,2025-09-15
+EST-216,Ciencias Naturales,2025-09-19
+EST-216,Lengua y Literatura,2025-10-16
+EST-216,Educación Cultural y Artística,2025-11-11
+EST-217,Ciencias Naturales,2025-10-24
+EST-217,Educación Física,2025-11-17
+EST-220,Educación Física,2025-09-22
+EST-220,Lengua y Literatura,2025-09-25
+EST-220,Educación Cultural y Artística,2025-10-14
+EST-220,Educación Cultural y Artística,2025-10-21
+EST-220,Matemática,2025-10-22
+EST-221,Lengua y Literatura,2025-11-06
+EST-221,Ciencias Naturales,2025-11-07
+EST-221,Educación Cultural y Artística,2025-11-11
+EST-221,Educación Cultural y Artística,2025-11-18
+EST-221,Ciencias Naturales,2025-11-21
+EST-221,Ciencias Naturales,2025-12-12
+EST-223,Lengua y Literatura,2025-10-09
+EST-223,Ciencias Naturales,2025-10-31
+EST-223,Lengua y Literatura,2025-11-06
+EST-223,Educación Cultural y Artística,2025-11-25
+EST-223,Lengua y Literatura,2025-12-11
+EST-224,Matemática,2025-09-24
+EST-224,Ciencias Naturales,2025-09-26
+EST-224,Lengua y Literatura,2025-10-30
+EST-224,Ciencias Naturales,2025-10-31
+EST-224,Educación Física,2025-11-10
+EST-224,Ciencias Naturales,2025-12-12
+EST-225,Matemática,2025-10-29
+EST-225,Ciencias Naturales,2025-11-21
+EST-226,Educación Cultural y Artística,2025-09-23
+EST-227,Educación Física,2025-09-15
+EST-227,Lengua y Literatura,2025-09-25
+EST-227,Matemática,2025-11-19
+EST-227,Educación Física,2025-11-24
+EST-227,Lengua y Literatura,2025-11-27
+EST-227,Educación Cultural y Artística,2025-12-16
+EST-229,Matemática,2025-11-19
+EST-232,Ciencias Naturales,2025-10-17
+EST-232,Educación Física,2025-10-27
+EST-232,Lengua y Literatura,2025-11-20
+EST-232,Matemática,2025-12-17
+EST-234,Educación Cultural y Artística,2025-09-30
+EST-234,Educación Física,2025-10-13
+EST-234,Educación Física,2025-11-24
+EST-234,Educación Cultural y Artística,2025-12-09
+EST-234,Educación Cultural y Artística,2025-12-16
+EST-234,Matemática,2025-12-17
+EST-235,Ciencias Naturales,2025-09-19
+EST-235,Educación Cultural y Artística,2025-10-28
+EST-235,Lengua y Literatura,2025-11-20
+EST-235,Educación Física,2025-11-24
+EST-235,Educación Cultural y Artística,2025-11-25
+EST-235,Ciencias Naturales,2025-12-12
+EST-236,Educación Cultural y Artística,2025-09-23
+EST-236,Educación Física,2025-10-27
+EST-236,Educación Cultural y Artística,2025-10-28
+EST-236,Educación Cultural y Artística,2025-12-02
+EST-236,Ciencias Naturales,2025-12-05
+EST-236,Educación Física,2025-12-08
+EST-236,Lengua y Literatura,2025-12-18
+EST-236,Ciencias Naturales,2025-12-19
+EST-237,Educación Cultural y Artística,2025-09-23
+EST-237,Ciencias Naturales,2025-11-14
+EST-237,Educación Física,2025-11-17
+EST-237,Ciencias Naturales,2025-11-28
+EST-237,Lengua y Literatura,2025-12-18
+EST-238,Educación Física,2025-09-01
+EST-238,Educación Física,2025-10-13
+EST-238,Matemática,2025-12-03
+EST-239,Educación Cultural y Artística,2025-09-02
+EST-239,Matemática,2025-10-15
+EST-239,Matemática,2025-10-22
+EST-239,Lengua y Literatura,2025-10-23
+EST-239,Ciencias Naturales,2025-10-31
+EST-239,Lengua y Literatura,2025-12-18
+EST-240,Educación Cultural y Artística,2025-09-23
+EST-240,Ciencias Naturales,2025-10-17
+EST-240,Lengua y Literatura,2025-10-23
+EST-240,Lengua y Literatura,2025-11-13
+EST-240,Educación Cultural y Artística,2025-12-02
+EST-240,Educación Cultural y Artística,2025-12-16
+EST-240,Lengua y Literatura,2025-12-18
