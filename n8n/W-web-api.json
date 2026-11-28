@@ -1,0 +1,740 @@
+{
+  "name": "W-web-api",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "sd/web",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      },
+      "id": "b4bc854a-bc7e-479c-bc83-4662c17f07f3",
+      "name": "API web",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        480
+      ],
+      "webhookId": "a093218a-b568-4a72-be44-0d3c6e9da4ef"
+    },
+    {
+      "parameters": {
+        "jsCode": "// El token llega en el cuerpo. Solo se compara su hash con nl_sesiones; nunca se guarda en claro.\nconst crypto = require('crypto');\nconst b = $('API web').first().json.body || {};\nconst token = String(b.token || '');\nconst ok = /^[a-f0-9]{64}$/.test(token);\nreturn [{ json: { token_hash: ok ? crypto.createHash('sha256').update(token).digest('hex') : 'sin-token' } }];"
+      },
+      "id": "9ff20292-71ca-434b-870c-b78d95375dd3",
+      "name": "Hash del token",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        224,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_sesiones"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "token_hash",
+              "keyValue": "={{ $json.token_hash }}"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "id": "636481a1-b2b5-4192-98fe-8daeb35985d7",
+      "name": "Buscar sesión",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        448,
+        480
+      ],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// El docente SIEMPRE sale de la sesión, nunca del navegador.\n// Todo valor que entra a SQL se valida con una expresión estricta (sin texto libre).\nconst b = $('API web').first().json.body || {};\nconst ahora = Date.now();\nconst fila = $input.all().map(i => i.json).find(r => r.token_hash && r.docente && Date.parse(r.expira) > ahora);\nif (!fila) return [{ json: { ruta: 'error', respuesta: { ok: false, error: 'sesion', mensaje: 'Tu sesión venció. Vuelve a iniciar sesión.' } } }];\nconst docente = String(fila.docente).toUpperCase();\nif (!/^DOC-\\d{2}$/.test(docente)) return [{ json: { ruta: 'error', respuesta: { ok: false, error: 'sesion', mensaje: 'Sesión no válida.' } } }];\n// Reloj de la demo: la base trae los casos de la demo al 10 de noviembre de 2025.\nconst hoy = /^\\d{4}-\\d{2}-\\d{2}$/.test(String(b.hoy || '')) ? String(b.hoy) : '2025-11-10';\nconst accion = String(b.accion || '').toLowerCase();\nconst est = /^EST-\\d{3}$/.test(String(b.est || '').toUpperCase()) ? String(b.est).toUpperCase() : '';\nconst base = { docente, nombre: fila.nombre || '', hoy };\nif (accion === 'panel') {\n  return [{ json: { ...base, ruta: 'panel', sql: \"EXEC api.Panel @Docente = '\" + docente + \"', @Hoy = '\" + hoy + \"';\" } }];\n}\nif (accion === 'detalle') {\n  const casoId = String(b.caso_id || '');\n  if (!/^\\d{1,12}$/.test(casoId)) return [{ json: { ruta: 'error', respuesta: { ok: false, error: 'caso_id no válido' } } }];\n  return [{ json: { ...base, ruta: 'detalle', caso_id: casoId, sql: \"EXEC api.DetalleCaso @Docente = '\" + docente + \"', @CasoId = \" + casoId + \";\" } }];\n}\nif (accion === 'borradores') return [{ json: { ...base, ruta: 'borradores' } }];\nif (['aprobar', 'editar', 'descartar'].includes(accion)) {\n  if (!est) return [{ json: { ruta: 'error', respuesta: { ok: false, error: 'Falta el código EST-### del borrador.' } } }];\n  const texto = String(b.texto || '').slice(0, 4000);\n  // aprobar: solo llega aquí cuando el docente pulsa \"Aprobar y enviar\" en la web.\n  // Ese clic es su confirmación explícita; SW-borradores vuelve a exigir «confirmo» en código.\n  return [{ json: { ...base, ruta: 'decidir', accion, est, texto, chatInput: accion === 'aprobar' && b.aprobado === true ? 'confirmo' : '' } }];\n}\nif (accion === 'revisar') {\n  const cantidad = Math.min(Math.max(parseInt(b.cantidad, 10) || 3, 1), 5);\n  return [{ json: { ...base, ruta: 'revisar', cantidad: String(cantidad), est } }];\n}\nreturn [{ json: { ruta: 'error', respuesta: { ok: false, error: 'Acción no válida. Usa panel, detalle, borradores, aprobar, editar, descartar o revisar.' } } }];"
+      },
+      "id": "a48be752-b9ea-49b9-9f11-040cb2764e7b",
+      "name": "Validar y elegir acción",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        672,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.ruta }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "panel"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.ruta }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "detalle"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.ruta }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "borradores"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.ruta }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "decidir"
+                  }
+                ],
+                "combinator": "and"
+              }
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 1
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.ruta }}",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "rightValue": "revisar"
+                  }
+                ],
+                "combinator": "and"
+              }
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra",
+          "renameFallbackOutput": "error"
+        }
+      },
+      "id": "1392dd55-700c-49e8-a2df-36bb9339c964",
+      "name": "Ruta",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        896,
+        416
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "{{ $json.sql }}",
+        "options": {}
+      },
+      "id": "9f7c554c-023c-4c58-8715-82e89bcc938a",
+      "name": "Azure SQL · Panel",
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        0
+      ],
+      "alwaysOutputData": true,
+      "credentials": {
+        "microsoftSql": {
+          "id": "nksHAG3rIKNoBGn1",
+          "name": "Azure SQL NextLink"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// api.Panel devuelve dos tablas seguidas: grupos y casos. Se separan por sus columnas.\nconst v = $('Validar y elegir acción').first().json;\nconst filas = $input.all().map(i => i.json).filter(f => f && Object.keys(f).length);\nif (filas.some(f => f.error)) return [{ json: { ok: false, error: 'No pudimos leer la base de datos. Intenta de nuevo en un minuto.' } }];\nconst dia = d => d ? String(d).slice(0, 10) : null;\nconst grupos = filas.filter(f => f.CasoId === undefined && f.GrupoId !== undefined).map(f => ({\n  grupo_id: f.GrupoId, curso: f.Curso, paralelo: f.Paralelo, materia: f.Materia, asignacion_id: f.AsignacionId, gestiona_asistencia: !!f.GestionaAsistencia }));\n// Minimización: a la web solo van códigos EST, nunca nombres.\nconst casos = filas.filter(f => f.CasoId !== undefined).map(f => ({\n  caso_id: String(f.CasoId), grupo_id: f.GrupoId, est: f.EstudianteCodigo, tipo: f.Tipo, estado: f.Estado,\n  etapa: f.Etapa, etapa_id: f.EtapaId, materia: f.Materia, nota: f.Nota, tarea: f.Tarea,\n  fecha_origen: dia(f.FechaOrigen), fecha_limite: dia(f.FechaLimite),\n  dias_habiles_restantes: f.DiasHabilesRestantes, vencido: !!f.Vencido, motivo_cierre: f.MotivoCierre }));\nreturn [{ json: { ok: true, docente: v.docente, hoy: v.hoy, fuente: 'azure-sql', grupos, casos } }];"
+      },
+      "id": "b5947ded-4c65-4746-b42f-f93109f11620",
+      "name": "Formato panel",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1344,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {}
+      },
+      "id": "b9c47564-a4e2-4bf1-8f6f-d33d29806ac7",
+      "name": "Responder",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        1568,
+        384
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "{{ $json.sql }}",
+        "options": {}
+      },
+      "id": "d62787ae-32b7-472b-9be1-33a0890503f1",
+      "name": "Azure SQL · Detalle",
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        192
+      ],
+      "alwaysOutputData": true,
+      "credentials": {
+        "microsoftSql": {
+          "id": "nksHAG3rIKNoBGn1",
+          "name": "Azure SQL NextLink"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "// api.DetalleCaso devuelve mensajes, eventos y plantillas disponibles.\nconst v = $('Validar y elegir acción').first().json;\nconst filas = $input.all().map(i => i.json).filter(f => f && Object.keys(f).length);\nif (filas.some(f => f.error)) return [{ json: { ok: false, error: 'Ese caso no es tuyo o no existe.' } }];\nconst mensajes = filas.filter(f => f.MensajeId !== undefined && f.EventoId === undefined && f.Canal !== undefined)\n  .map(f => ({ mensaje_id: f.MensajeId, tipo: f.Tipo, etapa_destino: f.EtapaDestino, canal: f.Canal, estado: f.Estado, texto: f.Texto, aprobado_utc: f.AprobadoUtc, despacho_utc: f.FechaDespachoUtc }));\nconst eventos = filas.filter(f => f.EventoId !== undefined)\n  .map(f => ({ evento_id: f.EventoId, accion: f.Accion, etapa_id: f.EtapaId, fecha_utc: f.FechaUtc, actor: f.ActorDocente }));\nconst plantillas = filas.filter(f => f.MensajeId === undefined && f.EventoId === undefined && f.Texto !== undefined)\n  .map(f => ({ etapa_id: f.EtapaId, variante: f.Variante, tipo: f.Tipo, texto: f.Texto }));\nreturn [{ json: { ok: true, caso_id: v.caso_id, mensajes, eventos, plantillas } }];"
+      },
+      "id": "f73eb99c-aa03-458c-b59c-4da420a51d3c",
+      "name": "Formato detalle",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1344,
+        192
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_borradores"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "docente",
+              "keyValue": "={{ $('Validar y elegir acción').first().json.docente }}"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "id": "65d9794e-11e2-4958-9cf4-47a7fc2215cf",
+      "name": "Leer borradores",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1120,
+        384
+      ],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// Mismo criterio que SW-borradores: el último borrador abierto por estudiante.\nconst docente = $('Validar y elegir acción').first().json.docente;\nconst filas = $input.all().map(i => i.json).filter(r => r.docente === docente && r.borrador_id);\nconst abiertos = filas.filter(r => ['pendiente', 'editado', 'requiere_decision'].includes(r.estado));\nconst ult = {};\nfor (const r of abiertos) if (!ult[r.est] || String(r.ts) > String(ult[r.est].ts)) ult[r.est] = r;\nconst lista = Object.values(ult).sort((x, y) => (Number(y.prioridad) || 0) - (Number(x.prioridad) || 0));\nreturn [{ json: { ok: true, total: lista.length, borradores: lista.map(r => ({\n  id: r.borrador_id, est: r.est, curso: r.curso, estado: r.estado, prioridad: r.prioridad, destinatario: r.destinatario,\n  asunto: r.asunto, mensaje: r.mensaje, siguiente_paso: r.siguiente_paso, razonamiento: r.razonamiento, citas: r.citas, plan: r.plan, ts: r.ts })) } }];"
+      },
+      "id": "8860ed05-4a30-4444-856f-790d6d6a1297",
+      "name": "Formato borradores",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1344,
+        384
+      ]
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "5ae421ntY8XBXY4y",
+          "cachedResultName": "SW-borradores"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "docente": "={{ $json.docente }}",
+            "accion": "={{ $json.accion }}",
+            "est": "={{ $json.est }}",
+            "texto": "={{ $json.texto }}",
+            "chatInput": "={{ $json.chatInput }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "accion",
+              "displayName": "accion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "texto",
+              "displayName": "texto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "chatInput",
+              "displayName": "chatInput",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "id": "7fec6b86-0565-4956-95cc-be26b373d4a9",
+      "name": "SW-borradores",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        576
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "const r = $input.first().json || {};\nif (r.error && r.ok === undefined) return [{ json: { ok: false, error: 'n8n no pudo completar la acción. Intenta de nuevo.' } }];\nreturn [{ json: r }];"
+      },
+      "id": "79973e03-b4c5-4f0a-b8ca-e10c97c5c9e6",
+      "name": "Formato subflujo",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1344,
+        672
+      ]
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "IMAaVix7x1F8gVJK",
+          "cachedResultName": "SW-revision"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "docente": "={{ $json.docente }}",
+            "cantidad": "={{ $json.cantidad }}",
+            "curso": "",
+            "est": "={{ $json.est }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "cantidad",
+              "displayName": "cantidad",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "curso",
+              "displayName": "curso",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "id": "43d4e6de-84fb-4a21-9e15-06312668ea2a",
+      "name": "SW-revision",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.2,
+      "position": [
+        1120,
+        768
+      ],
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{ json: $input.first().json.respuesta || { ok: false, error: 'Solicitud no válida.' } }];"
+      },
+      "id": "ece66faa-4a8c-4b7e-8fae-50c8051d3328",
+      "name": "Formato error",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1344,
+        944
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "API web": {
+      "main": [
+        [
+          {
+            "node": "Hash del token",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hash del token": {
+      "main": [
+        [
+          {
+            "node": "Buscar sesión",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Buscar sesión": {
+      "main": [
+        [
+          {
+            "node": "Validar y elegir acción",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validar y elegir acción": {
+      "main": [
+        [
+          {
+            "node": "Ruta",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ruta": {
+      "main": [
+        [
+          {
+            "node": "Azure SQL · Panel",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Azure SQL · Detalle",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Leer borradores",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "SW-borradores",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "SW-revision",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Formato error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Azure SQL · Panel": {
+      "main": [
+        [
+          {
+            "node": "Formato panel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formato panel": {
+      "main": [
+        [
+          {
+            "node": "Responder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Azure SQL · Detalle": {
+      "main": [
+        [
+          {
+            "node": "Formato detalle",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formato detalle": {
+      "main": [
+        [
+          {
+            "node": "Responder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer borradores": {
+      "main": [
+        [
+          {
+            "node": "Formato borradores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formato borradores": {
+      "main": [
+        [
+          {
+            "node": "Responder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SW-borradores": {
+      "main": [
+        [
+          {
+            "node": "Formato subflujo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formato subflujo": {
+      "main": [
+        [
+          {
+            "node": "Responder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SW-revision": {
+      "main": [
+        [
+          {
+            "node": "Formato subflujo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formato error": {
+      "main": [
+        [
+          {
+            "node": "Responder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "8f85308f-4883-483a-abda-eb267d98d9f9",
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp",
+    "instanceId": "b1b24ab9bfbab2a8352bf7ae19304dad8c774452f0e81f628ddc9a7a8cb34e8e"
+  },
+  "nodeGroups": [],
+  "id": "DRFsKFwrbWT0S9rl",
+  "tags": []
+}

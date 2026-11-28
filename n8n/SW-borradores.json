@@ -1,0 +1,549 @@
+{
+  "name": "SW-borradores",
+  "nodes": [
+    {
+      "id": "c01606b4-8325-4692-87a7-be445d7d85a7",
+      "name": "Inicio",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {
+        "inputSource": "workflowInputs",
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "docente",
+              "type": "string"
+            },
+            {
+              "name": "accion",
+              "type": "string"
+            },
+            {
+              "name": "est",
+              "type": "string"
+            },
+            {
+              "name": "texto",
+              "type": "string"
+            },
+            {
+              "name": "chatInput",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "41e430fb-d50c-45ef-8227-b2a39d48565d",
+      "name": "Leer borradores",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_borradores"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "docente",
+              "condition": "eq",
+              "keyValue": "={{ String($('Inicio').first().json.docente || 'DOC-01').toUpperCase() }}"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "id": "aefa4e03-7335-4208-8f44-65da27c9d814",
+      "name": "Decidir",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// Candados en código: aprobar solo con «confirmo»; DECE nunca sale de aquí.\nconst e = $('Inicio').first().json;\nconst limpio = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');\nconst docente = String(e.docente || 'DOC-01').toUpperCase();\nconst a = limpio(e.accion).trim();\nconst accion = a.startsWith('list') ? 'listar' : (a.startsWith('ver') || a.startsWith('mostr')) ? 'ver' : (a.startsWith('edit') || a.startsWith('cambi')) ? 'editar' : (a.startsWith('aprob') || a.startsWith('envi')) ? 'aprobar' : (a.startsWith('descart') || a.startsWith('elimin')) ? 'descartar' : '';\nconst todos = /todo/.test(limpio(e.est));\nconst nums = String(e.est || '').match(/\\d{1,3}/g) || [];\nconst ests = nums.map(n => 'EST-' + n.padStart(3, '0'));\nconst chat = limpio(e.chatInput);\nconst confirmo = (/\\bconfirmo\\b/.test(chat) || /\\bsi,? envia\\b/.test(chat)) && !/\\bno (lo )?confirmo\\b/.test(chat);\nconst filas = $('Leer borradores').all().map(i => i.json).filter(r => r.docente === docente && r.borrador_id);\nconst abiertos = filas.filter(r => ['pendiente', 'editado', 'requiere_decision'].includes(r.estado));\nconst ult = {};\nfor (const r of abiertos) if (!ult[r.est] || String(r.ts) > String(ult[r.est].ts)) ult[r.est] = r;\nconst lista = Object.values(ult).sort((x, y) => (Number(y.prioridad) || 0) - (Number(x.prioridad) || 0));\n// \"todos\" = solo los de la última revisión (los que el docente acaba de ver)\nconst ultimoTs = lista.reduce((m, r) => String(r.ts) > m ? String(r.ts) : m, '');\nconst corto = r => ({ est: r.est, curso: r.curso, estado: r.estado, destinatario: r.destinatario, siguiente_paso: r.siguiente_paso, asunto: r.asunto });\nconst completo = r => ({ est: r.est, curso: r.curso, estado: r.estado, siguiente_paso: r.siguiente_paso, razonamiento: r.razonamiento, citas: r.citas, plan: r.plan, destinatario: r.destinatario, asunto: r.asunto, mensaje: r.mensaje });\nconst resp = j => [{ json: { op: 'responder', respuesta: j } }];\nif (!accion) return resp({ ok: false, error: 'Acción no válida: usa listar, ver, editar, aprobar o descartar.' });\nif (accion === 'listar') return resp({ ok: true, total: lista.length, pendientes: lista.map(corto), nota: lista.length ? 'Para leer uno completo usa ver con su EST.' : 'No hay borradores pendientes. Usa revisar_estudiantes.' });\nconst objetivo = todos ? lista.filter(r => String(r.ts) === ultimoTs) : lista.filter(r => ests.includes(r.est));\nif (!objetivo.length) return resp({ ok: false, error: (ests.join(', ') || 'Ese estudiante') + ' no tiene borrador pendiente. Usa revisar_estudiantes primero.' });\nif (accion === 'ver') return resp({ ok: true, borradores: objetivo.map(completo) });\nconst texto = String(e.texto || '').trim();\nif (accion === 'editar') {\n  if (objetivo.length > 1) return resp({ ok: false, error: 'Edita un estudiante a la vez.' });\n  if (!texto) return resp({ ok: false, error: 'Falta el texto nuevo del mensaje.' });\n  return objetivo.map(r => ({ json: { op: 'actualizar', borrador_id: r.borrador_id, est: r.est, mensaje: texto, estado: 'editado', nota: 'Borrador editado. Muéstraselo al docente y pide «confirmo» para enviarlo.' } }));\n}\nif (accion === 'descartar') return objetivo.map(r => ({ json: { op: 'actualizar', borrador_id: r.borrador_id, est: r.est, mensaje: r.mensaje, estado: 'descartado', nota: 'Borrador descartado. No se envió nada.' } }));\nif (!confirmo) return resp({ ok: false, error: 'No envié nada: el docente todavía no escribió «confirmo». Muéstrale el borrador y pídele que escriba «confirmo».' });\nconst listos = objetivo.filter(r => r.destinatario && r.destinatario !== 'ninguno' && (texto || r.mensaje));\nif (!listos.length) return resp({ ok: false, error: 'Ese caso requiere una decisión del docente (por ejemplo DECE) y no tiene mensaje para enviar.' });\nreturn listos.map(r => ({ json: { op: 'enviar', borrador_id: r.borrador_id, est: r.est, destinatario: r.destinatario, texto: (objetivo.length === 1 && texto) ? texto : r.mensaje, chatInput: String(e.chatInput || ''), docente } }));\n"
+      }
+    },
+    {
+      "id": "50c55686-3a55-4def-9ed8-2b3b135d1514",
+      "name": "¿Solo responder?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        660,
+        0
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "bo-1",
+              "leftValue": "={{ $json.op }}",
+              "rightValue": "responder",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "27b22e79-aca2-42aa-be4d-7fa344982f02",
+      "name": "Respuesta",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        880,
+        -150
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "return [{ json: $input.first().json.respuesta }];\n"
+      }
+    },
+    {
+      "id": "6571998b-b468-4765-8255-f56a84b6a7ad",
+      "name": "¿Enviar?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        880,
+        150
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "bo-2",
+              "leftValue": "={{ $json.op }}",
+              "rightValue": "enviar",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "ad0b59fd-5817-4aa3-a30c-089d37eb3dce",
+      "name": "Enviar con SW-enviar (Gmail)",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.4,
+      "position": [
+        1100,
+        50
+      ],
+      "parameters": {
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "ADtuMb229E6VDwto",
+          "cachedResultName": "SW-enviar"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "docente": "={{ $json.docente }}",
+            "est": "={{ $json.est }}",
+            "destinatario": "={{ $json.destinatario }}",
+            "texto": "={{ $json.texto }}",
+            "chatInput": "={{ $json.chatInput }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "destinatario",
+              "displayName": "destinatario",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "texto",
+              "displayName": "texto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "chatInput",
+              "displayName": "chatInput",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "mode": "each",
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      }
+    },
+    {
+      "id": "26cf15cf-34e9-4699-b475-ea599550c60c",
+      "name": "Marcar resultado",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        50
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const ori = $('Decidir').all().map(i => i.json).filter(x => x.op === 'enviar');\nreturn $input.all().map((it, i) => {\n  const r = it.json; const o = ori[i] || {};\n  return { json: { borrador_id: o.borrador_id, est: o.est, mensaje: o.texto, estado: r.ok ? (r.estado || 'simulado') : 'pendiente', resultado: r.ok ? r.nota : r.error } };\n});\n"
+      }
+    },
+    {
+      "id": "008e52d6-833a-45cd-9064-00b9ddd4e0e5",
+      "name": "Actualizar tras envío",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1540,
+        50
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_borradores"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "borrador_id",
+              "condition": "eq",
+              "keyValue": "={{ $json.borrador_id }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "mensaje": "={{ $json.mensaje }}",
+            "estado": "={{ $json.estado }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "mensaje",
+              "displayName": "mensaje",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "estado",
+              "displayName": "estado",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "d4d3674e-1b43-4fef-942c-3f6281b82f10",
+      "name": "Respuesta envío",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        50
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const m = $('Marcar resultado').all().map(i => i.json);\nreturn [{ json: { ok: true, total: m.length, envios: m.map(x => ({ est: x.est, estado: x.estado, resultado: x.resultado })),\n  nota: 'Informa el resultado en 2 o 3 líneas. No ofrezcas acciones que no tienes (informes, programar seguimientos, recordatorios).' } }];\n"
+      }
+    },
+    {
+      "id": "f472be9f-c013-413b-9d58-bd5f98a01d18",
+      "name": "Actualizar borrador",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1100,
+        300
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_borradores"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "borrador_id",
+              "condition": "eq",
+              "keyValue": "={{ $json.borrador_id }}"
+            }
+          ]
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "mensaje": "={{ $json.mensaje }}",
+            "estado": "={{ $json.estado }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "mensaje",
+              "displayName": "mensaje",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "estado",
+              "displayName": "estado",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "0ca32bb4-c0ae-40fc-92aa-a3ac9dba0813",
+      "name": "Respuesta edición",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        300
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "const d = $('Decidir').all().map(i => i.json).filter(x => x.op === 'actualizar');\nreturn [{ json: { ok: true, nota: d[0] ? d[0].nota : 'Listo.', borradores: d.map(x => ({ est: x.est, estado: x.estado, mensaje: x.mensaje })) } }];\n"
+      }
+    }
+  ],
+  "connections": {
+    "Inicio": {
+      "main": [
+        [
+          {
+            "node": "Leer borradores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer borradores": {
+      "main": [
+        [
+          {
+            "node": "Decidir",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decidir": {
+      "main": [
+        [
+          {
+            "node": "¿Solo responder?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Solo responder?": {
+      "main": [
+        [
+          {
+            "node": "Respuesta",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "¿Enviar?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Enviar?": {
+      "main": [
+        [
+          {
+            "node": "Enviar con SW-enviar (Gmail)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Actualizar borrador",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar con SW-enviar (Gmail)": {
+      "main": [
+        [
+          {
+            "node": "Marcar resultado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Marcar resultado": {
+      "main": [
+        [
+          {
+            "node": "Actualizar tras envío",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Actualizar tras envío": {
+      "main": [
+        [
+          {
+            "node": "Respuesta envío",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Actualizar borrador": {
+      "main": [
+        [
+          {
+            "node": "Respuesta edición",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "description": "Sub-workflow: el docente lista, ve, edita, descarta o aprueba los borradores que preparó la IA. Aprobar exige «confirmo» y envía por SW-enviar (Gmail). Todo queda registrado."
+  }
+}

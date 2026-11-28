@@ -1,0 +1,288 @@
+{
+  "name": "W-login",
+  "nodes": [
+    {
+      "id": "3a6627c4-9a01-49b1-8c99-559a8aeaf899",
+      "name": "Login",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        96
+      ],
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "sd/login",
+        "responseMode": "responseNode",
+        "options": {
+          "allowedOrigins": "*"
+        }
+      },
+      "webhookId": "e97fa004-8e3d-4e1a-b1e2-cde852e3f904"
+    },
+    {
+      "id": "4994e6ea-a75f-4376-a5ad-578781b81c53",
+      "name": "Buscar docente",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        224,
+        96
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_docentes"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "codigo",
+              "condition": "eq",
+              "keyValue": "={{ String($json.body?.docente || '').trim().toUpperCase() }}"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "alwaysOutputData": true
+    },
+    {
+      "id": "fcc3eba6-0a6b-4f00-8fe0-7e268dc67b75",
+      "name": "Verificar contraseña",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        448,
+        96
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// Compara la contraseña con el hash PBKDF2-SHA256 guardado. Nunca guarda ni devuelve la contraseña.\nconst crypto = require('crypto');\nconst body = $('Login').first().json.body || {};\nconst codigo = String(body.docente || '').trim().toUpperCase();\nconst pass = String(body.contrasena || '');\nconst fila = $input.all().map(i => i.json).find(r => r.codigo === codigo && r.activo !== false);\nlet ok = false;\nif (/^DOC-\\d{2}$/.test(codigo) && pass.length >= 6 && pass.length <= 128 && fila && fila.hash) {\n  const h = crypto.pbkdf2Sync(pass, Buffer.from(fila.sal, 'hex'), Number(fila.iteraciones) || 100000, 32, 'sha256');\n  const g = Buffer.from(fila.hash, 'hex');\n  ok = g.length === h.length && crypto.timingSafeEqual(h, g);\n}\nif (!ok) return [{ json: { ok: false } }];\nconst token = crypto.randomBytes(32).toString('hex');\nconst ahora = new Date();\nconst expira = new Date(ahora.getTime() + 8 * 3600 * 1000);\nreturn [{ json: {\n  ok: true, token,\n  token_hash: crypto.createHash('sha256').update(token).digest('hex'),\n  docente: fila.codigo, nombre: fila.nombre, materia: fila.materia,\n  creado: ahora.toISOString(), expira: expira.toISOString()\n} }];"
+      }
+    },
+    {
+      "id": "8e11b0cb-c094-4180-ae69-019955e5f3e3",
+      "name": "¿Contraseña correcta?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        672,
+        96
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.ok }}",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      }
+    },
+    {
+      "id": "d2e60d93-1674-4fce-8a45-bf109806421e",
+      "name": "Guardar sesión",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        896,
+        0
+      ],
+      "parameters": {
+        "resource": "row",
+        "operation": "insert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_sesiones"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "token_hash": "={{ $json.token_hash }}",
+            "docente": "={{ $json.docente }}",
+            "nombre": "={{ $json.nombre }}",
+            "materia": "={{ $json.materia }}",
+            "expira": "={{ $json.expira }}",
+            "creado": "={{ $json.creado }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "token_hash",
+              "displayName": "token_hash",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "nombre",
+              "displayName": "nombre",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "materia",
+              "displayName": "materia",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "expira",
+              "displayName": "expira",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "creado",
+              "displayName": "creado",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7679266b-e618-4f89-b8aa-f011bdca7e2e",
+      "name": "Responder OK",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        1120,
+        0
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ ok: true, token: $('Verificar contraseña').first().json.token, docente: $('Verificar contraseña').first().json.docente, nombre: $('Verificar contraseña').first().json.nombre, materia: $('Verificar contraseña').first().json.materia, expira: $('Verificar contraseña').first().json.expira }) }}",
+        "options": {}
+      }
+    },
+    {
+      "id": "52cea016-3479-4afb-b801-6ccda949f455",
+      "name": "Responder error",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        896,
+        192
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "{\"ok\": false, \"error\": \"Código o contraseña incorrectos\"}",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Login": {
+      "main": [
+        [
+          {
+            "node": "Buscar docente",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Buscar docente": {
+      "main": [
+        [
+          {
+            "node": "Verificar contraseña",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Verificar contraseña": {
+      "main": [
+        [
+          {
+            "node": "¿Contraseña correcta?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Contraseña correcta?": {
+      "main": [
+        [
+          {
+            "node": "Guardar sesión",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Responder error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Guardar sesión": {
+      "main": [
+        [
+          {
+            "node": "Responder OK",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "description": "Login de demo del docente (DOC-##, datos ficticios). Verifica la contraseña contra el hash PBKDF2 de nl_docentes y entrega un token de sesión de 8 h guardado como hash en nl_sesiones."
+  }
+}

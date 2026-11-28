@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NextLink · Docente</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --verde:#19B092; --naranja:#F59B23; --texto:#333; --gris:#828485; --borde:#C2C2C2; --fondo:#fff; --suave:#F4F7F6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Rubik, system-ui, sans-serif; color:var(--texto); background:var(--suave); }
+  .caja { max-width:760px; margin:0 auto; padding:16px; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:12px 0; }
+  h1 { font-size:20px; margin:0; } h1 b { color:var(--verde); }
+  .tarjeta { background:var(--fondo); border:1px solid var(--borde); border-radius:12px; padding:20px; }
+  label { display:block; font-size:14px; color:var(--gris); margin:12px 0 4px; }
+  input, textarea { width:100%; font:inherit; padding:10px 12px; border:1px solid var(--borde); border-radius:8px; }
+  button { font:inherit; border:0; border-radius:8px; padding:10px 16px; background:var(--verde); color:#fff; cursor:pointer; }
+  button.sec { background:transparent; color:var(--gris); border:1px solid var(--borde); }
+  button:disabled { opacity:.6; cursor:wait; }
+  .error { color:#c0392b; font-size:14px; min-height:20px; margin-top:8px; }
+  .aviso { font-size:13px; color:var(--gris); margin-top:12px; }
+  #chat { height:60vh; overflow-y:auto; display:flex; flex-direction:column; gap:10px; padding:4px; }
+  .msg { max-width:85%; padding:10px 12px; border-radius:10px; white-space:pre-wrap; line-height:1.4; font-size:15px; }
+  .yo { align-self:flex-end; background:var(--verde); color:#fff; }
+  .ia { align-self:flex-start; background:var(--suave); border:1px solid #e3e6e5; }
+  .fila { display:flex; gap:8px; margin-top:12px; } .fila textarea { flex:1; height:48px; resize:none; }
+  .oculto { display:none; }
+</style>
+</head>
+<body>
+<div class="caja">
+  <header>
+    <h1>Next<b>Link</b> · Asistente docente</h1>
+    <div id="quien" class="oculto"><span id="quienTxt"></span> <button class="sec" id="salir">Cerrar sesión</button></div>
+  </header>
+
+  <!-- 1. Login -->
+  <form id="vistaLogin" class="tarjeta">
+    <strong>Iniciar sesión</strong>
+    <label for="docente">Código de docente</label>
+    <input id="docente" placeholder="DOC-01" autocomplete="username" required>
+    <label for="contrasena">Contraseña</label>
+    <input id="contrasena" type="password" autocomplete="current-password" required>
+    <div class="error" id="errorLogin"></div>
+    <button id="entrar">Entrar</button>
+    <p class="aviso">Demo con docentes y estudiantes ficticios. Nunca uses datos reales.</p>
+  </form>
+
+  <!-- 2. Chat con el agente -->
+  <section id="vistaChat" class="tarjeta oculto">
+    <div id="chat"></div>
+    <div class="fila">
+      <textarea id="pregunta" placeholder="Ej.: ¿Qué estudiantes están peor en mi materia?"></textarea>
+      <button id="enviar">Enviar</button>
+    </div>
+    <p class="aviso">Ningún mensaje a familias sale sin que escribas «confirmo».</p>
+  </section>
+</div>
+
+<script>
+// Configuración: URLs de n8n (no son secretas; la seguridad está en el token de sesión).
+const N8N = 'https://nextlink.app.n8n.cloud';
+const URL_LOGIN = N8N + '/webhook/sd/login';
+const URL_CHAT  = N8N + '/webhook/2d72bf99-5627-4d3f-91b4-7e7610c5dca6/chat';
+
+const $ = id => document.getElementById(id);
+const leer = () => { try { return JSON.parse(sessionStorage.getItem('nl_sesion') || 'null'); } catch { return null; } };
+const guardar = s => { try { s ? sessionStorage.setItem('nl_sesion', JSON.stringify(s)) : sessionStorage.removeItem('nl_sesion'); } catch {} };
+
+function mostrar() {
+  const s = leer();
+  const valida = s && s.token && Date.parse(s.expira) > Date.now();
+  if (!valida) guardar(null);
+  $('vistaLogin').classList.toggle('oculto', !!valida);
+  $('vistaChat').classList.toggle('oculto', !valida);
+  $('quien').classList.toggle('oculto', !valida);
+  if (valida) {
+    $('quienTxt').textContent = s.nombre + ' · ' + s.docente + ' · ' + s.materia;
+    if (!$('chat').children.length) burbuja('ia', 'Hola, ' + s.nombre + '. Solo veo a tus estudiantes (' + s.materia + '). ¿En qué te ayudo?');
+  }
+}
+
+$('vistaLogin').addEventListener('submit', async e => {
+  e.preventDefault();
+  $('errorLogin').textContent = ''; $('entrar').disabled = true;
+  try {
+    const r = await fetch(URL_LOGIN, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ docente: $('docente').value.trim(), contrasena: $('contrasena').value }) });
+    const d = await r.json();
+    if (!d.ok) throw new Error(d.error || 'No se pudo iniciar sesión');
+    guardar({ token: d.token, docente: d.docente, nombre: d.nombre, materia: d.materia, expira: d.expira,
+              chatId: crypto.randomUUID() });
+    $('contrasena').value = '';
+    mostrar();
+  } catch (err) { $('errorLogin').textContent = err.message; }
+  finally { $('entrar').disabled = false; }
+});
+
+$('salir').addEventListener('click', () => { guardar(null); $('chat').innerHTML = ''; mostrar(); });
+
+function burbuja(quien, texto) {
+  const div = document.createElement('div');
+  div.className = 'msg ' + quien; div.textContent = texto;
+  $('chat').appendChild(div); $('chat').scrollTop = $('chat').scrollHeight;
+  return div;
+}
+
+async function preguntar() {
+  const s = leer(); const texto = $('pregunta').value.trim();
+  if (!s || !texto) return;
+  $('pregunta').value = ''; burbuja('yo', texto);
+  const espera = burbuja('ia', 'Pensando…'); $('enviar').disabled = true;
+  try {
+    const r = await fetch(URL_CHAT, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'sendMessage', sessionId: s.chatId, chatInput: texto, metadata: { token: s.token } }) });
+    const d = await r.json();
+    espera.textContent = d.output || 'Sin respuesta del agente.';
+    if (/sesión no es válida/.test(d.output || '')) { guardar(null); setTimeout(mostrar, 1500); }
+  } catch (err) { espera.textContent = 'No pude conectar con el agente: ' + err.message; }
+  finally { $('enviar').disabled = false; }
+}
+$('enviar').addEventListener('click', preguntar);
+$('pregunta').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); preguntar(); } });
+
+mostrar();
+</script>
+</body>
+</html>

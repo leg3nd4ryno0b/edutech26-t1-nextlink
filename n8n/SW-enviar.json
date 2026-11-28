@@ -1,0 +1,535 @@
+{
+  "name": "SW-enviar",
+  "nodes": [
+    {
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "docente"
+            },
+            {
+              "name": "est"
+            },
+            {
+              "name": "destinatario"
+            },
+            {
+              "name": "texto"
+            },
+            {
+              "name": "chatInput"
+            }
+          ]
+        }
+      },
+      "id": "fc6c0a54-881a-4209-90bc-0f396299041a",
+      "name": "Inicio",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// SW-enviar · Candado 1: el docente tiene que haber escrito \"confirmo\" (o \"sí, envía\").\n// Esto es CÓDIGO, no una instrucción a la IA: la IA no puede saltárselo.\nconst e = $('Inicio').first().json;\nconst limpio = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g, '');\nconst chat = limpio(e.chatInput);\nconst confirmo = (/\\bconfirmo\\b/.test(chat) || /\\bsi,? envia\\b/.test(chat)) && !/\\bno (lo )?confirmo\\b/.test(chat);\nconst m = String(e.est || '').match(/(\\d{1,3})/);\nconst est = m ? 'EST-' + m[1].padStart(3, '0') : '';\nlet destinatario = limpio(e.destinatario).replace(/[^a-z]/g, '');\nif (destinatario.startsWith('represent') || destinatario.startsWith('famil') || destinatario.startsWith('madre')) destinatario = 'padre';\nif (destinatario.startsWith('coord')) destinatario = 'coordinacion';\nif (destinatario.startsWith('mentor')) destinatario = 'mentoria';\nconst PERMITIDOS = ['estudiante', 'mentoria', 'coordinacion', 'padre', 'dece'];\nlet error = '';\nif (!confirmo) error = 'No envié nada: el docente todavía no escribió \"confirmo\". Muéstrale el borrador y pídele que escriba \"confirmo\".';\nelse if (!est) error = 'Falta el código del estudiante (EST-###).';\nelse if (!PERMITIDOS.includes(destinatario)) error = `Destinatario no válido: usa ${PERMITIDOS.join(', ')}.`;\nelse if (destinatario !== 'dece' && !String(e.texto || '').trim()) error = 'Falta el texto del mensaje.';\nreturn [{ json: { pasa: !error, error, docente: String(e.docente || '').toUpperCase(), est, destinatario, texto: String(e.texto || '').trim() } }];\n"
+      },
+      "id": "96601e82-7edf-48af-add1-b435dafe992e",
+      "name": "Revisar confirmación",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        224,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c0c9f61c-3276-4c1d-a3ea-a979d0cf6bab",
+              "leftValue": "={{ $json.pasa }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "e8639478-b255-47f4-86ca-5f57cfb07c51",
+      "name": "¿Escribió confirmo?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        448,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_resumen"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "docente",
+              "keyValue": "={{ $json.docente }}"
+            },
+            {
+              "keyName": "est",
+              "keyValue": "={{ $json.est }}"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "id": "575d3ac5-8b11-4a78-a705-b43cc5b08ae4",
+      "name": "Buscar estudiante",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        656,
+        -96
+      ],
+      "executeOnce": true,
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "jsCode": "// SW-enviar · Candado 2: el estudiante tiene que ser del docente. Y arma el mensaje final.\nconst d = $('Revisar confirmación').first().json;\nconst filas = $('Buscar estudiante').all().map(i => i.json).filter(r => r.est === d.est && r.docente === d.docente);\nif (!filas.length) return [{ json: { pasa: false, error: `${d.est} no está en los cursos de ${d.docente}. No envié nada.` } }];\nconst r = filas[0];\nconst NOMBRE = { estudiante: 'Estudiante', mentoria: 'Mentoría', coordinacion: 'Coordinación académica', padre: 'Padre o representante', dece: 'DECE' };\nlet texto = d.texto;\nif (d.destinatario === 'dece') {\n  // Plantilla neutra fija (la IA NO redacta lo del DECE). Sin datos sensibles.\n  texto = `Estimado equipo DECE: el/la docente ${d.docente} solicita una reunión para revisar el seguimiento académico de ${d.est} (${r.curso} ${r.paralelo}, ${r.materia}). ` +\n    `El caso ya pasó por los niveles docente, mentoría, coordinación académica y padre/representante. ` +\n    `Por favor, coordinen una fecha. Este mensaje no incluye información sensible.`;\n}\nconst mensaje = `🔔 NextLink · DEMO con datos ficticios\\nPara: ${NOMBRE[d.destinatario]} de ${d.est}\\n\\n${texto}\\n\\n— Enviado por ${d.docente}, con su confirmación.`;\nreturn [{ json: { pasa: true, docente: d.docente, est: d.est, destinatario: d.destinatario, texto, mensaje } }];\n"
+      },
+      "id": "e1850487-8272-4e53-a756-19a8b018367f",
+      "name": "Revisar estudiante",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        896,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "adb80815-b08b-4b26-b5a4-14ad250325cb",
+              "leftValue": "={{ $json.pasa }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "afaf2cb0-15d8-4f81-abbb-48de89ff813b",
+      "name": "¿Es su estudiante?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1104,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Arma la fila para la bitácora nl_envios.\nconst d = $('Revisar estudiante').first().json;\nconst t = $input.first().json;\nconst enviado = !t.error && t.id !== undefined && Array.isArray(t.labelIds);\nreturn [{ json: { ts: new Date().toISOString(), docente: d.docente, est: d.est, destinatario: d.destinatario, texto: d.texto, canal: 'correo', estado: enviado ? 'enviado' : 'simulado' } }];\n"
+      },
+      "id": "c9f89965-ce88-4d47-9b34-44ccd01c6df9",
+      "name": "Fila para bitácora",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1984,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_envios"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "ts",
+              "displayName": "ts",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "destinatario",
+              "displayName": "destinatario",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "texto",
+              "displayName": "texto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "canal",
+              "displayName": "canal",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "estado",
+              "displayName": "estado",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "f28e5ec0-fd46-49ce-8638-34f9a734df49",
+      "name": "Guardar en nl_envios",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2208,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const f = $('Fila para bitácora').first().json;\nreturn [{ json: { ok: true, estado: f.estado, canal: 'correo', est: f.est, destinatario: f.destinatario,\n  nota: f.estado === 'enviado' ? 'Correo enviado (a la dirección de prueba) y registrado.' : 'Gmail no está conectado o no hay dirección de prueba: quedó registrado como simulado.' } }];\n"
+      },
+      "id": "46fbacf3-569c-402e-b8a7-336cbce30f99",
+      "name": "Respuesta OK",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2416,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{ json: { ok: false, error: $input.first().json.error || 'No se envió.' } }];\n"
+      },
+      "id": "06b71885-e7f7-415a-8e89-2b1225970f27",
+      "name": "Respuesta NO (no se envió)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1328,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Todo mensaje confirmado sale por CORREO (Gmail). SOLO DATOS FICTICIOS.\n// Nunca se usan correos reales de familias ni de estudiantes. Cada destinatario tiene una dirección ficticia (.test, no existe).\n// Para la demo, pon aquí una dirección de PRUEBA del equipo: todos los correos llegarán ahí.\n// Si queda vacía, no se envía nada y queda registrado como simulado.\nconst CORREO_PRUEBA = '';\nconst d = $('Revisar estudiante').first().json;\nconst e = d.est.toLowerCase().replace('-', '');\nconst FICTICIO = {\n  padre: `representante.${e}@demo-nextlink.test`,\n  estudiante: `${e}@demo-nextlink.test`,\n  mentoria: `mentoria.${e}@demo-nextlink.test`,\n  coordinacion: 'coordinacion@demo-nextlink.test',\n  dece: 'dece@demo-nextlink.test'\n};\nconst ficticio = FICTICIO[d.destinatario] || `contacto.${e}@demo-nextlink.test`;\nconst asunto = `NextLink (DEMO) · Seguimiento de ${d.est}`;\nconst cuerpo = d.mensaje + `\\n\\n(Destinatario ficticio: ${ficticio}. Correo de demostración con datos sintéticos.)`;\nreturn [{ json: { para: CORREO_PRUEBA.trim(), para_ficticio: ficticio, asunto, cuerpo } }];\n"
+      },
+      "id": "af51f55e-18cf-4b0f-a1d8-b380125c29a7",
+      "name": "Preparar correo",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1328,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "combinator": "and",
+          "conditions": [
+            {
+              "id": "7b1f0e2a-5c3d-4e8f-9a01-correo000002",
+              "leftValue": "={{ $json.para }}",
+              "operator": {
+                "operation": "notEmpty",
+                "singleValue": true,
+                "type": "string"
+              },
+              "rightValue": ""
+            }
+          ],
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          }
+        },
+        "options": {}
+      },
+      "id": "09934f3e-a465-4282-8ffd-0b2cbdda1554",
+      "name": "¿Hay correo de prueba?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1536,
+        -192
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.para }}",
+        "subject": "={{ $json.asunto }}",
+        "emailType": "text",
+        "message": "={{ $json.cuerpo }}",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "NextLink Demo"
+        }
+      },
+      "id": "c71b046b-e6e4-4edd-bafc-8498b406c43d",
+      "name": "Enviar correo (Gmail)",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1760,
+        -304
+      ],
+      "webhookId": "f402873e-80df-4dd7-91e1-c82fc7acb410",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "a2rQvMke1XMJDsDc",
+          "name": "Gmail account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Inicio": {
+      "main": [
+        [
+          {
+            "node": "Revisar confirmación",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Revisar confirmación": {
+      "main": [
+        [
+          {
+            "node": "¿Escribió confirmo?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Escribió confirmo?": {
+      "main": [
+        [
+          {
+            "node": "Buscar estudiante",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respuesta NO (no se envió)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Buscar estudiante": {
+      "main": [
+        [
+          {
+            "node": "Revisar estudiante",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Revisar estudiante": {
+      "main": [
+        [
+          {
+            "node": "¿Es su estudiante?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Es su estudiante?": {
+      "main": [
+        [
+          {
+            "node": "Preparar correo",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respuesta NO (no se envió)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fila para bitácora": {
+      "main": [
+        [
+          {
+            "node": "Guardar en nl_envios",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Guardar en nl_envios": {
+      "main": [
+        [
+          {
+            "node": "Respuesta OK",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar correo": {
+      "main": [
+        [
+          {
+            "node": "¿Hay correo de prueba?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Hay correo de prueba?": {
+      "main": [
+        [
+          {
+            "node": "Enviar correo (Gmail)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Fila para bitácora",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar correo (Gmail)": {
+      "main": [
+        [
+          {
+            "node": "Fila para bitácora",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "1de6253c-eb94-45b8-ba4a-decb2ebb804e",
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp",
+    "instanceId": "b1b24ab9bfbab2a8352bf7ae19304dad8c774452f0e81f628ddc9a7a8cb34e8e"
+  },
+  "nodeGroups": [],
+  "id": "ADtuMb229E6VDwto",
+  "tags": []
+}

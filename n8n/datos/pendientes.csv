@@ -1,0 +1,156 @@
+tarea_id,docente,est,curso,paralelo,materia,motivo,fecha_inicio,fecha_limite,dia_plazo,nivel,estado,propuesta
+T-0001,DOC-09,EST-002,8vo EGB,A,Inglés,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0002,DOC-11,EST-002,8vo EGB,A,Educación Física,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0003,DOC-03,EST-005,8vo EGB,A,Lengua y Literatura,falta_injustificada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0004,DOC-05,EST-005,8vo EGB,A,Ciencias Naturales,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0005,DOC-07,EST-005,8vo EGB,A,Estudios Sociales,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0006,DOC-09,EST-005,8vo EGB,A,Inglés,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0007,DOC-11,EST-005,8vo EGB,A,Educación Física,falta_injustificada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0008,DOC-09,EST-009,8vo EGB,A,Inglés,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0009,DOC-05,EST-010,8vo EGB,A,Ciencias Naturales,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0010,DOC-11,EST-013,8vo EGB,A,Educación Física,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0011,DOC-01,EST-015,8vo EGB,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0012,DOC-07,EST-015,8vo EGB,A,Estudios Sociales,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0013,DOC-11,EST-015,8vo EGB,A,Educación Física,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0014,DOC-13,EST-015,8vo EGB,A,Educación Cultural y Artística,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0015,DOC-09,EST-016,8vo EGB,A,Inglés,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0016,DOC-02,EST-021,8vo EGB,B,Matemática,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0017,DOC-02,EST-024,8vo EGB,B,Matemática,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0018,DOC-14,EST-024,8vo EGB,B,Educación Cultural y Artística,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0019,DOC-02,EST-034,8vo EGB,B,Matemática,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0020,DOC-10,EST-035,8vo EGB,B,Inglés,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0021,DOC-14,EST-035,8vo EGB,B,Educación Cultural y Artística,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0022,DOC-02,EST-040,8vo EGB,B,Matemática,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0023,DOC-01,EST-051,9no EGB,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0024,DOC-09,EST-051,9no EGB,A,Inglés,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0025,DOC-03,EST-054,9no EGB,A,Lengua y Literatura,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0026,DOC-03,EST-058,9no EGB,A,Lengua y Literatura,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0027,DOC-05,EST-058,9no EGB,A,Ciencias Naturales,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0028,DOC-07,EST-058,9no EGB,A,Estudios Sociales,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0029,DOC-03,EST-059,9no EGB,A,Lengua y Literatura,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0030,DOC-02,EST-061,9no EGB,B,Matemática,falta_injustificada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0031,DOC-04,EST-061,9no EGB,B,Lengua y Literatura,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0032,DOC-08,EST-061,9no EGB,B,Estudios Sociales,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0033,DOC-12,EST-061,9no EGB,B,Educación Física,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0034,DOC-06,EST-062,9no EGB,B,Ciencias Naturales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0035,DOC-08,EST-064,9no EGB,B,Estudios Sociales,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0036,DOC-02,EST-065,9no EGB,B,Matemática,falta_injustificada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0037,DOC-08,EST-066,9no EGB,B,Estudios Sociales,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0038,DOC-06,EST-068,9no EGB,B,Ciencias Naturales,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0039,DOC-04,EST-075,9no EGB,B,Lengua y Literatura,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0040,DOC-10,EST-075,9no EGB,B,Inglés,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0041,DOC-12,EST-075,9no EGB,B,Educación Física,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0042,DOC-12,EST-076,9no EGB,B,Educación Física,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0043,DOC-14,EST-076,9no EGB,B,Educación Cultural y Artística,falta_injustificada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0044,DOC-12,EST-079,9no EGB,B,Educación Física,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0045,DOC-01,EST-082,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0046,DOC-07,EST-084,10mo EGB,A,Estudios Sociales,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0047,DOC-01,EST-086,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0048,DOC-03,EST-086,10mo EGB,A,Lengua y Literatura,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0049,DOC-09,EST-086,10mo EGB,A,Inglés,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0050,DOC-11,EST-086,10mo EGB,A,Educación Física,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0051,DOC-01,EST-088,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0052,DOC-01,EST-089,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0053,DOC-09,EST-089,10mo EGB,A,Inglés,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0054,DOC-13,EST-089,10mo EGB,A,Educación Cultural y Artística,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0055,DOC-05,EST-090,10mo EGB,A,Ciencias Naturales,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0056,DOC-09,EST-091,10mo EGB,A,Inglés,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0057,DOC-01,EST-092,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0058,DOC-01,EST-093,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-02,2026-01-09,9,3,vencido,derivar_dece
+T-0059,DOC-05,EST-093,10mo EGB,A,Ciencias Naturales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0060,DOC-11,EST-093,10mo EGB,A,Educación Física,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0061,DOC-13,EST-093,10mo EGB,A,Educación Cultural y Artística,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0062,DOC-01,EST-096,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0063,DOC-05,EST-096,10mo EGB,A,Ciencias Naturales,falta_injustificada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0064,DOC-03,EST-099,10mo EGB,A,Lengua y Literatura,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0065,DOC-09,EST-099,10mo EGB,A,Inglés,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0066,DOC-11,EST-099,10mo EGB,A,Educación Física,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0067,DOC-13,EST-099,10mo EGB,A,Educación Cultural y Artística,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0068,DOC-01,EST-100,10mo EGB,A,Matemática,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0069,DOC-06,EST-101,10mo EGB,B,Ciencias Naturales,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0070,DOC-02,EST-105,10mo EGB,B,Matemática,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0071,DOC-08,EST-108,10mo EGB,B,Estudios Sociales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0072,DOC-06,EST-110,10mo EGB,B,Ciencias Naturales,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0073,DOC-06,EST-112,10mo EGB,B,Ciencias Naturales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0074,DOC-14,EST-112,10mo EGB,B,Educación Cultural y Artística,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0075,DOC-10,EST-113,10mo EGB,B,Inglés,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0076,DOC-08,EST-114,10mo EGB,B,Estudios Sociales,falta_injustificada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0077,DOC-08,EST-116,10mo EGB,B,Estudios Sociales,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0078,DOC-08,EST-117,10mo EGB,B,Estudios Sociales,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0079,DOC-08,EST-118,10mo EGB,B,Estudios Sociales,falta_injustificada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0080,DOC-12,EST-120,10mo EGB,B,Educación Física,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0081,DOC-01,EST-121,1ro BGU,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0082,DOC-13,EST-121,1ro BGU,A,Educación Cultural y Artística,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0083,DOC-07,EST-122,1ro BGU,A,Estudios Sociales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0084,DOC-09,EST-123,1ro BGU,A,Inglés,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0085,DOC-09,EST-124,1ro BGU,A,Inglés,falta_injustificada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0086,DOC-11,EST-124,1ro BGU,A,Educación Física,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0087,DOC-13,EST-124,1ro BGU,A,Educación Cultural y Artística,falta_injustificada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0088,DOC-01,EST-125,1ro BGU,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0089,DOC-07,EST-125,1ro BGU,A,Estudios Sociales,falta_injustificada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0090,DOC-01,EST-127,1ro BGU,A,Matemática,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0091,DOC-05,EST-127,1ro BGU,A,Ciencias Naturales,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0092,DOC-11,EST-129,1ro BGU,A,Educación Física,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0093,DOC-03,EST-130,1ro BGU,A,Lengua y Literatura,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0094,DOC-03,EST-131,1ro BGU,A,Lengua y Literatura,falta_injustificada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0095,DOC-01,EST-132,1ro BGU,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0096,DOC-07,EST-136,1ro BGU,A,Estudios Sociales,falta_injustificada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0097,DOC-09,EST-136,1ro BGU,A,Inglés,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0098,DOC-12,EST-142,1ro BGU,B,Educación Física,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0099,DOC-04,EST-149,1ro BGU,B,Lengua y Literatura,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0100,DOC-10,EST-150,1ro BGU,B,Inglés,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0101,DOC-12,EST-153,1ro BGU,B,Educación Física,falta_injustificada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0102,DOC-06,EST-155,1ro BGU,B,Ciencias Naturales,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0103,DOC-06,EST-158,1ro BGU,B,Ciencias Naturales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0104,DOC-08,EST-158,1ro BGU,B,Estudios Sociales,falta_injustificada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0105,DOC-10,EST-158,1ro BGU,B,Inglés,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0106,DOC-14,EST-159,1ro BGU,B,Educación Cultural y Artística,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0107,DOC-04,EST-160,1ro BGU,B,Lengua y Literatura,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0108,DOC-01,EST-161,2do BGU,A,Matemática,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0109,DOC-09,EST-161,2do BGU,A,Inglés,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0110,DOC-11,EST-164,2do BGU,A,Educación Física,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0111,DOC-01,EST-170,2do BGU,A,Matemática,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0112,DOC-05,EST-170,2do BGU,A,Ciencias Naturales,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0113,DOC-07,EST-170,2do BGU,A,Estudios Sociales,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0114,DOC-03,EST-172,2do BGU,A,Lengua y Literatura,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0115,DOC-13,EST-175,2do BGU,A,Educación Cultural y Artística,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0116,DOC-11,EST-177,2do BGU,A,Educación Física,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0117,DOC-09,EST-178,2do BGU,A,Inglés,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0118,DOC-11,EST-179,2do BGU,A,Educación Física,falta_injustificada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0119,DOC-08,EST-182,2do BGU,B,Estudios Sociales,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0120,DOC-10,EST-182,2do BGU,B,Inglés,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0121,DOC-12,EST-182,2do BGU,B,Educación Física,tarea_no_entregada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0122,DOC-14,EST-182,2do BGU,B,Educación Cultural y Artística,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0123,DOC-02,EST-184,2do BGU,B,Matemática,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0124,DOC-06,EST-186,2do BGU,B,Ciencias Naturales,tarea_no_entregada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0125,DOC-02,EST-187,2do BGU,B,Matemática,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0126,DOC-04,EST-187,2do BGU,B,Lengua y Literatura,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0127,DOC-08,EST-187,2do BGU,B,Estudios Sociales,falta_injustificada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0128,DOC-10,EST-187,2do BGU,B,Inglés,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0129,DOC-12,EST-187,2do BGU,B,Educación Física,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0130,DOC-08,EST-190,2do BGU,B,Estudios Sociales,falta_injustificada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0131,DOC-02,EST-194,2do BGU,B,Matemática,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0132,DOC-04,EST-200,2do BGU,B,Lengua y Literatura,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0133,DOC-10,EST-200,2do BGU,B,Inglés,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0134,DOC-11,EST-202,3ro BGU,A,Educación Física,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0135,DOC-03,EST-208,3ro BGU,A,Lengua y Literatura,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0136,DOC-09,EST-208,3ro BGU,A,Inglés,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0137,DOC-07,EST-209,3ro BGU,A,Estudios Sociales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0138,DOC-09,EST-209,3ro BGU,A,Inglés,falta_injustificada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0139,DOC-11,EST-213,3ro BGU,A,Educación Física,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0140,DOC-01,EST-214,3ro BGU,A,Matemática,tarea_no_entregada,2026-01-02,2026-01-09,9,1,vencido,escalar_coordinacion
+T-0141,DOC-09,EST-216,3ro BGU,A,Inglés,falta_injustificada,2026-01-07,2026-01-14,6,1,vencido,escalar_coordinacion
+T-0142,DOC-04,EST-225,3ro BGU,B,Lengua y Literatura,falta_injustificada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0143,DOC-12,EST-225,3ro BGU,B,Educación Física,falta_injustificada,2026-01-09,2026-01-16,4,0,en_plazo,recordatorio
+T-0144,DOC-04,EST-226,3ro BGU,B,Lengua y Literatura,tarea_no_entregada,2026-01-05,2026-01-12,8,1,vencido,escalar_coordinacion
+T-0145,DOC-06,EST-230,3ro BGU,B,Ciencias Naturales,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0146,DOC-12,EST-230,3ro BGU,B,Educación Física,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0147,DOC-08,EST-232,3ro BGU,B,Estudios Sociales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0148,DOC-02,EST-235,3ro BGU,B,Matemática,tarea_no_entregada,2026-01-06,2026-01-13,7,1,vencido,escalar_coordinacion
+T-0149,DOC-06,EST-235,3ro BGU,B,Ciencias Naturales,tarea_no_entregada,2026-01-08,2026-01-15,5,0,en_plazo,recordatorio
+T-0150,DOC-14,EST-235,3ro BGU,B,Educación Cultural y Artística,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0151,DOC-08,EST-236,3ro BGU,B,Estudios Sociales,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0152,DOC-04,EST-237,3ro BGU,B,Lengua y Literatura,tarea_no_entregada,2026-01-14,2026-01-21,1,0,en_plazo,recordatorio
+T-0153,DOC-06,EST-239,3ro BGU,B,Ciencias Naturales,tarea_no_entregada,2026-01-12,2026-01-19,3,0,en_plazo,recordatorio
+T-0154,DOC-12,EST-239,3ro BGU,B,Educación Física,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio
+T-0155,DOC-02,EST-240,3ro BGU,B,Matemática,tarea_no_entregada,2026-01-13,2026-01-20,2,0,en_plazo,recordatorio

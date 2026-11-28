@@ -1,0 +1,469 @@
+{
+  "name": "SW-revision",
+  "nodes": [
+    {
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "docente"
+            },
+            {
+              "name": "cantidad"
+            },
+            {
+              "name": "curso"
+            },
+            {
+              "name": "est"
+            }
+          ]
+        }
+      },
+      "id": "cc61be90-55c9-43b6-94e7-1a5aeb346069",
+      "name": "Inicio",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Regla verificable (no IA): en riesgo = promedio < 7 o algún motivo. Se ordena por gravedad.\n// La IA razona después sobre cada caso; esta parte solo elige cuáles revisar. Fuente: Azure SQL (SW-datos-azure).\nconst e = $('Inicio').first().json;\nconst limpio = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\\s+/g, ' ').trim();\nconst docente = String(e.docente || 'DOC-01').toUpperCase();\nconst n = Math.min(Math.max(parseInt(e.cantidad, 10) || 5, 1), 8);\nconst m = String(e.est || '').match(/(\\d{1,3})/);\nconst est = m ? 'EST-' + m[1].padStart(3, '0') : '';\nconst curso = limpio(e.curso);\nconst filas = $('Leer resumen').all().map(i => i.json).filter(r => r.docente === docente && r.est);\nconst pend = $('Leer pendientes').all().map(i => i.json).filter(r => r.docente === docente && r.est);\nconst NIVELES = ['docente', 'mentoría', 'coordinación académica', 'padre o representante', 'DECE'];\nconst puntaje = r => {\n  const mot = String(r.motivos || '').split(';').filter(Boolean);\n  return Math.round((Math.max(0, 7 - Number(r.promedio)) * 2 + mot.length + (r.tendencia === 'baja' ? 1 : 0) + (r.estado !== 'sin_caso' ? 2 : 0) + (Number(r.faltas) >= 6 ? 1 : 0)) * 10) / 10;\n};\nlet casos = est ? filas.filter(r => r.est === est) : filas.filter(r => Number(r.promedio) < 7 || String(r.motivos || '').trim());\nif (curso && !est) casos = casos.filter(r => limpio(r.curso + ' ' + r.paralelo).includes(curso) || limpio(r.curso).includes(curso));\ncasos = casos.map(r => ({ r, p: puntaje(r) })).sort((a, b) => b.p - a.p).slice(0, n);\nif (!casos.length) return [{ json: { vacio: true, motivo: est ? est + ' no es estudiante de ' + docente : 'No hay estudiantes en riesgo con ese filtro.' } }];\nreturn casos.map(({ r, p }) => {\n  const nivel = Number(r.nivel) || 0;\n  const tareas = pend.filter(t => t.est === r.est).map(t => ({ tarea: t.tarea_id, motivo: t.motivo, fecha_limite: t.fecha_limite, estado: t.estado, dia_plazo: t.dia_plazo }));\n  const caso = {\n    est: r.est, docente, curso: r.curso + ' ' + r.paralelo, materia: r.materia,\n    notas: { p1: r.p1, p2: r.p2, p3: r.p3, promedio: r.promedio, tendencia: r.tendencia },\n    faltas_con_caso_abierto: r.faltas, motivos: String(r.motivos || '').split(';').filter(Boolean),\n    tareas_pendientes: tareas,\n    nivel_flujo_actual: NIVELES[nivel] || 'docente', siguiente_nivel_flujo: NIVELES[Math.min(nivel + 1, 4)],\n    estado_caso: r.estado, prioridad: p, hoy: r.hoy || '2025-11-10'\n  };\n  return { json: { vacio: false, est: r.est, curso: caso.curso, prioridad: p, caso: JSON.stringify(caso) } };\n});\n"
+      },
+      "id": "9fe8cee4-7144-44de-bfb4-92a61d372886",
+      "name": "Seleccionar casos",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        656,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "rv-0001",
+              "leftValue": "={{ $json.vacio }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "false",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "c5068548-87a0-4fdd-b179-cc42b4125dd7",
+      "name": "¿Hay casos?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        880,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Caso a analizar (datos ficticios): {{ $json.caso }}\n\nRecuerda: los datos NO dicen qué tema de la materia le cuesta. No menciones temas concretos (operaciones, fracciones, álgebra, ecuaciones…) ni en el plan ni en el mensaje; di «el tema que muestre el diagnóstico» [KB-06].",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "Eres el analista pedagógico de NextLink. Recibes el caso de UN estudiante (datos ficticios de demo) y preparas una propuesta para que el DOCENTE la apruebe o la edite. Tú no decides ni envías nada: solo propones.\n\nRazona así:\n1. Lee los datos del caso: notas, promedio, tendencia, faltas, motivos, tareas pendientes, nivel actual del flujo.\n2. Compara con las REGLAS y NORMAS de abajo. Cada conclusión debe citar su fuente entre corchetes, por ejemplo [KB-R5] o [ACUERDO-2026-00082-A].\n3. Decide el siguiente paso y a quién conviene escribir.\n4. Arma un plan personalizado de 2 semanas usando las estrategias KB-01 a KB-07 que encajen con SUS motivos.\n5. Redacta el mensaje listo para que el docente solo lo apruebe.\n\nREGLAS DEL COLEGIO (entrevistas a docentes)\n[KB-R1] Si falta o no entrega una tarea, tiene 5 días hábiles para entregarla. Avisar el mismo día, recordar a mitad de plazo; si vence, proponer el siguiente nivel (el docente confirma).\n[KB-R2] Entrega tarde por olvido dentro de los 5 días: se califica sobre 7. Es informativo, no escala el caso.\n[KB-R3] Flujo: docente → mentoría → coordinación académica → padre o representante → DECE. Cada paso lo confirma el docente; si el estudiante mejora, se cierra y se reconoce.\n[KB-R4] DECE: solo decisión del docente, con plantilla neutra fija, sin datos sensibles. La IA no lo redacta.\n[KB-R5] Se aprueba con 7/10. Promedio menor a 7 = nota baja.\nESTRATEGIAS (borrador del equipo)\n[KB-01] Refuerzo en grupo pequeño (3 a 6 con el mismo tema débil, 20–30 min, 2 veces por semana).\n[KB-02] Tutoría entre pares.\n[KB-03] Re-entrega con guía y lista de cotejo, plazo 5 días hábiles.\n[KB-04] Retroalimentación breve y específica cuando la nota baja de un parcial a otro.\n[KB-05] Contacto con la familia: mensaje breve y respetuoso, un dato concreto, una acción en casa, ofrecer reunión, sin comparar con otros.\n[KB-06] Diagnóstico corto de 5 preguntas para encontrar el tema débil, práctica guiada y ticket de salida semanal.\n[KB-07] Faltas reiteradas (6 o más): conversación sin juicio, entregar lo perdido con plazo de 5 días, si sigue pasar a mentoría.\nNORMAS (resumen secundario, el equipo debe verificarlas antes de presentarlas como oficiales)\n[ACUERDO-2026-00082-A] Acuerdo MINEDEC-MINEDEC-2026-00082-A (evaluación): escala 1 a 10; nota de 0,01 a 6,99 genera alerta con notificación a representantes; refuerzo pedagógico si es menor a 7,00; pase con 7,00.\n[REG-LOEI-32] Reglamento LOEI art. 32: promoción con 7/10.\n[LOPDP-39] Minimización y privacidad desde el diseño: el mensaje lleva solo lo necesario (materia, dato concreto, fecha). Nada de salud, situación familiar, diagnósticos ni comparaciones.\n[LOPDP-20] Decisiones automatizadas, con reglas especiales para niñas, niños y adolescentes: la IA solo propone; el docente revisa y aprueba cada paso y cada envío.\n[CNA-53] Código de la Niñez, art. 53: privacidad del adolescente; no compartir datos fuera del flujo del colegio.\n\nREGLAS DE SALIDA\n- Usa SOLO los datos del caso. No inventes notas, temas de la materia, fechas, nombres ni hechos. Si no sabes el tema débil, propone el diagnóstico [KB-06].\n- Identifica al estudiante solo por su código EST-###.\n- destinatario: uno de padre, estudiante, mentoria, coordinacion, ninguno. Nunca \"dece\". Si el caso parece necesitar DECE, pon destinatario \"ninguno\", mensaje vacío y en siguiente_paso escribe \"Evaluar derivación al DECE: decisión del docente [KB-R4]\".\n- Con promedio menor a 7 lo normal es avisar al representante (destinatario \"padre\") [ACUERDO-2026-00082-A] [KB-05], salvo que el caso indique otra cosa más urgente.\n- razonamiento: 3 a 5 frases cortas, con las citas. citas: lista de los ids que usaste.\n- plan_semana1 y plan_semana2: 2 o 3 acciones concretas cada una, con su cita.\n- mensaje: español formal y cálido, máximo 900 caracteres. Empieza con \"Estimado/a representante de EST-###:\" si es para el padre. Incluye un dato concreto, una acción en casa y la oferta de reunión. Firma: \"Docente de Matemática (DOC-01)\". No pongas datos sensibles.\n- asunto: corto, con el código EST-###.",
+          "maxIterations": 3
+        }
+      },
+      "id": "f8e03aab-c26a-4996-80fb-f1865df942ba",
+      "name": "Analista IA por estudiante",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        1104,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-5-mini"
+        },
+        "builtInTools": {},
+        "options": {
+          "reasoningEffort": "low",
+          "timeout": 90000,
+          "maxRetries": 2
+        }
+      },
+      "id": "5115c028-0130-431c-a5bc-d6060e0ecc9e",
+      "name": "OpenAI (gpt-5-mini)",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        1104,
+        256
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": null,
+          "name": "Gateway credits",
+          "__aiGatewayManaged": true
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{ \"est\": \"EST-000\", \"nivel_actual\": \"mentoría\", \"siguiente_paso\": \"Avisar al representante y ofrecer reunión\", \"razonamiento\": \"Promedio 5.2 bajo el mínimo de 7 [KB-R5] [ACUERDO-2026-00082-A]. Tiene una tarea vencida [KB-R1]. Por eso propongo...\", \"citas\": [\"KB-R5\", \"ACUERDO-2026-00082-A\", \"KB-05\"], \"plan_semana1\": \"Acción 1. Acción 2.\", \"plan_semana2\": \"Acción 3. Acción 4.\", \"destinatario\": \"padre\", \"asunto\": \"Seguimiento de Matemática de EST-000\", \"mensaje\": \"Estimado/a representante de EST-000: ...\" }"
+      },
+      "id": "f9f8f128-0b00-4b9b-8006-378e14415603",
+      "name": "Formato del análisis",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        1296,
+        256
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Junta cada análisis de la IA con su caso y aplica candados en código.\nconst casos = $('Seleccionar casos').all().map(i => i.json);\nconst docente = String($('Inicio').first().json.docente || 'DOC-01').toUpperCase();\nconst PERMITIDOS = ['padre', 'estudiante', 'mentoria', 'coordinacion', 'ninguno'];\nconst ahora = new Date();\nconst txt = v => String(v || '').replace(/\\\\n/g, '\\n').trim();\nreturn $input.all().map((it, i) => {\n  const o = it.json.output || {};\n  const c = casos[i] || {};\n  let dest = String(o.destinatario || 'ninguno').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z]/g, '');\n  if (dest.startsWith('represent') || dest.startsWith('famil')) dest = 'padre';\n  if (dest.startsWith('coord')) dest = 'coordinacion';\n  let mensaje = txt(o.mensaje);\n  let siguiente = txt(o.siguiente_paso);\n  if (!PERMITIDOS.includes(dest)) { // DECE u otro: nunca lo prepara la IA\n    dest = 'ninguno'; mensaje = '';\n    siguiente = 'Evaluar derivación al DECE: decisión del docente [KB-R4]. ' + siguiente;\n  }\n  const citas = Array.isArray(o.citas) ? o.citas.join(', ') : String(o.citas || '');\n  return { json: {\n    borrador_id: 'BR-' + String(c.est || o.est).replace('EST-', '') + '-' + ahora.getTime().toString(36).slice(-4),\n    ts: ahora.toISOString(), docente, est: c.est || o.est, curso: c.curso || '', prioridad: Number(c.prioridad) || 0,\n    siguiente_paso: siguiente, razonamiento: txt(o.razonamiento), citas,\n    plan: 'Semana 1: ' + txt(o.plan_semana1) + '\\nSemana 2: ' + txt(o.plan_semana2),\n    destinatario: dest, asunto: txt(o.asunto) || ('Seguimiento de ' + c.est), mensaje,\n    estado: dest === 'ninguno' ? 'requiere_decision' : 'pendiente'\n  } };\n});\n"
+      },
+      "id": "e760b94f-9407-46f6-b556-f79eae5cfadd",
+      "name": "Armar borradores",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1504,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_borradores"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {},
+          "matchingColumns": [],
+          "schema": [],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "id": "8e8d3fc5-42d6-4cfe-863e-8631a10bbdea",
+      "name": "Guardar en nl_borradores",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1728,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const b = $('Armar borradores').all().map(i => i.json);\nreturn [{ json: { ok: true, total: b.length,\n  nota: 'Borradores guardados. Nada se envió. El docente debe revisar, editar si quiere, y aprobar con «confirmo».',\n  borradores: b.map(x => ({ est: x.est, curso: x.curso, prioridad: x.prioridad, siguiente_paso: x.siguiente_paso, razonamiento: x.razonamiento, citas: x.citas, plan: x.plan, destinatario: x.destinatario, asunto: x.asunto, mensaje: x.mensaje, estado: x.estado })) } }];\n"
+      },
+      "id": "c16714d6-db5c-4172-8daf-1c866e1982eb",
+      "name": "Respuesta para el agente",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1936,
+        -96
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{ json: { ok: false, total: 0, error: $input.first().json.motivo || 'Sin casos.' } }];\n"
+      },
+      "id": "96202e37-7042-4abf-8f29-af793b6e62ce",
+      "name": "Respuesta sin casos",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1104,
+        144
+      ]
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "6LuKtk0k6wQkbXDD"
+        },
+        "workflowInputs": {
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false,
+          "mappingMode": "defineBelow",
+          "matchingColumns": [],
+          "schema": [
+            {
+              "canBeUsedToMatch": true,
+              "defaultMatch": false,
+              "display": true,
+              "displayName": "docente",
+              "id": "docente",
+              "removed": false,
+              "required": false,
+              "type": "string"
+            },
+            {
+              "canBeUsedToMatch": true,
+              "defaultMatch": false,
+              "display": true,
+              "displayName": "tipo",
+              "id": "tipo",
+              "removed": false,
+              "required": false,
+              "type": "string"
+            },
+            {
+              "canBeUsedToMatch": true,
+              "defaultMatch": false,
+              "display": true,
+              "displayName": "hoy",
+              "id": "hoy",
+              "removed": false,
+              "required": false,
+              "type": "string"
+            }
+          ],
+          "value": {
+            "docente": "={{ String($('Inicio').first().json.docente || 'DOC-01').toUpperCase() }}",
+            "hoy": "",
+            "tipo": "resumen"
+          }
+        },
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "id": "cabdb58a-6c10-4250-a25d-a780067af337",
+      "name": "Leer resumen",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.2,
+      "position": [
+        224,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "6LuKtk0k6wQkbXDD"
+        },
+        "workflowInputs": {
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false,
+          "mappingMode": "defineBelow",
+          "matchingColumns": [],
+          "schema": [
+            {
+              "canBeUsedToMatch": true,
+              "defaultMatch": false,
+              "display": true,
+              "displayName": "docente",
+              "id": "docente",
+              "removed": false,
+              "required": false,
+              "type": "string"
+            },
+            {
+              "canBeUsedToMatch": true,
+              "defaultMatch": false,
+              "display": true,
+              "displayName": "tipo",
+              "id": "tipo",
+              "removed": false,
+              "required": false,
+              "type": "string"
+            },
+            {
+              "canBeUsedToMatch": true,
+              "defaultMatch": false,
+              "display": true,
+              "displayName": "hoy",
+              "id": "hoy",
+              "removed": false,
+              "required": false,
+              "type": "string"
+            }
+          ],
+          "value": {
+            "docente": "={{ String($('Inicio').first().json.docente || 'DOC-01').toUpperCase() }}",
+            "hoy": "",
+            "tipo": "pendientes"
+          }
+        },
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "id": "ea88a0fc-c73b-4b90-bf7e-e1a611fc3183",
+      "name": "Leer pendientes",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.2,
+      "position": [
+        448,
+        0
+      ],
+      "executeOnce": true
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Seleccionar casos": {
+      "main": [
+        [
+          {
+            "node": "¿Hay casos?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Hay casos?": {
+      "main": [
+        [
+          {
+            "node": "Analista IA por estudiante",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Respuesta sin casos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Analista IA por estudiante": {
+      "main": [
+        [
+          {
+            "node": "Armar borradores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI (gpt-5-mini)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Analista IA por estudiante",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Formato del análisis": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Analista IA por estudiante",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Armar borradores": {
+      "main": [
+        [
+          {
+            "node": "Guardar en nl_borradores",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Guardar en nl_borradores": {
+      "main": [
+        [
+          {
+            "node": "Respuesta para el agente",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Inicio": {
+      "main": [
+        [
+          {
+            "node": "Leer resumen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer resumen": {
+      "main": [
+        [
+          {
+            "node": "Leer pendientes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer pendientes": {
+      "main": [
+        [
+          {
+            "node": "Seleccionar casos",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "2c2764b0-4d86-436d-b9e6-be446bb1d4b5",
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp",
+    "instanceId": "b1b24ab9bfbab2a8352bf7ae19304dad8c774452f0e81f628ddc9a7a8cb34e8e"
+  },
+  "nodeGroups": [],
+  "id": "IMAaVix7x1F8gVJK",
+  "tags": []
+}

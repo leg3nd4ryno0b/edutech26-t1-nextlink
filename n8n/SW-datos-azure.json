@@ -1,0 +1,186 @@
+{
+  "name": "SW-datos-azure",
+  "nodes": [
+    {
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "docente"
+            },
+            {
+              "name": "tipo"
+            },
+            {
+              "name": "hoy"
+            }
+          ]
+        }
+      },
+      "id": "dd6aa4e4-59aa-4b26-9535-5835c51fc3bc",
+      "name": "Inicio",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Solo valores validados entran a SQL. El usuario n8n_backend solo puede ejecutar api.*.\nconst e = $('Inicio').first().json;\nconst docente = String(e.docente || '').trim().toUpperCase();\nif (!/^DOC-\\d{2}$/.test(docente)) throw new Error('Docente no válido');\nconst hoy = /^\\d{4}-\\d{2}-\\d{2}$/.test(String(e.hoy || '')) ? String(e.hoy) : '2025-11-10';\nreturn [{ json: { docente, hoy, sql: \"EXEC api.Panel @Docente = '\" + docente + \"', @Hoy = '\" + hoy + \"';\" } }];"
+      },
+      "id": "f10d0efe-b902-4257-a69d-50b5b5501ca6",
+      "name": "SQL del panel",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        224,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "{{ $json.sql }}",
+        "options": {}
+      },
+      "id": "1e93ae16-2290-417c-9a51-8aa658ce3aeb",
+      "name": "Azure · Panel",
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        448,
+        0
+      ],
+      "alwaysOutputData": true,
+      "credentials": {
+        "microsoftSql": {
+          "id": "nksHAG3rIKNoBGn1",
+          "name": "Azure SQL NextLink"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Una consulta con todas las asignaciones. Antes de cada EXEC va una fila marcador con su AsignacionId.\nconst v = $('SQL del panel').first().json;\nconst filas = $input.all().map(i => i.json);\nconst asig = [...new Set(filas.filter(f => f.CasoId === undefined && f.AsignacionId).map(f => Number(f.AsignacionId)))].filter(n => Number.isInteger(n));\nconst partes = asig.map(a => \"SELECT \" + a + \" AS MarcaAsignacion; EXEC api.NotasDocente @Docente = '\" + v.docente + \"', @AsignacionId = \" + a + \", @Quimestre = 1;\");\nreturn [{ json: { sql: partes.join(' ') || 'SELECT 0 AS MarcaAsignacion;' } }];"
+      },
+      "id": "36456efb-31a2-47dc-bad3-d02fb527d584",
+      "name": "SQL de notas",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        672,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "executeQuery",
+        "query": "{{ $json.sql }}",
+        "options": {}
+      },
+      "id": "52faf8bd-0d56-40bd-960a-de5cccfb49c8",
+      "name": "Azure · Notas",
+      "type": "n8n-nodes-base.microsoftSql",
+      "typeVersion": 1.2,
+      "position": [
+        896,
+        0
+      ],
+      "alwaysOutputData": true,
+      "credentials": {
+        "microsoftSql": {
+          "id": "nksHAG3rIKNoBGn1",
+          "name": "Azure SQL NextLink"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Devuelve filas con la MISMA forma que nl_resumen / nl_pendientes, para que SW-consulta y SW-revision no cambien.\n// Fuente: Azure SQL (api.Panel + api.NotasDocente). Solo códigos EST, nunca nombres.\nconst v = $('SQL del panel').first().json;\nconst tipo = String($('Inicio').first().json.tipo || 'resumen').toLowerCase();\nconst panel = $('Azure · Panel').all().map(i => i.json);\nconst grupos = panel.filter(f => f.CasoId === undefined && f.GrupoId !== undefined);\nconst casos = panel.filter(f => f.CasoId !== undefined);\nconst porAsig = {};\nfor (const g of grupos) if (g.AsignacionId) porAsig[g.AsignacionId] = g;\nlet actual = null;\nconst notas = [];\nfor (const f of $('Azure · Notas').all().map(i => i.json)) {\n  if (f.MarcaAsignacion !== undefined) { actual = porAsig[f.MarcaAsignacion] || null; continue; }\n  if (actual && f.Codigo) notas.push({ ...f, g: actual });\n}\nconst r2 = x => Math.round(x * 100) / 100;\nconst dia = d => d ? String(d).slice(0, 10) : '';\nconst abiertos = casos.filter(c => c.Estado === 'ABIERTO');\nif (tipo.startsWith('pend')) {\n  // Tareas sin entregar = casos SIN_ENTREGA. dia_plazo = día del plazo de 5 días hábiles.\n  const out = abiertos.filter(c => c.Tipo === 'SIN_ENTREGA').map(c => {\n    const g = grupos.find(x => x.GrupoId === c.GrupoId) || {};\n    const rest = c.DiasHabilesRestantes === null || c.DiasHabilesRestantes === undefined ? 0 : Number(c.DiasHabilesRestantes);\n    return { docente: v.docente, est: c.EstudianteCodigo, curso: g.Curso || '', paralelo: g.Paralelo || '', materia: c.Materia || g.Materia || '',\n      tarea_id: c.Tarea || ('CASO-' + c.CasoId), motivo: 'tarea_no_entregada', fecha_limite: dia(c.FechaLimite),\n      dia_plazo: c.Vencido ? 5 : Math.max(1, 5 - rest), estado: c.Vencido ? 'vencido' : 'en_plazo', nivel: Math.max(0, Number(c.EtapaId) - 1), propuesta: 'ninguna', caso_id: String(c.CasoId) };\n  });\n  return out.length ? out.map(json => ({ json })) : [{ json: { vacio: true } }];\n}\nconst g = {};\nfor (const n of notas) { const k = n.Codigo + '|' + n.g.AsignacionId; (g[k] ??= { n: n, p: {} }).p[n.Parcial] = Number(n.Nota); }\nconst filas = Object.values(g).map(({ n, p }) => {\n  const est = n.Codigo; const gr = n.g;\n  const vals = [p[1], p[2], p[3]].filter(x => typeof x === 'number' && !isNaN(x));\n  const promedio = vals.length ? r2(vals.reduce((s, x) => s + x, 0) / vals.length) : 0;\n  const tendencia = vals.length >= 2 ? (vals[vals.length - 1] < vals[0] - 0.3 ? 'baja' : vals[vals.length - 1] > vals[0] + 0.3 ? 'sube' : 'estable') : 'estable';\n  const mios = abiertos.filter(c => c.EstudianteCodigo === est && c.GrupoId === gr.GrupoId);\n  const mot = new Set();\n  if (promedio < 7 || mios.some(c => c.Tipo === 'NOTA_BAJA')) mot.add('nota_baja');\n  if (tendencia === 'baja') mot.add('tendencia_baja');\n  if (mios.some(c => c.Tipo === 'SIN_ENTREGA')) mot.add('tarea_no_entregada');\n  if (mios.some(c => c.Tipo === 'FALTA')) mot.add('falta_injustificada');\n  const nivel = mios.length ? Math.max(...mios.map(c => Number(c.EtapaId) - 1)) : 0;\n  const caso = mios[0];\n  return { docente: v.docente, est, curso: gr.Curso, paralelo: gr.Paralelo, materia: gr.Materia, p1: p[1] ?? null, p2: p[2] ?? null, p3: p[3] ?? null,\n    promedio, tendencia, faltas: mios.filter(c => c.Tipo === 'FALTA').length, pendientes: mios.filter(c => c.Tipo === 'SIN_ENTREGA').length,\n    motivos: [...mot].join(';'), nivel, estado: caso ? (caso.Vencido ? 'vencido' : 'abierto') : 'sin_caso', propuesta: 'ninguna',\n    caso_id: caso ? String(caso.CasoId) : '', hoy: v.hoy, fuente: 'azure-sql' };\n});\nreturn filas.length ? filas.map(json => ({ json })) : [{ json: { vacio: true } }];"
+      },
+      "id": "2d5ccd60-32c6-4075-af8e-5b6017ed5e93",
+      "name": "Armar filas",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1120,
+        0
+      ]
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Inicio": {
+      "main": [
+        [
+          {
+            "node": "SQL del panel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SQL del panel": {
+      "main": [
+        [
+          {
+            "node": "Azure · Panel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Azure · Panel": {
+      "main": [
+        [
+          {
+            "node": "SQL de notas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SQL de notas": {
+      "main": [
+        [
+          {
+            "node": "Azure · Notas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Azure · Notas": {
+      "main": [
+        [
+          {
+            "node": "Armar filas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "74fe297e-964b-4e79-aa6c-796fd5cf8c9f",
+  "meta": {
+    "aiBuilderAssisted": true,
+    "builderVariant": "mcp",
+    "instanceId": "b1b24ab9bfbab2a8352bf7ae19304dad8c774452f0e81f628ddc9a7a8cb34e8e"
+  },
+  "nodeGroups": [],
+  "id": "6LuKtk0k6wQkbXDD",
+  "tags": []
+}
