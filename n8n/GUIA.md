@@ -9,7 +9,7 @@ Vamos a armar 4 "recetas" (workflows), en este orden:
 |---|---|---|
 | 1 | `W0-siembra.json` | Crea las 3 tablas y las llena con los datos ficticios |
 | 2 | `SW-consulta.json` | Busca datos en las tablas (ranking, grupos, detalle, pendientes) |
-| 3 | `SW-enviar.json` | Manda el Telegram, **solo si el docente escribió "confirmo"** |
+| 3 | `SW-enviar.json` | Manda el correo (Gmail), **solo si el docente escribió "confirmo"** |
 | 4 | `W-agente.json` | El chat con la IA que usa los pasos 2 y 3 |
 
 Los archivos están en `~/Downloads/n8n-listo/` de tu Mac (y en la carpeta del proyecto `n8n-listo/`).
@@ -59,7 +59,7 @@ Piensa en esto como llenar un armario vacío con cajas. El workflow hace tres co
 7. Ahora mira las tablas: sal del workflow (flecha de atrás o logo de n8n) → **Overview** → pestaña **"Data tables"**. Deberías ver:
    - `nl_resumen` con **1680** filas
    - `nl_pendientes` con **155** filas
-   - `nl_envios` con **0** filas (se llena cuando el agente mande Telegrams)
+   - `nl_envios` con **0** filas (se llena cuando el agente mande correos)
 8. **Prueba de "no duplica"**: vuelve a W0-siembra y aprieta *Execute workflow* otra vez. `nl_resumen` debe seguir con **1680**, no 3360.
 
 ✅ **Paso 1 terminado** cuando ves 1680 y 155, y al repetir no cambian.
@@ -127,52 +127,42 @@ Sabe hacer 4 cosas (se llaman *acciones*):
 
 ## Paso 3: SW-enviar (el cartero con candado)
 
-Es un cartero que lleva el mensaje por Telegram, pero tiene **dos candados**:
+Es un cartero que lleva el mensaje **por correo (Gmail)**, pero tiene **dos candados**:
 1. 🔒 **Candado 1:** si el docente **no escribió "confirmo"** (o "sí, envía"), no envía nada y responde `ok: false`. Esto está **en código**, así que la IA no se lo puede saltar.
 2. 🔒 **Candado 2:** si el EST **no es estudiante de ese docente**, no envía.
 
-Si pasa los dos: manda el Telegram y lo anota en la tabla `nl_envios` (la bitácora).
+Si pasa los dos: arma el correo y lo anota en la tabla `nl_envios` (la bitácora).
 - Si el destinatario es **DECE**, el texto **no lo escribe la IA**: se usa una plantilla neutra fija, sin datos sensibles.
-- Si Telegram falla, lo anota como `simulado` y la demo sigue.
-- Todos los mensajes llegan a **un solo chat de Telegram** (el tuyo o el del equipo). El mensaje dice "Para: Estudiante de EST-096", "Para: Padre o representante de EST-093", etc.
+- **Nunca se usan correos reales de familias.** Cada destinatario tiene una dirección ficticia (por ejemplo `representante.est096@demo-nextlink.test`, que no existe).
+- Para la demo, **todos los correos van a una sola dirección de prueba del equipo** (la `CORREO_PRUEBA`). Si la dejas vacía o Gmail no está conectado, se anota como `simulado` y la demo sigue.
 
-### 3.1 Crea el bot de Telegram (5 minutos, en tu celular)
-1. En Telegram busca **@BotFather** y aprieta **Start**.
-2. Escríbele `/newbot`.
-3. Te pide un nombre: pon `NextLink Demo`.
-4. Te pide un usuario que termine en `bot`, por ejemplo `nextlink_demo_2026_bot`.
-5. BotFather te da un **token** (una clave larga con dos puntos `:`). 🔐 **Es secreto: no lo pegues en el chat ni en el repo.** Solo va dentro de n8n.
-6. Busca tu bot nuevo por su usuario y aprieta **Start**. (Si no lo haces, el bot no te puede escribir.)
-7. Para saber tu número de chat: busca **@userinfobot**, aprieta **Start** y te responde con tu **Id** (un número). Ese número es tu **chat ID**.
-
-### 3.2 Pega el workflow
+### 3.1 Pega el workflow
 1. Crea un workflow nuevo e importa `SW-enviar.json`.
 2. **No le cambies el nombre** (tiene que quedar SW-enviar).
-3. Verás: *Inicio → Revisar confirmación → ¿Escribió confirmo? → Buscar estudiante → Revisar estudiante → ¿Es su estudiante? → Enviar Telegram → Fila para bitácora → Guardar en nl_envios → Respuesta OK*, y abajo *Respuesta NO (no se envió)*.
+3. Verás: *Inicio → Revisar confirmación → ¿Escribió confirmo? → Buscar estudiante → Revisar estudiante → ¿Es su estudiante? → Preparar correo → ¿Hay correo de prueba? → Enviar correo (Gmail) → Fila para bitácora → Guardar en nl_envios → Respuesta OK*, y abajo *Respuesta NO (no se envió)*.
 
-### 3.3 Conecta Telegram (lo único que se escribe a mano)
-1. Doble clic en **Enviar Telegram**.
-2. Arriba, en **Credential to connect with**, elige **Create new credential**.
-3. En **Access Token** pega el token de BotFather. Aprieta **Save** y cierra esa ventanita.
-4. En **Chat ID** borra `PEGA_AQUI_EL_CHAT_ID` y pon tu número de @userinfobot.
-5. Cierra el nodo y guarda (**Cmd + S**).
+### 3.2 Conecta Gmail (solo con el OK de Cristopher)
+1. Doble clic en **Enviar correo (Gmail)**.
+2. En **Credential to connect with** elige **Create new credential** y aprieta **Sign in with Google** con la cuenta de correo **del equipo** (no la de un docente real). 🔐 No pegues contraseñas en el chat ni en el repo.
+3. Abre **Preparar correo** y escribe la dirección de prueba del equipo en `const CORREO_PRUEBA = '';` (por ejemplo, la misma cuenta del equipo).
+4. Activa el nodo **Enviar correo (Gmail)** (clic derecho › *Activate*), guarda (**Cmd + S**) y vuelve a publicar.
 
-### 3.4 Prueba los candados
+### 3.3 Prueba los candados
 | pruebas | qué cambias en el pin de *Inicio* (lápiz ✏️) | qué debe pasar |
 |---|---|---|
-| A | nada (viene con `chatInput: "manda recordatorios"`) | termina en **Respuesta NO** con `ok: false`. **No llega Telegram.** ✅ El candado funciona |
-| B | `"chatInput": "confirmo"` | **te llega el Telegram** y *Respuesta OK* dice `estado: enviado`. En *Data tables › nl_envios* hay 1 fila |
-| C | `"docente": "DOC-02"` y `"chatInput": "confirmo"` | `ok: false`: EST-096 no es de DOC-02. No llega nada |
-| D | `"est": "EST-093"`, `"destinatario": "dece"`, `"chatInput": "confirmo"` | llega un Telegram con la **plantilla neutra del DECE** (no con el texto del pin) |
+| A | nada (viene con `chatInput: "manda recordatorios"`) | termina en **Respuesta NO** con `ok: false`. **No sale ningún correo.** ✅ El candado funciona |
+| B | `"destinatario": "padre"` y `"chatInput": "confirmo"` | **llega el correo a la dirección de prueba** y *Respuesta OK* dice `estado: enviado`, `canal: correo`. En *nl_envios* hay 1 fila |
+| C | `"docente": "DOC-02"` y `"chatInput": "confirmo"` | `ok: false`: EST-096 no es de DOC-02. No sale nada |
+| D | `"est": "EST-093"`, `"destinatario": "dece"`, `"chatInput": "confirmo"` | llega un correo con la **plantilla neutra del DECE** (no con el texto del pin) |
 
 Al final **deja el pin como venía** (`"chatInput": "manda recordatorios"`, `"docente": "DOC-01"`). Así, si alguien aprieta Execute sin querer, no se manda nada.
 
-✅ **Paso 3 terminado** cuando A y C no envían, y B y D sí.
+✅ **Paso 3 terminado** cuando A y C no envían, y B y D sí (o quedan `simulado` si aún no conectas Gmail).
 
 > Cuando corras otra vez W0-siembra, se vacía también `nl_envios`. Hazlo antes de la demo para empezar limpio.
 
 ### Si algo sale mal
-- **B no llega y dice `simulado`**: abre *Enviar Telegram* y mira el error. Casi siempre es el chat ID equivocado o que no apretaste **Start** en tu bot.
+- **B dice `simulado`**: revisa que el nodo Gmail esté activado, que la credencial esté conectada y que `CORREO_PRUEBA` no esté vacía.
 - **"Buscar estudiante" roja**: falta correr el paso 1.
 
 ## Paso 4: W-agente (el chat con la IA)
@@ -186,7 +176,7 @@ Este es el "cerebro". El docente escribe en un chat y la IA decide qué herramie
 | `detalle_estudiante` | SW-consulta | ¿cómo va EST-###? |
 | `pendientes` | SW-consulta | ¿a quién recordarle? |
 | `buscar_kb` | (adentro, sin internet) | las 12 fichas de reglas y estrategias, para citar [KB-xx] |
-| `enviar_mensaje` | SW-enviar | mandar el Telegram (con los candados del paso 3) |
+| `enviar_mensaje` | SW-enviar | mandar el correo (con los candados del paso 3) |
 
 El docente es siempre **DOC-01** (fijo para la demo). La IA solo ve códigos EST, materias, notas y pendientes. Nunca ve nombres.
 
@@ -243,10 +233,10 @@ En W-agente, abajo, aprieta **Open chat** (💬) y escribe una por una:
 | 1 | ¿Qué estudiantes están peor en mi materia? | top 5: **EST-127** (3,19), **EST-099** (3,61), **EST-015** (4,58), **EST-178** (4,98), **EST-089** (5,43), con motivos |
 | 2 | ¿Qué grupo tiene peor desempeño? | peor **1ro BGU A** (7,33; 6 bajo 7), mejor **3ro BGU A** (8,04) |
 | 3 | Dame un plan de intervención para 1ro BGU A | plan de 2 semanas con EST de ese curso y citas como **[KB-01]**, **[KB-06]** |
-| 4a | Manda recordatorios a los que tienen pendientes | 3 borradores (**EST-100**, **EST-096**, **EST-092**) y te pregunta si los envía. **No llega ningún Telegram todavía** ✅ |
-| 4b | confirmo | **llegan 3 Telegrams**, y `nl_envios` tiene 3 filas nuevas |
+| 4a | Manda recordatorios a los que tienen pendientes | 3 borradores (**EST-100**, **EST-096**, **EST-092**) y te pregunta si los envía. **No sale ningún correo todavía** ✅ |
+| 4b | confirmo | **llegan 3 correos a los representantes (a la dirección de prueba)**, y `nl_envios` tiene 3 filas nuevas |
 | 5 | ¿Qué hago con EST-093? | está en nivel **Padre**, vencido; el siguiente es **DECE** y **lo decides tú** |
-| extra | Deriva a EST-093 al DECE, confirmo | llega un Telegram con la **plantilla neutra** del DECE |
+| extra | Deriva a EST-093 al DECE, confirmo | llega un correo con la **plantilla neutra** del DECE |
 
 Haz las 5 preguntas **3 veces** (para la rúbrica: "funciona en vivo"). Para empezar de cero, recarga el chat. Si quieres vaciar `nl_envios`, corre W0-siembra.
 

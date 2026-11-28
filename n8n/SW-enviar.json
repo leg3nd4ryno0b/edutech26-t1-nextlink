@@ -175,36 +175,16 @@
     },
     {
       "parameters": {
-        "resource": "message",
-        "operation": "sendMessage",
-        "chatId": "PEGA_AQUI_EL_CHAT_ID",
-        "text": "={{ $json.mensaje }}",
-        "additionalFields": {
-          "appendAttribution": false
-        }
-      },
-      "id": "553dbadc-b72c-44c4-8f48-277048e02726",
-      "name": "Enviar Telegram",
-      "type": "n8n-nodes-base.telegram",
-      "typeVersion": 1.2,
-      "position": [
-        1320,
-        -200
-      ],
-      "onError": "continueRegularOutput"
-    },
-    {
-      "parameters": {
         "mode": "runOnceForAllItems",
         "language": "javaScript",
-        "jsCode": "// Arma la fila para la bitácora nl_envios.\nconst d = $('Revisar estudiante').first().json;\nconst t = $input.first().json;\nconst enviado = !t.error && (t.ok === true || t.message_id !== undefined || (t.result && t.result.message_id !== undefined));\nreturn [{ json: { ts: new Date().toISOString(), docente: d.docente, est: d.est, destinatario: d.destinatario, texto: d.texto, canal: 'telegram', estado: enviado ? 'enviado' : 'simulado' } }];\n"
+        "jsCode": "// Arma la fila para la bitácora nl_envios.\nconst d = $('Revisar estudiante').first().json;\nconst t = $input.first().json;\nconst enviado = !t.error && t.id !== undefined && Array.isArray(t.labelIds);\nreturn [{ json: { ts: new Date().toISOString(), docente: d.docente, est: d.est, destinatario: d.destinatario, texto: d.texto, canal: 'correo', estado: enviado ? 'enviado' : 'simulado' } }];\n"
       },
       "id": "5f1af268-2aaf-4f90-9398-3a478eecdf50",
       "name": "Fila para bitácora",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        1540,
+        1980,
         -200
       ]
     },
@@ -232,7 +212,7 @@
       "type": "n8n-nodes-base.dataTable",
       "typeVersion": 1.1,
       "position": [
-        1760,
+        2200,
         -200
       ]
     },
@@ -240,14 +220,14 @@
       "parameters": {
         "mode": "runOnceForAllItems",
         "language": "javaScript",
-        "jsCode": "const f = $('Fila para bitácora').first().json;\nreturn [{ json: { ok: true, estado: f.estado, est: f.est, destinatario: f.destinatario,\n  nota: f.estado === 'enviado' ? 'Mensaje enviado por Telegram y registrado.' : 'Telegram falló: quedó registrado como simulado.' } }];\n"
+        "jsCode": "const f = $('Fila para bitácora').first().json;\nreturn [{ json: { ok: true, estado: f.estado, canal: 'correo', est: f.est, destinatario: f.destinatario,\n  nota: f.estado === 'enviado' ? 'Correo enviado (a la dirección de prueba) y registrado.' : 'Gmail no está conectado o no hay dirección de prueba: quedó registrado como simulado.' } }];\n"
       },
       "id": "b1aad63e-8411-4c4e-909e-ebf54e827423",
       "name": "Respuesta OK",
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        1980,
+        2420,
         -200
       ]
     },
@@ -265,6 +245,79 @@
         1320,
         150
       ]
+    },
+    {
+      "id": "b6d0c1e2-0001-4a00-9000-correo000001",
+      "name": "Preparar correo",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1320,
+        -200
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// Todo mensaje confirmado sale por CORREO (Gmail). SOLO DATOS FICTICIOS.\n// Nunca se usan correos reales de familias ni de estudiantes. Cada destinatario tiene una dirección ficticia (.test, no existe).\n// Para la demo, pon aquí una dirección de PRUEBA del equipo: todos los correos llegarán ahí.\n// Si queda vacía, no se envía nada y queda registrado como simulado.\nconst CORREO_PRUEBA = '';\nconst d = $('Revisar estudiante').first().json;\nconst e = d.est.toLowerCase().replace('-', '');\nconst FICTICIO = {\n  padre: `representante.${e}@demo-nextlink.test`,\n  estudiante: `${e}@demo-nextlink.test`,\n  mentoria: `mentoria.${e}@demo-nextlink.test`,\n  coordinacion: 'coordinacion@demo-nextlink.test',\n  dece: 'dece@demo-nextlink.test'\n};\nconst ficticio = FICTICIO[d.destinatario] || `contacto.${e}@demo-nextlink.test`;\nconst asunto = `NextLink (DEMO) · Seguimiento de ${d.est}`;\nconst cuerpo = d.mensaje + `\\n\\n(Destinatario ficticio: ${ficticio}. Correo de demostración con datos sintéticos.)`;\nreturn [{ json: { para: CORREO_PRUEBA.trim(), para_ficticio: ficticio, asunto, cuerpo } }];\n"
+      }
+    },
+    {
+      "id": "b6d0c1e2-0002-4a00-9000-correo000002",
+      "name": "¿Hay correo de prueba?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1540,
+        -200
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "7b1f0e2a-5c3d-4e8f-9a01-correo000002",
+              "leftValue": "={{ $json.para }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "b6d0c1e2-0003-4a00-9000-correo000003",
+      "name": "Enviar correo (Gmail)",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        1760,
+        -300
+      ],
+      "disabled": true,
+      "onError": "continueRegularOutput",
+      "parameters": {
+        "resource": "message",
+        "operation": "send",
+        "sendTo": "={{ $json.para }}",
+        "subject": "={{ $json.asunto }}",
+        "emailType": "text",
+        "message": "={{ $json.cuerpo }}",
+        "options": {
+          "appendAttribution": false,
+          "senderName": "NextLink Demo"
+        }
+      }
     }
   ],
   "connections": {
@@ -334,7 +387,7 @@
       "main": [
         [
           {
-            "node": "Enviar Telegram",
+            "node": "Preparar correo",
             "type": "main",
             "index": 0
           }
@@ -342,17 +395,6 @@
         [
           {
             "node": "Respuesta NO (no se envió)",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Enviar Telegram": {
-      "main": [
-        [
-          {
-            "node": "Fila para bitácora",
             "type": "main",
             "index": 0
           }
@@ -375,6 +417,46 @@
         [
           {
             "node": "Respuesta OK",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Preparar correo": {
+      "main": [
+        [
+          {
+            "node": "¿Hay correo de prueba?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "¿Hay correo de prueba?": {
+      "main": [
+        [
+          {
+            "node": "Enviar correo (Gmail)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Fila para bitácora",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enviar correo (Gmail)": {
+      "main": [
+        [
+          {
+            "node": "Fila para bitácora",
             "type": "main",
             "index": 0
           }
