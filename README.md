@@ -1,26 +1,30 @@
-# Seguimiento Docente: alerta temprana académica con IA
+# Seguimiento Docente: un agente de IA para nivelar a quienes se quedan atrás
 
 **Equipo NextLink** · Track **T1: Problemáticas de la educación** · Hackatón EduTech n8n 2026, Eight Academy (Quito)
 
-> Detectar a tiempo y actuar con un clic: la IA prepara el seguimiento y el docente decide.
+> Objetivo: que el docente pregunte "¿quiénes están peor?" y reciba en segundos la respuesta, un plan de intervención y recordatorios listos para enviar con un "confirmo".
 
 ## Problema
 
-En Eight Academy, cuando un estudiante baja sus notas, falta o no entrega una tarea, el docente tiene que hacer todo a mano:
-1. Revisar las calificaciones y los pendientes en la plataforma académica.
-2. Controlar el plazo de **5 días hábiles** que tiene el estudiante para entregar.
-3. Decidir a quién avisar y en qué orden: mentoría, coordinación académica, padre y DECE.
-4. Redactar cada mensaje.
+En Eight Academy, cuando un estudiante baja sus notas, falta o no entrega una tarea, el docente hace todo a mano:
+1. Revisa las calificaciones y los pendientes en la plataforma académica.
+2. Controla el plazo de **5 días hábiles** que tiene el estudiante para entregar.
+3. Decide a quién avisar y en qué orden: mentoría, coordinación académica, padre o DECE.
+4. Redacta cada mensaje.
 
-Es trabajo repetitivo y se multiplica por cada curso a su cargo. Por eso los plazos se pasan, las alertas llegan tarde y el estudiante pierde la oportunidad de recuperarse a tiempo.
+Es trabajo repetitivo y crece con cada curso a su cargo. En la segunda sesión de entrevistas (D4) surgió la necesidad de **nivelar a los estudiantes que se quedan atrás**, a quienes se describió como "la última rueda del tren", y de **automatizar** ese seguimiento.
 
-**Pregunta del track:** ¿qué impide que un estudiante aprenda, permanezca o se sienta bien en el colegio? → **Que nadie se entere a tiempo de que necesita ayuda.**
+**Pregunta del track:** ¿qué impide que un estudiante aprenda, permanezca o se sienta bien en el colegio? → **Nuestra hipótesis: que nadie se entera a tiempo de que necesita ayuda y que el docente no tiene tiempo para actuar.**
 
 ## Usuario
 
-- **Usuario principal: el docente** de Eight Academy. Es quien detecta, aprueba y envía.
+- **Usuario principal: el docente** de Eight Academy. Pregunta, decide, aprueba y envía.
 - **Beneficiario: el estudiante**, que recibe apoyo antes de reprobar.
-- **Actores del flujo:** mentoría, coordinación académica, padre o representante y DECE. Reciben notificaciones y no necesitan otra plataforma.
+- **Otros actores:**
+  - los padres, que reciben avisos;
+  - mentoría y coordinación académica, que reciben los escalamientos;
+  - el DECE, que interviene solo por decisión humana;
+  - el colegio y su administración, interesados en mejores resultados académicos.
 
 ## Evidencia
 
@@ -29,75 +33,86 @@ Es trabajo repetitivo y se multiplica por cada curso a su cargo. Por eso los pla
 | **Entrevistas a 3 docentes de Eight Academy** (D1–D3, anónimos) | El seguimiento sigue este orden: **nota → docente → mentoría → coordinación académica → padre → DECE** | ✅ trabajo de campo |
 | Entrevistas D1–D3 | Si el estudiante **falta o no entrega**, tiene **5 días hábiles** para entregar | ✅ trabajo de campo |
 | Entrevistas D1–D3 | Si entrega **atrasado por olvido**, se califica **sobre 7** | ✅ trabajo de campo |
-| Entrevistas D1–D3 | Ese control (plazos, nota máxima, a quién avisar) lo hace el docente a mano | ✅ trabajo de campo |
-| Sitio oficial de Eight Academy | Tareas, recursos y comunicados a familias se manejan en **Runachay** | ✅ público |
-| [Banco Mundial: ensayo aleatorizado en 4.000 escuelas de Guatemala](https://www.worldbank.org/en/brief/2025/10/30/guatemala-scalable-early-warning-systems-for-school-dropout-prevention) | Un sistema de alerta temprana redujo el abandono en la transición primaria-secundaria (≈4 % en las escuelas asignadas), con un costo menor a USD 3 por estudiante | ✅ fuente oficial |
+| Entrevistas D1–D3 | El docente lleva ese control a mano: plazos, nota máxima y a quién avisar | ✅ trabajo de campo |
+| Segunda sesión (D4) | Objetivo: nivelar a quienes se quedan atrás y automatizar el proceso. El actor principal es el docente | ✅ trabajo de campo |
+| [Sitio oficial de Eight Academy](https://eightacademy.ec/runachay/) | Tareas, recursos y comunicados a familias se manejan en **Runachay** | ✅ público |
+| [Banco Mundial: ensayo aleatorizado en 4.000 escuelas de Guatemala](https://www.worldbank.org/en/brief/2025/10/30/guatemala-scalable-early-warning-systems-for-school-dropout-prevention) | Un sistema de alerta temprana redujo el abandono en la transición primaria–secundaria: 1,3 puntos porcentuales (≈4 % relativo) en las escuelas asignadas, con un costo menor a USD 3 por estudiante | ✅ fuente oficial |
 
 Resumen de las entrevistas: [`docs/entrevistas/resumen.md`](docs/entrevistas/resumen.md).
 
 ## Solución
 
-Una **web para el docente** con un agente de IA en **n8n**, que sigue el flujo real del colegio:
+> **Estado (sábado madrugada):**
+> - ✅ **En este repo** (`npm test`, 70 pruebas): reglas de detección, generador de datos sintéticos, base de conocimiento y buscador, lógica del panel (`src/panel.mjs`) y workflow de aprobación (`n8n/W-aprobar.json`).
+> - ✅ **En n8n Cloud:** inicio de sesión del docente (`W-login`, contraseña con hash PBKDF2 y token de 8 h) y agente del docente (`W-agente-web`), que valida el token antes de responder. _Pendiente exportarlos a `n8n/`._
+> - ✅ **Web del docente:** repositorio aparte conectado a Lovable ([eight-academy-student-studio](https://github.com/Cristopher5917K/eight-academy-student-studio)), con pantalla de acceso y chat conectados a n8n.
+> - 🛠️ **En construcción:** base académica en SQL Server en la nube (procedimientos por docente), las pantallas de la web con datos reales y el MCP.
+> - 📁 `supabase/` es una **propuesta alternativa** (PostgreSQL con permisos por docente). La base elegida es SQL Server.
 
-1. **Detecta** con **reglas fijas y transparentes**, sin puntajes predictivos de deserción:
-   - nota baja;
-   - tarea no entregada o falta, con un contador de **5 días hábiles**;
-   - entrega atrasada por olvido, que se marca como **nota máxima 7**.
-2. **Prepara** recordatorios, mensajes y el plan de refuerzo. El docente **aprueba, edita o descarta** cada uno: la IA nunca envía sola.
-3. **Escala** el caso siguiendo el orden que nos dieron los docentes. El docente confirma cada paso:
+Un **agente de IA para el docente**, construido en **n8n**, que responderá con los datos de sus cursos y conocerá las reglas del colegio.
 
-   **Nota → Docente → Mentoría → Coordinación académica → Padre → DECE**
+| El docente podrá preguntar… | El agente deberá… |
+|---|---|
+| "¿Qué estudiantes están peor en mi materia?" | Dar un ranking de riesgo con el motivo de cada caso (p. ej. "EST-042: 5,86, baja de 6,37 a 5,31, día 4 de 5") |
+| "¿Qué grupo tiene peor desempeño?" | Comparar sus grupos (curso y paralelo) por promedio y por número de estudiantes bajo 7 |
+| "Dame un plan de intervención para 10mo A" | Armar un plan de 2 semanas con la **base de conocimiento** (refuerzo, tutoría entre pares, re-entrega en 5 días, cuándo escalar), citando las fichas que usó |
+| "Manda recordatorios a los que tienen pendientes" | Preparar los mensajes y **enviarlos solo cuando el docente escriba «confirmo»** |
+| "¿Qué hago con EST-093?" | Explicar en qué nivel del flujo está el caso y cuál sería el siguiente paso. Pasar al DECE es siempre **decisión del docente** |
 
-   El DECE se activa solo por decisión humana, con una plantilla neutra y sin contenido sensible generado por la IA.
-4. **Detiene el flujo** cuando el estudiante se recupera (entrega dentro del plazo o sube la nota) y propone un mensaje de reconocimiento.
-5. **Muestra en qué paso está cada caso** y cuántos días hábiles le quedan.
-
-Las interfaces de estudiante y de padre se reemplazan por **notificaciones** (correo o Telegram).
+**Cómo se decide quién está en riesgo:** con **reglas fijas y transparentes**, no con puntajes predictivos. Las reglas, con sus pruebas, están en [`src/reglas.mjs`](src/reglas.mjs):
+- promedio bajo 7;
+- tendencia a la baja;
+- tareas pendientes dentro de los 5 días hábiles;
+- entrega tardía por olvido (nota máxima 7);
+- faltas.
 
 ## Arquitectura
 
-```mermaid
-flowchart LR
-    A[(Notas y pendientes<br/>dataset ficticio)] --> M[MCP de notas<br/>conector]
-    M --> C[n8n · W1 Detección<br/>reglas + 5 días hábiles]
-    B[Web del docente] -->|webhook| C
-    C --> D[AI Agent<br/>OpenAI · redacta]
-    D --> E[(Google Sheets<br/>casos + bitácora)]
-    E --> B
-    B -->|docente aprueba| F[n8n · W2 Envío]
-    F --> G[Correo / Telegram<br/>estudiante · mentoría · coordinación · padre]
-    B -->|nueva entrega o nota| H[n8n · W3 Re-evaluación]
-    H -->|recuperado| I[Cierre + reconocimiento]
-    H -->|plazo vencido / sin mejora| J[Propone siguiente nivel<br/>docente confirma]
-    J --> K[DECE<br/>solo decisión humana]
-```
+![Arquitectura](docs/arquitectura.png)
 
-| Pieza | Tecnología |
-|---|---|
-| Interfaz del docente | Web (HTML/JS) |
-| Acceso a notas | **Servidor MCP propio**: en la demo lee el dataset ficticio; en producción se conectaría a la API oficial de la plataforma mediante un convenio |
-| Automatización | n8n Cloud (workflows en `n8n/`) |
-| IA | AI Agent de n8n + OpenAI |
-| Registro de casos | Google Sheets |
-| Notificaciones | Gmail / Telegram |
+| Pieza | Tecnología | Estado |
+|---|---|---|
+| Datos de la demo | Dataset ficticio oficial, transformado con `src/generar-datos.mjs` y `src/reglas.mjs` | ✅ |
+| Base de conocimiento ("RAG ligero") | 12 fichas en `data/kb/`: 4 reglas del colegio (entrevistas), 1 norma MinEduc por verificar y 7 estrategias de intervención. Se buscan por palabras clave (`src/kb-buscar.mjs`) | ✅ |
+| Almacenamiento | Data Tables de n8n: `resumen`, `pendientes`, `envios` | 🛠️ |
+| Agente | n8n Chat Trigger + AI Agent (OpenAI gpt-5-mini) con memoria | 🛠️ |
+| Herramientas del agente | `ranking_riesgo`, `comparar_grupos`, `detalle_estudiante`, `pendientes`, `buscar_kb`, `enviar_mensaje` | 🛠️ |
+| Notificaciones | Telegram (un chat de demo), solo después de la confirmación del docente | 🛠️ |
+| Interfaz | Chat del agente + panel del docente (top-5 en riesgo, grupos, envíos, "Lo que ve la IA") | 🛠️ |
+| MCP de notas | MCP Server Trigger de n8n: expondrá las herramientas de consulta (solo lectura) a otros asistentes de IA | 🛠️ |
+
+Workflows: [`n8n/`](n8n/README.md).
 
 ## Datos y privacidad
 
-- **Solo datos sintéticos:** usamos el dataset ficticio oficial (estudiantes EST-###). Nada de datos reales de estudiantes, familias ni docentes.
-- **El MCP no entra a Runachay con credenciales de nadie.** Sin un convenio no se puede (LOPDP y COIP art. 234). En la demo apunta al dataset ficticio. En un uso real, el colegio, que es el responsable de los datos, autorizaría la conexión a una API oficial o la carga de un CSV exportado.
-- **Minimización:** la IA recibe solo el código del estudiante, la materia, las notas y los pendientes. Sin nombres.
-- **Aprobación humana** en cada paso: la detección es por reglas y la IA solo redacta. No hay decisiones automatizadas sobre menores.
-- **Sin datos sensibles del DECE** en la IA.
+- **Solo datos sintéticos.** Usamos el dataset ficticio oficial (estudiantes EST-###). No hay datos reales de estudiantes, familias ni docentes. Ver [`data/README.md`](data/README.md).
+- **No accedemos a Runachay ni usamos credenciales de nadie.** Según nuestra lectura preliminar (por verificar con un abogado), acceder sin autorización del colegio podría vulnerar la LOPDP y el COIP (art. 234). En la demo, el MCP lee el dataset ficticio. En un uso real, el colegio, como responsable de los datos, tendría que autorizar una API oficial o la carga de un CSV exportado.
+- **Minimización.** Las herramientas solo le entregan a la IA códigos EST, materias, notas y pendientes, sin nombres, necesidades educativas, datos del representante, pensiones ni información del DECE. Lo que el docente escriba en el chat sí llega a OpenAI.
+- **El docente decide.** Las reglas detectan, la IA explica y redacta, y nada se envía sin su confirmación.
 
 ## Cómo correrlo
 
-_En construcción: se completará en el checkpoint 2._
+Requisito: **Node 22 o superior**, sin dependencias.
+
+```bash
+# 1. Descarga y descomprime el dataset ficticio oficial:
+#    https://edutech-hackathon-2026.netlify.app/dataset-ficticio-colegio.zip
+# 2. Pruebas (reglas, datos y base de conocimiento).
+#    Sin DATASET_DIR, la prueba del generador se omite.
+DATASET_DIR=<ruta>/dataset-ficticio-colegio npm test
+# 3. Regenerar data/seed/ (determinista)
+node src/generar-datos.mjs --dataset <ruta>/dataset-ficticio-colegio
+# 4. Generar el código de la herramienta buscar_kb (dist/kb-tool.js)
+node src/build-kb.mjs
+```
+
+_La importación de los workflows en n8n se documentará en el checkpoint 2._
 
 ## Equipo
 
 | Integrante | Rol |
 |---|---|
-| Julián | n8n, agente de IA, MCP e integración |
-| Cristopher | Problema, usuario, entrevistas y pitch |
-| Isaac | Datos: dataset, reglas de detección y casos de demo |
-| Esteban | Interfaz web del docente: diseño y desarrollo |
+| Julián | Agente de IA en n8n, MCP e integración |
+| Cristopher | Agente de IA en n8n, problema, entrevistas y pitch |
+| Isaac | Base de datos: dataset, reglas de detección y casos de demo |
+| Esteban | Apoyo |
