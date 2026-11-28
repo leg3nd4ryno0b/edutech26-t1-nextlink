@@ -1,0 +1,167 @@
+{
+  "name": "SW-consulta",
+  "nodes": [
+    {
+      "parameters": {
+        "inputSource": "workflowInputs",
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "accion",
+              "type": "string"
+            },
+            {
+              "name": "docente",
+              "type": "string"
+            },
+            {
+              "name": "curso",
+              "type": "string"
+            },
+            {
+              "name": "est",
+              "type": "string"
+            }
+          ]
+        }
+      },
+      "id": "c049e7e5-35ab-4f4c-824d-e412e3162fdd",
+      "name": "Inicio",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_resumen"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "docente",
+              "condition": "eq",
+              "keyValue": "={{ $json.docente }}"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "id": "cc59dcc3-e516-46ed-ad44-a7cf56578a78",
+      "name": "Leer resumen",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        240,
+        0
+      ],
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "resource": "row",
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "nl_pendientes"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "docente",
+              "condition": "eq",
+              "keyValue": "={{ $('Inicio').first().json.docente }}"
+            }
+          ]
+        },
+        "returnAll": true
+      },
+      "id": "e0878915-e758-4163-878b-e7223298a50b",
+      "name": "Leer pendientes",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        480,
+        0
+      ],
+      "alwaysOutputData": true,
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "language": "javaScript",
+        "jsCode": "// SW-consulta · arma la respuesta. Solo códigos EST/DOC, nunca nombres.\nconst entrada = $('Inicio').first().json;\nconst accionRaw = String(entrada.accion || '').toLowerCase();\nconst docente = String(entrada.docente || '').trim().toUpperCase();\nconst NIVELES = ['Docente', 'Mentoría', 'Coordinación académica', 'Padre', 'DECE'];\nconst norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/egb|bgu|curso|paralelo|[\\s\\-_.]/g, '');\nconst normEst = s => { const m = String(s || '').match(/(\\d{1,3})/); return m ? 'EST-' + m[1].padStart(3, '0') : ''; };\nconst r2 = x => Math.round(x * 100) / 100;\n\nif (!/^DOC-\\d{2}$/.test(docente)) return [{ json: { ok: false, error: 'Falta el código del docente (DOC-##).' } }];\n\n// Seguridad: aunque la tabla ya filtró, volvemos a filtrar por docente aquí.\nconst filas = $('Leer resumen').all().map(i => i.json).filter(r => r.docente === docente && r.est);\nconst pend = $('Leer pendientes').all().map(i => i.json).filter(p => p.docente === docente && p.est);\nconst cursoIn = norm(entrada.curso);\nconst enCurso = r => !cursoIn || norm(r.curso + r.paralelo).startsWith(cursoIn);\n\nlet accion = accionRaw;\nif (accion.startsWith('ranking')) accion = 'ranking';\nelse if (accion.includes('grupo')) accion = 'grupos';\nelse if (accion.startsWith('detalle')) accion = 'detalle';\nelse if (accion.startsWith('pendiente')) accion = 'pendientes';\n\nlet out;\nif (accion === 'ranking') {\n  const lista = filas.filter(enCurso).filter(r => r.promedio < 7 || r.motivos)\n    .sort((a, b) => a.promedio - b.promedio || b.pendientes - a.pendientes).slice(0, 10)\n    .map(r => ({ est: r.est, curso: `${r.curso} ${r.paralelo}`, materia: r.materia, promedio: r.promedio, tendencia: r.tendencia,\n      pendientes: r.pendientes, faltas_injustificadas: r.faltas, motivos: r.motivos || 'ninguno', nivel: NIVELES[r.nivel] }));\n  out = { ok: true, accion, docente, regla: 'promedio < 7 o algún motivo; orden: promedio ascendente, luego más pendientes', total_en_riesgo: filas.filter(enCurso).filter(r => r.promedio < 7 || r.motivos).length, top: lista };\n} else if (accion === 'grupos') {\n  const g = {};\n  for (const r of filas.filter(enCurso)) { const k = `${r.curso} ${r.paralelo}|${r.materia}`; (g[k] ??= []).push(r); }\n  const grupos = Object.entries(g).map(([k, rs]) => { const [grupo, materia] = k.split('|'); return {\n    grupo, materia, estudiantes: rs.length, promedio: r2(rs.reduce((s, r) => s + r.promedio, 0) / rs.length),\n    bajo_7: rs.filter(r => r.promedio < 7).length, con_pendientes: rs.filter(r => r.pendientes > 0).length }; })\n    .sort((a, b) => a.promedio - b.promedio);\n  out = { ok: true, accion, docente, grupos, peor: grupos[0]?.grupo, mejor: grupos[grupos.length - 1]?.grupo };\n} else if (accion === 'detalle') {\n  const est = normEst(entrada.est);\n  const mias = filas.filter(r => r.est === est);\n  if (!est || !mias.length) out = { ok: false, accion, error: `${est || 'Ese estudiante'} no está en los cursos de ${docente}.` };\n  else out = { ok: true, accion, docente, est, materias: mias.map(r => ({\n      curso: `${r.curso} ${r.paralelo}`, materia: r.materia, notas: { p1: r.p1, p2: r.p2, p3: r.p3 }, promedio: r.promedio, tendencia: r.tendencia,\n      faltas_injustificadas: r.faltas, motivos: r.motivos || 'ninguno', nivel_actual: NIVELES[r.nivel], siguiente_nivel: NIVELES[r.nivel + 1] || 'ninguno',\n      estado: r.estado, propuesta: r.propuesta })),\n    pendientes: pend.filter(p => p.est === est).map(p => ({ tarea_id: p.tarea_id, materia: p.materia, motivo: p.motivo, fecha_limite: p.fecha_limite, dia_plazo: `${p.dia_plazo} de 5`, estado: p.estado, nivel: NIVELES[p.nivel], propuesta: p.propuesta })),\n    recordatorio: 'El paso a DECE siempre lo decide el docente.' };\n} else if (accion === 'pendientes') {\n  const enPlazo = pend.filter(p => p.estado === 'en_plazo').filter(enCurso).sort((a, b) => b.dia_plazo - a.dia_plazo);\n  out = { ok: true, accion, docente, hoy: '2026-01-15', regla: '5 días hábiles para entregar; si entrega tarde por olvido, nota sobre 7',\n    en_plazo: enPlazo.map(p => ({ est: p.est, curso: `${p.curso} ${p.paralelo}`, materia: p.materia, motivo: p.motivo, dia_plazo: `${p.dia_plazo} de 5`, fecha_limite: p.fecha_limite })),\n    vencidos_total: pend.filter(p => p.estado === 'vencido').filter(enCurso).length };\n} else {\n  out = { ok: false, error: `Acción desconocida: \"${accionRaw}\". Usa ranking, grupos, detalle o pendientes.` };\n}\nreturn [{ json: out }];\n"
+      },
+      "id": "eafdbbed-52da-4bda-b58f-83086fdae067",
+      "name": "Responder",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Inicio": {
+      "main": [
+        [
+          {
+            "node": "Leer resumen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer resumen": {
+      "main": [
+        [
+          {
+            "node": "Leer pendientes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Leer pendientes": {
+      "main": [
+        [
+          {
+            "node": "Responder",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {
+    "Inicio": [
+      {
+        "json": {
+          "accion": "ranking",
+          "docente": "DOC-01",
+          "curso": "",
+          "est": ""
+        }
+      }
+    ]
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "callerPolicy": "workflowsFromSameOwner"
+  }
+}

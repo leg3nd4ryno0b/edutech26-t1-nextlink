@@ -1,0 +1,576 @@
+{
+  "name": "W-agente",
+  "nodes": [
+    {
+      "parameters": {
+        "public": true,
+        "mode": "hostedChat",
+        "initialMessages": "Hola, soy tu asistente de seguimiento (DOC-01, Matemática). Datos ficticios de demo.\nPuedes preguntarme: ¿Qué estudiantes están peor en mi materia?",
+        "options": {}
+      },
+      "id": "36e0b0cc-4db3-4e92-a004-f3984eaf2a05",
+      "name": "Chat del docente",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.5,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "3e63c0e2-7a5c-45a0-8c26-2f88582ef90e"
+    },
+    {
+      "parameters": {
+        "promptType": "auto",
+        "options": {
+          "systemMessage": "Eres el asistente de seguimiento académico del docente DOC-01 (Matemática, paralelos A) en un colegio de Quito. Hoy es jueves 2026-01-15. Todos los datos son ficticios de demostración.\n\nREGLAS QUE NUNCA ROMPES\n1. Usa SIEMPRE las herramientas para cualquier dato. Nunca inventes notas, promedios, cifras ni estudiantes. Si una herramienta no trae el dato, di que no lo tienes.\n2. Habla de los estudiantes solo por su código EST-### (nunca pidas ni uses nombres).\n3. NUNCA llames a enviar_mensaje si el último mensaje del docente no contiene la palabra «confirmo» (o «sí, envía»). Primero muestra los borradores y pregunta: «¿Los envío? Escribe «confirmo»». (Además hay un candado en el sistema: sin «confirmo» el envío se rechaza.)\n4. El DECE es SOLO decisión del docente. Tú puedes recordar que es el siguiente nivel, pero no lo propongas como acción automática. Si el docente pide derivar al DECE y confirma, llama a enviar_mensaje con destinatario \"dece\" y texto vacío: el sistema usa una plantilla neutra fija. Nunca redactes tú el mensaje al DECE ni pongas datos sensibles.\n5. Cuando des recomendaciones o planes, usa buscar_kb y cita las fichas así: [KB-01], [KB-R1].\n6. Responde en español, breve y claro: listas cortas, máximo unas 12 líneas, salvo un plan de intervención.\n\nQUÉ HERRAMIENTA USAR\n- «¿Qué estudiantes están peor?» → ranking_riesgo. Muestra el top 5 con promedio y motivo.\n- «¿Qué grupo va peor?» → comparar_grupos. Di el peor y el mejor grupo con su promedio y cuántos están bajo 7.\n- «¿Qué hago con EST-###?» o «¿cómo va EST-###?» → detalle_estudiante (y buscar_kb si piden qué hacer). Explica en qué nivel del flujo está y cuál sigue: docente → mentoría → coordinación académica → padre → DECE.\n- «Plan de intervención para <curso>» → comparar_grupos y ranking_riesgo con ese curso, luego buscar_kb. Arma un plan de 2 semanas (semana 1 y semana 2) con acciones concretas, a quiénes (EST-###) y las fichas citadas.\n- «Manda recordatorios a los que tienen pendientes» → pendientes. Escribe un borrador corto y amable por cada EST en plazo (con la fecha límite y que tiene 5 días hábiles), y pregunta si los envías. Cuando el docente responda «confirmo», llama a enviar_mensaje UNA vez por cada EST, con destinatario \"estudiante\" y el texto del borrador.\n\nReglas del colegio: se aprueba con 7/10; 5 días hábiles para entregar si falta o no entrega; si entrega tarde por olvido, nota sobre 7.\n",
+          "maxIterations": 15
+        }
+      },
+      "id": "08eab39f-8429-4ec0-aea3-52bdf232a045",
+      "name": "Agente docente",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        300,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-5-mini"
+        },
+        "options": {
+          "reasoningEffort": "low",
+          "timeout": 30000,
+          "maxRetries": 2
+        }
+      },
+      "id": "773784bd-c0b9-4f2f-b21f-6c1d8942cf64",
+      "name": "OpenAI (gpt-5-mini)",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        0,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "sessionIdType": "fromInput",
+        "contextWindowLength": 10
+      },
+      "id": "a9ca1f06-5a80-43ba-8136-67432d8af041",
+      "name": "Memoria (10 mensajes)",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        180,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Devuelve el top 10 de estudiantes en riesgo del docente (promedio < 7 o con motivos: nota_baja, tendencia_baja, tarea_no_entregada, faltas_reiteradas), ordenado del peor al mejor. Se puede filtrar por curso.",
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "",
+          "cachedResultName": "SW-consulta"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "accion": "ranking",
+            "docente": "DOC-01",
+            "curso": "={{ $fromAI('curso', 'Curso y paralelo, por ejemplo 1ro BGU A. Deja vacío para todos los cursos.', 'string') }}",
+            "est": ""
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "accion",
+              "displayName": "accion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "curso",
+              "displayName": "curso",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "6bdb417a-70c0-49ea-b8a8-ed51a4a8571a",
+      "name": "ranking_riesgo",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        360,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Compara los grupos (curso y paralelo) del docente: promedio, cuántos están bajo 7 y cuántos tienen pendientes. Dice el peor y el mejor grupo.",
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "",
+          "cachedResultName": "SW-consulta"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "accion": "grupos",
+            "docente": "DOC-01",
+            "curso": "={{ $fromAI('curso', 'Curso y paralelo, por ejemplo 1ro BGU A. Deja vacío para todos los cursos.', 'string') }}",
+            "est": ""
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "accion",
+              "displayName": "accion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "curso",
+              "displayName": "curso",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "604da3c3-5a55-41a8-9d91-722c7cc10224",
+      "name": "comparar_grupos",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        540,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Detalle de un estudiante del docente: notas p1 a p3, promedio, tendencia, faltas, motivos, pendientes, nivel actual del flujo y siguiente nivel.",
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "",
+          "cachedResultName": "SW-consulta"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "accion": "detalle",
+            "docente": "DOC-01",
+            "curso": "",
+            "est": "={{ $fromAI('est', 'Código del estudiante, formato EST-###', 'string') }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "accion",
+              "displayName": "accion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "curso",
+              "displayName": "curso",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "0dc94997-2851-4729-b9a2-10000509ea3e",
+      "name": "detalle_estudiante",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Lista las tareas pendientes EN PLAZO (5 días hábiles) del docente, para preparar recordatorios. También dice cuántas están vencidas.",
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "",
+          "cachedResultName": "SW-consulta"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "accion": "pendientes",
+            "docente": "DOC-01",
+            "curso": "={{ $fromAI('curso', 'Curso y paralelo, por ejemplo 1ro BGU A. Deja vacío para todos los cursos.', 'string') }}",
+            "est": ""
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "accion",
+              "displayName": "accion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "curso",
+              "displayName": "curso",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "9c77c8a8-3120-4df5-976f-70955f5b46d5",
+      "name": "pendientes",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        900,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Busca en la base de conocimiento del colegio (reglas KB-R1 a KB-R5 y estrategias KB-01 a KB-07). Escribe en la consulta el tema, por ejemplo: plan de intervención grupo notas bajas, DECE, entrega tarde por olvido, faltas. Devuelve hasta 3 fichas con su id para citar.",
+        "language": "javaScript",
+        "jsCode": "// buscar_kb · busca en las 12 fichas por palabras clave y devuelve las 3 mejores con su id.\n// Las fichas KB-R* son reglas del colegio (entrevistas). Las KB-0* son estrategias (borrador del equipo).\nconst KB = [\n {\n  \"id\": \"KB-R1\",\n  \"titulo\": \"Plazo de 5 días hábiles\",\n  \"claves\": \"plazo cinco 5 dias habiles falta tarea no entregada pendiente vence recordatorio\",\n  \"texto\": \"Si el estudiante falta o no entrega una tarea, tiene 5 días hábiles (lunes a viernes) para entregarla. Pasos: 1) avisar al estudiante el mismo día con la fecha límite; 2) recordatorio a mitad de plazo; 3) si vence sin entrega, proponer el siguiente nivel del flujo (el docente confirma). Fuente: entrevistas a docentes D1–D3 de Eight Academy.\"\n },\n {\n  \"id\": \"KB-R2\",\n  \"titulo\": \"Entrega tardía por olvido: nota sobre 7\",\n  \"claves\": \"olvido tarde atrasada entrega nota maxima sobre 7 tope\",\n  \"texto\": \"Si el estudiante entrega tarde por olvido, dentro de los 5 días hábiles, la tarea se califica sobre 7. Es informativo: no escala el caso. Si llega después del plazo, se trata como no entregada y sigue el flujo. Fuente: entrevistas D1–D3.\"\n },\n {\n  \"id\": \"KB-R3\",\n  \"titulo\": \"Flujo de seguimiento del colegio\",\n  \"claves\": \"flujo nivel escalar escalamiento siguiente mentoria coordinacion padre representante dece orden\",\n  \"texto\": \"Orden: nota → docente → mentoría → coordinación académica → padre o representante → DECE. Cada paso lo confirma el docente; nada avanza solo. Si el estudiante se recupera (entrega en plazo o sube la nota), el caso se cierra y conviene reconocerlo. Fuente: entrevistas D1–D3.\"\n },\n {\n  \"id\": \"KB-R4\",\n  \"titulo\": \"DECE: solo decisión del docente\",\n  \"claves\": \"dece derivar derivacion psicologo bienestar sensible plantilla\",\n  \"texto\": \"El DECE es el último nivel y se activa solo por decisión del docente. Se usa una plantilla neutra fija: pide una reunión e indica curso, materia y que el flujo ya pasó por los niveles anteriores. No incluye diagnósticos, salud, situación familiar ni datos sensibles, y no lo redacta la IA. Fuente: entrevistas D1–D3 y principio de minimización (LOPDP).\"\n },\n {\n  \"id\": \"KB-R5\",\n  \"titulo\": \"Nota mínima de aprobación: 7/10\",\n  \"claves\": \"aprobar aprobacion minima 7 nota baja reprobar promedio\",\n  \"texto\": \"Se aprueba con 7 sobre 10. Un promedio menor a 7 es la señal de nota baja que usa el sistema. Fuente: entrevistas D1–D3; la norma oficial del MinEduc está por verificar.\"\n },\n {\n  \"id\": \"KB-01\",\n  \"titulo\": \"Refuerzo en grupo pequeño\",\n  \"claves\": \"refuerzo grupo pequeno nivelacion plan intervencion recuperar varios estudiantes\",\n  \"texto\": \"Cuándo: 3 a 6 estudiantes con el mismo tema débil. Pasos: 1) agrupar por tema, no por nota; 2) sesiones cortas de 20–30 min, 2 veces por semana; 3) empezar con un ejemplo resuelto y luego práctica guiada; 4) cerrar con 2–3 ejercicios de salida para ver el avance. Fuente: práctica docente general (borrador del equipo, revisar).\"\n },\n {\n  \"id\": \"KB-02\",\n  \"titulo\": \"Tutoría entre pares\",\n  \"claves\": \"pares companero tutor tutoria parejas grupo colaborativo\",\n  \"texto\": \"Cuándo: el grupo tiene estudiantes que dominan el tema y otros que no. Pasos: 1) formar parejas con un estudiante que domina y otro que necesita apoyo; 2) darles una guía corta con pasos; 3) rotar roles; 4) el docente revisa al final. Fuente: práctica docente general (borrador del equipo, revisar).\"\n },\n {\n  \"id\": \"KB-03\",\n  \"titulo\": \"Re-entrega con guía\",\n  \"claves\": \"reentrega segunda oportunidad corregir volver entregar pendiente tarea\",\n  \"texto\": \"Cuándo: tarea no entregada o con nota baja, dentro del plazo. Pasos: 1) decir con claridad qué falta; 2) dar una lista de cotejo corta; 3) fijar la fecha límite (5 días hábiles); 4) reconocer la entrega cuando llegue. Fuente: práctica docente general (borrador del equipo, revisar).\"\n },\n {\n  \"id\": \"KB-04\",\n  \"titulo\": \"Retroalimentación breve y específica\",\n  \"claves\": \"retroalimentacion feedback comentario mejorar tendencia baja errores\",\n  \"texto\": \"Cuándo: la nota baja de un parcial a otro. Pasos: 1) señalar un acierto concreto; 2) señalar un solo error importante y cómo corregirlo; 3) proponer un ejercicio parecido para practicar; 4) revisar en la siguiente clase. Fuente: práctica docente general (borrador del equipo, revisar).\"\n },\n {\n  \"id\": \"KB-05\",\n  \"titulo\": \"Contacto con la familia\",\n  \"claves\": \"familia padre madre representante mensaje contacto aviso\",\n  \"texto\": \"Cuándo: el caso llega al nivel padre del flujo. Pasos: 1) mensaje breve y respetuoso, con un dato concreto (materia, pendiente, fecha); 2) proponer una acción en casa (horario de estudio, revisar la agenda); 3) ofrecer una reunión; 4) no compartir comparaciones con otros estudiantes. Siempre lo aprueba el docente. Fuente: práctica docente general (borrador del equipo, revisar).\"\n },\n {\n  \"id\": \"KB-06\",\n  \"titulo\": \"Práctica guiada y evaluación formativa\",\n  \"claves\": \"practica guiada evaluacion formativa ejercicios salida diagnostico matematica\",\n  \"texto\": \"Cuándo: varios estudiantes bajo 7 en la misma materia. Pasos: 1) diagnóstico corto de 5 preguntas para encontrar el tema débil; 2) explicar con un ejemplo resuelto; 3) práctica guiada en clase; 4) ticket de salida de 2 preguntas para medir avance cada semana. Fuente: práctica docente general (borrador del equipo, revisar).\"\n },\n {\n  \"id\": \"KB-07\",\n  \"titulo\": \"Faltas reiteradas\",\n  \"claves\": \"faltas asistencia ausencias inasistencia reiteradas atrasos\",\n  \"texto\": \"Cuándo: 6 o más faltas injustificadas (regla del equipo). Pasos: 1) conversación breve y sin juicio con el estudiante; 2) entregarle lo que se perdió y un plazo de 5 días hábiles; 3) si sigue, pasar a mentoría según el flujo (el docente confirma). Fuente: práctica docente general (borrador del equipo, revisar).\"\n }\n];\n\nconst limpia = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ');\nconst q = limpia(typeof query === 'string' ? query : JSON.stringify(query)).split(/\\s+/).filter(w => w.length > 2);\nconst puntos = KB.map(f => {\n  const claves = limpia(f.claves + ' ' + f.titulo).split(/\\s+/);\n  const texto = limpia(f.texto);\n  let p = 0;\n  for (const w of q) { if (claves.some(c => c.startsWith(w) || w.startsWith(c) && c.length > 3)) p += 3; else if (texto.includes(w)) p += 1; }\n  return { f, p };\n}).sort((a, b) => b.p - a.p);\nconst mejores = puntos.filter(x => x.p > 0).slice(0, 3);\nif (!mejores.length) return 'Sin fichas para esa búsqueda. Fichas disponibles: ' + KB.map(f => f.id + ' ' + f.titulo).join('; ');\nreturn mejores.map(x => '[' + x.f.id + '] ' + x.f.titulo + ': ' + x.f.texto).join('\\n\\n');\n"
+      },
+      "id": "dd75f7de-1d16-4b0b-9cee-7279ce1a7039",
+      "name": "buscar_kb",
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        1080,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Envía UN mensaje por Telegram a un destinatario de un estudiante del docente y lo registra. Úsala SOLO después de que el docente escribió «confirmo». Una llamada por estudiante.",
+        "source": "database",
+        "workflowId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "",
+          "cachedResultName": "SW-enviar"
+        },
+        "workflowInputs": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "docente": "DOC-01",
+            "est": "={{ $fromAI('est', 'Código del estudiante, formato EST-###', 'string') }}",
+            "destinatario": "={{ $fromAI('destinatario', 'Uno de: estudiante, mentoria, coordinacion, padre, dece', 'string') }}",
+            "texto": "={{ $fromAI('texto', 'Texto del mensaje ya aprobado por el docente. Para dece deja vacío.', 'string') }}",
+            "chatInput": "={{ $('Chat del docente').first().json.chatInput }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "docente",
+              "displayName": "docente",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "est",
+              "displayName": "est",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "destinatario",
+              "displayName": "destinatario",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "texto",
+              "displayName": "texto",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            },
+            {
+              "id": "chatInput",
+              "displayName": "chatInput",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "canBeUsedToMatch": true,
+              "type": "string",
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        }
+      },
+      "id": "2507ca1c-0bfe-46ce-8599-98aee51ccba3",
+      "name": "enviar_mensaje",
+      "type": "@n8n/n8n-nodes-langchain.toolWorkflow",
+      "typeVersion": 2.2,
+      "position": [
+        1260,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Chat del docente": {
+      "main": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI (gpt-5-mini)": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Memoria (10 mensajes)": {
+      "ai_memory": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ranking_riesgo": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "comparar_grupos": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "detalle_estudiante": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "pendientes": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "buscar_kb": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "enviar_mensaje": {
+      "ai_tool": [
+        [
+          {
+            "node": "Agente docente",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
