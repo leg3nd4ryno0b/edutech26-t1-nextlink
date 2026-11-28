@@ -6,47 +6,51 @@
 
 ## Problema
 
-En Eight Academy, cuando un estudiante baja sus notas o acumula tareas pendientes, el docente tiene que:
-1. Revisar a mano las calificaciones en la plataforma académica (Runachay).
-2. Decidir a quién avisar: estudiante, tutor, coordinación académica, representante o DECE.
-3. Redactar cada mensaje uno por uno.
+En Eight Academy, cuando un estudiante baja sus notas, falta o no entrega una tarea, el docente tiene que hacer todo a mano:
+1. Revisar las calificaciones y los pendientes en la plataforma académica.
+2. Controlar el plazo de **5 días hábiles** que tiene el estudiante para entregar.
+3. Decidir a quién avisar y en qué orden: mentoría, coordinación académica, padre y DECE.
+4. Redactar cada mensaje.
 
-Es trabajo repetitivo y se multiplica por cada curso a su cargo. Por eso las alertas llegan tarde o no llegan, y el estudiante pierde la oportunidad de recuperarse a tiempo.
-
-Además, la normativa de evaluación del MinEduc exige actuar cuando una nota es **menor a 7,00/10**: notificar al representante y aplicar refuerzo pedagógico. Cumplirlo a mano por cada estudiante y cada materia consume horas del docente. *(Acuerdo MINEDEC-2026-00082-A; estamos verificando el texto oficial.)*
+Es trabajo repetitivo y se multiplica por cada curso a su cargo. Por eso los plazos se pasan, las alertas llegan tarde y el estudiante pierde la oportunidad de recuperarse a tiempo.
 
 **Pregunta del track:** ¿qué impide que un estudiante aprenda, permanezca o se sienta bien en el colegio? → **Que nadie se entere a tiempo de que necesita ayuda.**
 
 ## Usuario
 
-- **Usuario principal: el docente** de Eight Academy (Básica Superior y Bachillerato). Es quien detecta, aprueba y envía.
+- **Usuario principal: el docente** de Eight Academy. Es quien detecta, aprueba y envía.
 - **Beneficiario: el estudiante**, que recibe apoyo antes de reprobar.
-- **Actores del flujo:** representante, tutor o mentor, coordinación académica y DECE. Reciben notificaciones; no necesitan otra plataforma.
+- **Actores del flujo:** mentoría, coordinación académica, padre o representante y DECE. Reciben notificaciones y no necesitan otra plataforma.
 
 ## Evidencia
 
 | Fuente | Hallazgo | Estado |
 |---|---|---|
-| Entrevista D1 (docente, código anónimo) | _pendiente_ | 🟡 en curso hoy |
-| Entrevista D2 (docente, código anónimo) | _pendiente_ | 🟡 en curso hoy |
-| Sitio oficial de Eight Academy | Las tareas, los recursos y los comunicados a familias se manejan en Runachay | ✅ público |
-| Normativa MinEduc | Una nota < 7,00 genera alerta, aviso al representante y refuerzo | 🟡 verificando texto oficial |
-| [Banco Mundial: ensayo aleatorizado en 4.000 escuelas de Guatemala](https://www.worldbank.org/en/brief/2025/10/30/guatemala-scalable-early-warning-systems-for-school-dropout-prevention) | Un sistema de alerta temprana redujo el abandono en la transición de primaria a secundaria (≈4 % en las escuelas asignadas), con un costo menor a USD 3 por estudiante | ✅ fuente oficial |
+| **Entrevistas a 3 docentes de Eight Academy** (D1–D3, anónimos) | El seguimiento sigue este orden: **nota → docente → mentoría → coordinación académica → padre → DECE** | ✅ trabajo de campo |
+| Entrevistas D1–D3 | Si el estudiante **falta o no entrega**, tiene **5 días hábiles** para entregar | ✅ trabajo de campo |
+| Entrevistas D1–D3 | Si entrega **atrasado por olvido**, se califica **sobre 7** | ✅ trabajo de campo |
+| Entrevistas D1–D3 | Ese control (plazos, nota máxima, a quién avisar) lo hace el docente a mano | ✅ trabajo de campo |
+| Sitio oficial de Eight Academy | Tareas, recursos y comunicados a familias se manejan en **Runachay** | ✅ público |
+| [Banco Mundial: ensayo aleatorizado en 4.000 escuelas de Guatemala](https://www.worldbank.org/en/brief/2025/10/30/guatemala-scalable-early-warning-systems-for-school-dropout-prevention) | Un sistema de alerta temprana redujo el abandono en la transición primaria-secundaria (≈4 % en las escuelas asignadas), con un costo menor a USD 3 por estudiante | ✅ fuente oficial |
 
-Las entrevistas se registran con códigos (D1, D2…), sin nombres, en `docs/entrevistas/`.
+Resumen de las entrevistas: [`docs/entrevistas/resumen.md`](docs/entrevistas/resumen.md).
 
 ## Solución
 
-Una **web para el docente** con un agente de IA en **n8n**:
+Una **web para el docente** con un agente de IA en **n8n**, que sigue el flujo real del colegio:
 
-1. **Detecta** a los estudiantes en riesgo con **reglas fijas y transparentes**: notas < 7,00, tareas pendientes o tendencia a la baja. No usamos puntajes predictivos de deserción.
-2. **Prepara** los mensajes y el plan de refuerzo. El docente **aprueba, edita o descarta** cada uno; la IA nunca envía sola.
-3. **Escala** el caso por niveles, y el docente confirma cada paso:
+1. **Detecta** con **reglas fijas y transparentes**, sin puntajes predictivos de deserción:
+   - nota baja;
+   - tarea no entregada o falta, con un contador de **5 días hábiles**;
+   - entrega atrasada por olvido, que se marca como **nota máxima 7**.
+2. **Prepara** recordatorios, mensajes y el plan de refuerzo. El docente **aprueba, edita o descarta** cada uno: la IA nunca envía sola.
+3. **Escala** el caso siguiendo el orden que nos dieron los docentes. El docente confirma cada paso:
 
-   **Preventivo → Alerta oficial (refuerzo + representante) → Mentoría → Coordinación académica → DECE**
+   **Nota → Docente → Mentoría → Coordinación académica → Padre → DECE**
 
    El DECE se activa solo por decisión humana, con una plantilla neutra y sin contenido sensible generado por la IA.
-4. **Detiene el flujo** cuando el estudiante se recupera (entrega sus tareas o sube la nota) y propone un mensaje de reconocimiento.
+4. **Detiene el flujo** cuando el estudiante se recupera (entrega dentro del plazo o sube la nota) y propone un mensaje de reconocimiento.
+5. **Muestra en qué paso está cada caso** y cuántos días hábiles le quedan.
 
 Las interfaces de estudiante y de padre se reemplazan por **notificaciones** (correo o Telegram).
 
@@ -54,34 +58,35 @@ Las interfaces de estudiante y de padre se reemplazan por **notificaciones** (co
 
 ```mermaid
 flowchart LR
-    A[CSV de notas<br/>dataset ficticio] --> B[Web del docente]
-    B -->|webhook| C[n8n · W1 Detección<br/>reglas + seudonimización]
-    C --> D[AI Agent<br/>OpenAI]
+    A[(Notas y pendientes<br/>dataset ficticio)] --> M[MCP de notas<br/>conector]
+    M --> C[n8n · W1 Detección<br/>reglas + 5 días hábiles]
+    B[Web del docente] -->|webhook| C
+    C --> D[AI Agent<br/>OpenAI · redacta]
     D --> E[(Google Sheets<br/>casos + bitácora)]
     E --> B
     B -->|docente aprueba| F[n8n · W2 Envío]
-    F --> G[Correo / Telegram<br/>estudiante · representante · tutor · coordinación]
+    F --> G[Correo / Telegram<br/>estudiante · mentoría · coordinación · padre]
     B -->|nueva entrega o nota| H[n8n · W3 Re-evaluación]
     H -->|recuperado| I[Cierre + reconocimiento]
-    H -->|sin mejora| J[Propone escalar<br/>docente confirma]
+    H -->|plazo vencido / sin mejora| J[Propone siguiente nivel<br/>docente confirma]
     J --> K[DECE<br/>solo decisión humana]
 ```
 
 | Pieza | Tecnología |
 |---|---|
 | Interfaz del docente | Web (HTML/JS) |
+| Acceso a notas | **Servidor MCP propio**: en la demo lee el dataset ficticio; en producción se conectaría a la API oficial de la plataforma mediante un convenio |
 | Automatización | n8n Cloud (workflows en `n8n/`) |
 | IA | AI Agent de n8n + OpenAI |
-| Datos de demo | Dataset ficticio oficial de la hackatón (`data/`) |
 | Registro de casos | Google Sheets |
 | Notificaciones | Gmail / Telegram |
 
 ## Datos y privacidad
 
-- **Solo datos sintéticos:** usamos el dataset ficticio oficial (estudiantes EST-###). Ningún dato real de estudiantes, familias ni docentes.
-- **No accedemos a Runachay.** En un uso real, el colegio, como responsable de los datos según la LOPDP, autorizaría la carga de un CSV exportado o un convenio de API oficial.
-- **Minimización:** la IA solo recibe el código del estudiante, la materia, las notas y los pendientes. Sin nombres.
-- **Aprobación humana** en cada paso: la detección es por reglas y la IA solo redacta; no toma decisiones sobre menores.
+- **Solo datos sintéticos:** usamos el dataset ficticio oficial (estudiantes EST-###). Nada de datos reales de estudiantes, familias ni docentes.
+- **El MCP no entra a Runachay con credenciales de nadie.** Sin un convenio no se puede (LOPDP y COIP art. 234). En la demo apunta al dataset ficticio. En un uso real, el colegio, que es el responsable de los datos, autorizaría la conexión a una API oficial o la carga de un CSV exportado.
+- **Minimización:** la IA recibe solo el código del estudiante, la materia, las notas y los pendientes. Sin nombres.
+- **Aprobación humana** en cada paso: la detección es por reglas y la IA solo redacta. No hay decisiones automatizadas sobre menores.
 - **Sin datos sensibles del DECE** en la IA.
 
 ## Cómo correrlo
@@ -92,8 +97,7 @@ _En construcción: se completará en el checkpoint 2._
 
 | Integrante | Rol |
 |---|---|
-| Julián | n8n, agente de IA e integración |
+| Julián | n8n, agente de IA, MCP e integración |
 | Cristopher | Problema, usuario, entrevistas y pitch |
 | Isaac | Datos: dataset, reglas de detección y casos de demo |
 | Esteban | Interfaz web del docente: diseño y desarrollo |
-
