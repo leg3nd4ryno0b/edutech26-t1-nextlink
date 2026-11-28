@@ -48,7 +48,7 @@ Resumen de las entrevistas: [`docs/entrevistas/resumen.md`](docs/entrevistas/res
 > - ✅ **Web del docente:** repositorio aparte conectado a Lovable ([eight-academy-student-studio](https://github.com/Cristopher5917K/eight-academy-student-studio)), con pantalla de acceso y chat conectados a n8n.
 > - ✅ **Base académica en Azure SQL Database** (`NextLinkSeguimiento`): modelo, datos sintéticos, procedimientos por docente y los 3 casos de la demo. Conexión y scripts en [`sqlserver/`](sqlserver/README.md).
 > - 🛠️ **En construcción:** webhook del panel sobre la base (n8n ya se conecta a Azure SQL), las pantallas de la web con datos reales y el MCP.
-> - 📁 `supabase/` es una **propuesta alternativa** (PostgreSQL con permisos por docente). La base elegida es SQL Server.
+> - 📁 `alternativas/supabase/` es una **propuesta alternativa, no usada** (PostgreSQL con permisos por docente). La base elegida es SQL Server.
 
 Un **agente de IA para el docente**, construido en **n8n**, que responderá con los datos de sus cursos y conocerá las reglas del colegio.
 
