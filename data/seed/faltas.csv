@@ -1,0 +1,707 @@
+docente,est,curso,paralelo,materia,fecha
+DOC-05,EST-001,8vo EGB,A,Ciencias Naturales,2025-09-10
+DOC-03,EST-001,8vo EGB,A,Lengua y Literatura,2025-10-14
+DOC-07,EST-001,8vo EGB,A,Estudios Sociales,2025-10-23
+DOC-05,EST-002,8vo EGB,A,Ciencias Naturales,2025-09-03
+DOC-05,EST-002,8vo EGB,A,Ciencias Naturales,2025-09-24
+DOC-09,EST-002,8vo EGB,A,Inglés,2025-11-07
+DOC-07,EST-002,8vo EGB,A,Estudios Sociales,2025-11-20
+DOC-03,EST-002,8vo EGB,A,Lengua y Literatura,2025-12-02
+DOC-05,EST-003,8vo EGB,A,Ciencias Naturales,2025-09-17
+DOC-05,EST-003,8vo EGB,A,Ciencias Naturales,2025-11-05
+DOC-01,EST-003,8vo EGB,A,Matemática,2025-12-01
+DOC-09,EST-003,8vo EGB,A,Inglés,2025-12-05
+DOC-05,EST-004,8vo EGB,A,Ciencias Naturales,2025-09-10
+DOC-03,EST-005,8vo EGB,A,Lengua y Literatura,2025-09-09
+DOC-09,EST-005,8vo EGB,A,Inglés,2025-09-26
+DOC-07,EST-005,8vo EGB,A,Estudios Sociales,2025-11-20
+DOC-05,EST-005,8vo EGB,A,Ciencias Naturales,2025-12-10
+DOC-05,EST-007,8vo EGB,A,Ciencias Naturales,2025-10-15
+DOC-09,EST-007,8vo EGB,A,Inglés,2025-12-12
+DOC-03,EST-009,8vo EGB,A,Lengua y Literatura,2025-10-07
+DOC-01,EST-010,8vo EGB,A,Matemática,2025-09-22
+DOC-09,EST-010,8vo EGB,A,Inglés,2025-09-26
+DOC-07,EST-010,8vo EGB,A,Estudios Sociales,2025-10-30
+DOC-09,EST-010,8vo EGB,A,Inglés,2025-11-21
+DOC-01,EST-010,8vo EGB,A,Matemática,2025-12-01
+DOC-07,EST-010,8vo EGB,A,Estudios Sociales,2025-12-18
+DOC-05,EST-012,8vo EGB,A,Ciencias Naturales,2025-09-17
+DOC-01,EST-012,8vo EGB,A,Matemática,2025-10-13
+DOC-07,EST-012,8vo EGB,A,Estudios Sociales,2025-11-20
+DOC-05,EST-012,8vo EGB,A,Ciencias Naturales,2025-12-03
+DOC-09,EST-012,8vo EGB,A,Inglés,2025-12-12
+DOC-07,EST-013,8vo EGB,A,Estudios Sociales,2025-09-04
+DOC-09,EST-014,8vo EGB,A,Inglés,2025-10-17
+DOC-09,EST-016,8vo EGB,A,Inglés,2025-09-12
+DOC-01,EST-016,8vo EGB,A,Matemática,2025-10-06
+DOC-09,EST-016,8vo EGB,A,Inglés,2025-11-14
+DOC-07,EST-016,8vo EGB,A,Estudios Sociales,2025-12-11
+DOC-07,EST-018,8vo EGB,A,Estudios Sociales,2025-09-04
+DOC-01,EST-018,8vo EGB,A,Matemática,2025-09-22
+DOC-07,EST-018,8vo EGB,A,Estudios Sociales,2025-10-23
+DOC-05,EST-018,8vo EGB,A,Ciencias Naturales,2025-11-26
+DOC-03,EST-018,8vo EGB,A,Lengua y Literatura,2025-12-09
+DOC-07,EST-020,8vo EGB,A,Estudios Sociales,2025-09-11
+DOC-01,EST-020,8vo EGB,A,Matemática,2025-10-06
+DOC-05,EST-020,8vo EGB,A,Ciencias Naturales,2025-10-08
+DOC-03,EST-020,8vo EGB,A,Lengua y Literatura,2025-10-28
+DOC-09,EST-020,8vo EGB,A,Inglés,2025-12-19
+DOC-06,EST-021,8vo EGB,B,Ciencias Naturales,2025-09-03
+DOC-06,EST-021,8vo EGB,B,Ciencias Naturales,2025-11-26
+DOC-08,EST-021,8vo EGB,B,Estudios Sociales,2025-12-04
+DOC-08,EST-021,8vo EGB,B,Estudios Sociales,2025-12-18
+DOC-08,EST-022,8vo EGB,B,Estudios Sociales,2025-09-11
+DOC-06,EST-022,8vo EGB,B,Ciencias Naturales,2025-11-26
+DOC-04,EST-023,8vo EGB,B,Lengua y Literatura,2025-09-16
+DOC-10,EST-023,8vo EGB,B,Inglés,2025-11-14
+DOC-06,EST-023,8vo EGB,B,Ciencias Naturales,2025-12-17
+DOC-08,EST-024,8vo EGB,B,Estudios Sociales,2025-09-04
+DOC-06,EST-025,8vo EGB,B,Ciencias Naturales,2025-09-17
+DOC-02,EST-025,8vo EGB,B,Matemática,2025-09-22
+DOC-10,EST-025,8vo EGB,B,Inglés,2025-10-03
+DOC-10,EST-025,8vo EGB,B,Inglés,2025-10-24
+DOC-04,EST-025,8vo EGB,B,Lengua y Literatura,2025-11-11
+DOC-10,EST-025,8vo EGB,B,Inglés,2025-11-14
+DOC-02,EST-026,8vo EGB,B,Matemática,2025-09-29
+DOC-04,EST-026,8vo EGB,B,Lengua y Literatura,2025-12-09
+DOC-10,EST-028,8vo EGB,B,Inglés,2025-12-05
+DOC-02,EST-029,8vo EGB,B,Matemática,2025-09-08
+DOC-04,EST-029,8vo EGB,B,Lengua y Literatura,2025-09-30
+DOC-08,EST-029,8vo EGB,B,Estudios Sociales,2025-10-09
+DOC-02,EST-029,8vo EGB,B,Matemática,2025-10-20
+DOC-06,EST-029,8vo EGB,B,Ciencias Naturales,2025-10-22
+DOC-04,EST-029,8vo EGB,B,Lengua y Literatura,2025-11-25
+DOC-06,EST-029,8vo EGB,B,Ciencias Naturales,2025-12-03
+DOC-02,EST-029,8vo EGB,B,Matemática,2025-12-15
+DOC-06,EST-029,8vo EGB,B,Ciencias Naturales,2025-12-17
+DOC-10,EST-030,8vo EGB,B,Inglés,2025-09-05
+DOC-06,EST-030,8vo EGB,B,Ciencias Naturales,2025-10-01
+DOC-10,EST-030,8vo EGB,B,Inglés,2025-12-19
+DOC-10,EST-033,8vo EGB,B,Inglés,2025-11-21
+DOC-02,EST-033,8vo EGB,B,Matemática,2025-12-08
+DOC-04,EST-034,8vo EGB,B,Lengua y Literatura,2025-10-28
+DOC-06,EST-036,8vo EGB,B,Ciencias Naturales,2025-09-03
+DOC-10,EST-036,8vo EGB,B,Inglés,2025-10-17
+DOC-02,EST-036,8vo EGB,B,Matemática,2025-10-20
+DOC-04,EST-036,8vo EGB,B,Lengua y Literatura,2025-10-28
+DOC-06,EST-036,8vo EGB,B,Ciencias Naturales,2025-11-19
+DOC-04,EST-037,8vo EGB,B,Lengua y Literatura,2025-09-02
+DOC-08,EST-037,8vo EGB,B,Estudios Sociales,2025-09-11
+DOC-04,EST-037,8vo EGB,B,Lengua y Literatura,2025-09-16
+DOC-04,EST-037,8vo EGB,B,Lengua y Literatura,2025-09-23
+DOC-08,EST-037,8vo EGB,B,Estudios Sociales,2025-10-16
+DOC-06,EST-037,8vo EGB,B,Ciencias Naturales,2025-10-22
+DOC-06,EST-037,8vo EGB,B,Ciencias Naturales,2025-12-10
+DOC-06,EST-038,8vo EGB,B,Ciencias Naturales,2025-10-15
+DOC-06,EST-039,8vo EGB,B,Ciencias Naturales,2025-11-26
+DOC-02,EST-040,8vo EGB,B,Matemática,2025-09-01
+DOC-10,EST-040,8vo EGB,B,Inglés,2025-09-26
+DOC-02,EST-040,8vo EGB,B,Matemática,2025-10-06
+DOC-06,EST-040,8vo EGB,B,Ciencias Naturales,2025-10-29
+DOC-08,EST-040,8vo EGB,B,Estudios Sociales,2025-11-20
+DOC-03,EST-041,9no EGB,A,Lengua y Literatura,2025-09-08
+DOC-09,EST-041,9no EGB,A,Inglés,2025-09-18
+DOC-03,EST-041,9no EGB,A,Lengua y Literatura,2025-09-22
+DOC-05,EST-041,9no EGB,A,Ciencias Naturales,2025-11-18
+DOC-09,EST-041,9no EGB,A,Inglés,2025-11-20
+DOC-03,EST-041,9no EGB,A,Lengua y Literatura,2025-11-24
+DOC-07,EST-042,9no EGB,A,Estudios Sociales,2025-10-08
+DOC-03,EST-042,9no EGB,A,Lengua y Literatura,2025-10-27
+DOC-05,EST-042,9no EGB,A,Ciencias Naturales,2025-10-28
+DOC-09,EST-042,9no EGB,A,Inglés,2025-11-20
+DOC-07,EST-042,9no EGB,A,Estudios Sociales,2025-12-03
+DOC-03,EST-044,9no EGB,A,Lengua y Literatura,2025-09-01
+DOC-05,EST-044,9no EGB,A,Ciencias Naturales,2025-09-16
+DOC-09,EST-045,9no EGB,A,Inglés,2025-10-23
+DOC-09,EST-045,9no EGB,A,Inglés,2025-11-27
+DOC-05,EST-046,9no EGB,A,Ciencias Naturales,2025-09-16
+DOC-09,EST-046,9no EGB,A,Inglés,2025-11-13
+DOC-11,EST-046,9no EGB,A,Educación Física,2025-11-21
+DOC-09,EST-046,9no EGB,A,Inglés,2025-11-27
+DOC-03,EST-046,9no EGB,A,Lengua y Literatura,2025-12-15
+DOC-11,EST-047,9no EGB,A,Educación Física,2025-09-05
+DOC-09,EST-047,9no EGB,A,Inglés,2025-09-25
+DOC-07,EST-047,9no EGB,A,Estudios Sociales,2025-10-08
+DOC-11,EST-047,9no EGB,A,Educación Física,2025-10-24
+DOC-09,EST-047,9no EGB,A,Inglés,2025-11-06
+DOC-11,EST-047,9no EGB,A,Educación Física,2025-12-19
+DOC-07,EST-048,9no EGB,A,Estudios Sociales,2025-09-03
+DOC-09,EST-048,9no EGB,A,Inglés,2025-10-02
+DOC-09,EST-048,9no EGB,A,Inglés,2025-10-16
+DOC-09,EST-048,9no EGB,A,Inglés,2025-11-06
+DOC-07,EST-049,9no EGB,A,Estudios Sociales,2025-09-03
+DOC-07,EST-051,9no EGB,A,Estudios Sociales,2025-09-17
+DOC-11,EST-051,9no EGB,A,Educación Física,2025-10-03
+DOC-07,EST-051,9no EGB,A,Estudios Sociales,2025-10-08
+DOC-11,EST-051,9no EGB,A,Educación Física,2025-10-17
+DOC-11,EST-051,9no EGB,A,Educación Física,2025-10-24
+DOC-09,EST-052,9no EGB,A,Inglés,2025-09-18
+DOC-11,EST-052,9no EGB,A,Educación Física,2025-11-14
+DOC-11,EST-052,9no EGB,A,Educación Física,2025-12-19
+DOC-11,EST-053,9no EGB,A,Educación Física,2025-10-31
+DOC-09,EST-053,9no EGB,A,Inglés,2025-11-20
+DOC-05,EST-053,9no EGB,A,Ciencias Naturales,2025-11-25
+DOC-09,EST-054,9no EGB,A,Inglés,2025-09-04
+DOC-11,EST-054,9no EGB,A,Educación Física,2025-09-05
+DOC-07,EST-054,9no EGB,A,Estudios Sociales,2025-09-10
+DOC-09,EST-054,9no EGB,A,Inglés,2025-09-25
+DOC-03,EST-054,9no EGB,A,Lengua y Literatura,2025-10-20
+DOC-03,EST-056,9no EGB,A,Lengua y Literatura,2025-09-01
+DOC-07,EST-056,9no EGB,A,Estudios Sociales,2025-09-17
+DOC-07,EST-056,9no EGB,A,Estudios Sociales,2025-11-05
+DOC-11,EST-056,9no EGB,A,Educación Física,2025-11-07
+DOC-05,EST-056,9no EGB,A,Ciencias Naturales,2025-12-09
+DOC-09,EST-056,9no EGB,A,Inglés,2025-12-11
+DOC-03,EST-056,9no EGB,A,Lengua y Literatura,2025-12-15
+DOC-09,EST-057,9no EGB,A,Inglés,2025-10-09
+DOC-09,EST-058,9no EGB,A,Inglés,2025-10-23
+DOC-03,EST-058,9no EGB,A,Lengua y Literatura,2025-10-27
+DOC-05,EST-058,9no EGB,A,Ciencias Naturales,2025-10-28
+DOC-05,EST-059,9no EGB,A,Ciencias Naturales,2025-10-28
+DOC-07,EST-059,9no EGB,A,Estudios Sociales,2025-10-29
+DOC-09,EST-059,9no EGB,A,Inglés,2025-11-13
+DOC-09,EST-059,9no EGB,A,Inglés,2025-12-11
+DOC-09,EST-060,9no EGB,A,Inglés,2025-09-11
+DOC-07,EST-060,9no EGB,A,Estudios Sociales,2025-09-17
+DOC-09,EST-060,9no EGB,A,Inglés,2025-09-25
+DOC-09,EST-060,9no EGB,A,Inglés,2025-10-02
+DOC-11,EST-060,9no EGB,A,Educación Física,2025-10-03
+DOC-03,EST-060,9no EGB,A,Lengua y Literatura,2025-11-10
+DOC-05,EST-060,9no EGB,A,Ciencias Naturales,2025-12-02
+DOC-03,EST-060,9no EGB,A,Lengua y Literatura,2025-12-15
+DOC-12,EST-061,9no EGB,B,Educación Física,2025-11-14
+DOC-10,EST-061,9no EGB,B,Inglés,2025-12-18
+DOC-08,EST-062,9no EGB,B,Estudios Sociales,2025-09-17
+DOC-04,EST-062,9no EGB,B,Lengua y Literatura,2025-09-29
+DOC-06,EST-062,9no EGB,B,Ciencias Naturales,2025-10-07
+DOC-10,EST-062,9no EGB,B,Inglés,2025-11-20
+DOC-10,EST-062,9no EGB,B,Inglés,2025-11-27
+DOC-12,EST-062,9no EGB,B,Educación Física,2025-12-05
+DOC-06,EST-063,9no EGB,B,Ciencias Naturales,2025-11-11
+DOC-10,EST-063,9no EGB,B,Inglés,2025-12-18
+DOC-06,EST-064,9no EGB,B,Ciencias Naturales,2025-09-02
+DOC-08,EST-064,9no EGB,B,Estudios Sociales,2025-09-03
+DOC-10,EST-064,9no EGB,B,Inglés,2025-09-04
+DOC-12,EST-064,9no EGB,B,Educación Física,2025-09-12
+DOC-12,EST-064,9no EGB,B,Educación Física,2025-09-19
+DOC-04,EST-064,9no EGB,B,Lengua y Literatura,2025-10-13
+DOC-06,EST-064,9no EGB,B,Ciencias Naturales,2025-10-14
+DOC-12,EST-064,9no EGB,B,Educación Física,2025-11-14
+DOC-06,EST-064,9no EGB,B,Ciencias Naturales,2025-12-09
+DOC-08,EST-066,9no EGB,B,Estudios Sociales,2025-09-17
+DOC-06,EST-066,9no EGB,B,Ciencias Naturales,2025-09-30
+DOC-06,EST-066,9no EGB,B,Ciencias Naturales,2025-10-07
+DOC-06,EST-066,9no EGB,B,Ciencias Naturales,2025-10-14
+DOC-12,EST-066,9no EGB,B,Educación Física,2025-10-31
+DOC-12,EST-066,9no EGB,B,Educación Física,2025-11-07
+DOC-08,EST-066,9no EGB,B,Estudios Sociales,2025-11-12
+DOC-12,EST-066,9no EGB,B,Educación Física,2025-11-21
+DOC-12,EST-066,9no EGB,B,Educación Física,2025-12-05
+DOC-04,EST-068,9no EGB,B,Lengua y Literatura,2025-10-13
+DOC-04,EST-068,9no EGB,B,Lengua y Literatura,2025-12-15
+DOC-08,EST-069,9no EGB,B,Estudios Sociales,2025-09-24
+DOC-04,EST-069,9no EGB,B,Lengua y Literatura,2025-09-29
+DOC-10,EST-069,9no EGB,B,Inglés,2025-12-04
+DOC-10,EST-070,9no EGB,B,Inglés,2025-11-06
+DOC-06,EST-071,9no EGB,B,Ciencias Naturales,2025-09-16
+DOC-06,EST-071,9no EGB,B,Ciencias Naturales,2025-11-11
+DOC-08,EST-071,9no EGB,B,Estudios Sociales,2025-12-17
+DOC-12,EST-072,9no EGB,B,Educación Física,2025-09-26
+DOC-10,EST-073,9no EGB,B,Inglés,2025-09-04
+DOC-12,EST-073,9no EGB,B,Educación Física,2025-10-17
+DOC-10,EST-073,9no EGB,B,Inglés,2025-11-13
+DOC-08,EST-074,9no EGB,B,Estudios Sociales,2025-09-17
+DOC-08,EST-074,9no EGB,B,Estudios Sociales,2025-10-29
+DOC-04,EST-074,9no EGB,B,Lengua y Literatura,2025-11-24
+DOC-12,EST-074,9no EGB,B,Educación Física,2025-12-05
+DOC-08,EST-075,9no EGB,B,Estudios Sociales,2025-10-08
+DOC-04,EST-077,9no EGB,B,Lengua y Literatura,2025-10-27
+DOC-12,EST-078,9no EGB,B,Educación Física,2025-09-12
+DOC-08,EST-078,9no EGB,B,Estudios Sociales,2025-10-01
+DOC-10,EST-078,9no EGB,B,Inglés,2025-11-20
+DOC-10,EST-078,9no EGB,B,Inglés,2025-12-04
+DOC-13,EST-081,10mo EGB,A,Educación Cultural y Artística,2025-12-05
+DOC-05,EST-081,10mo EGB,A,Ciencias Naturales,2025-12-15
+DOC-05,EST-082,10mo EGB,A,Ciencias Naturales,2025-09-01
+DOC-13,EST-082,10mo EGB,A,Educación Cultural y Artística,2025-09-05
+DOC-07,EST-082,10mo EGB,A,Estudios Sociales,2025-09-09
+DOC-11,EST-082,10mo EGB,A,Educación Física,2025-09-11
+DOC-13,EST-082,10mo EGB,A,Educación Cultural y Artística,2025-10-03
+DOC-07,EST-082,10mo EGB,A,Estudios Sociales,2025-10-07
+DOC-13,EST-082,10mo EGB,A,Educación Cultural y Artística,2025-10-17
+DOC-05,EST-082,10mo EGB,A,Ciencias Naturales,2025-10-27
+DOC-09,EST-082,10mo EGB,A,Inglés,2025-10-29
+DOC-09,EST-082,10mo EGB,A,Inglés,2025-11-05
+DOC-09,EST-083,10mo EGB,A,Inglés,2025-09-24
+DOC-09,EST-083,10mo EGB,A,Inglés,2025-10-15
+DOC-09,EST-084,10mo EGB,A,Inglés,2025-10-29
+DOC-13,EST-084,10mo EGB,A,Educación Cultural y Artística,2025-11-07
+DOC-05,EST-085,10mo EGB,A,Ciencias Naturales,2025-09-08
+DOC-07,EST-085,10mo EGB,A,Estudios Sociales,2025-11-11
+DOC-07,EST-085,10mo EGB,A,Estudios Sociales,2025-11-18
+DOC-09,EST-086,10mo EGB,A,Inglés,2025-12-03
+DOC-07,EST-087,10mo EGB,A,Estudios Sociales,2025-09-02
+DOC-09,EST-087,10mo EGB,A,Inglés,2025-09-03
+DOC-11,EST-087,10mo EGB,A,Educación Física,2025-09-25
+DOC-05,EST-087,10mo EGB,A,Ciencias Naturales,2025-10-06
+DOC-09,EST-087,10mo EGB,A,Inglés,2025-10-29
+DOC-07,EST-087,10mo EGB,A,Estudios Sociales,2025-11-11
+DOC-05,EST-087,10mo EGB,A,Ciencias Naturales,2025-12-08
+DOC-09,EST-088,10mo EGB,A,Inglés,2025-09-03
+DOC-09,EST-088,10mo EGB,A,Inglés,2025-09-17
+DOC-07,EST-088,10mo EGB,A,Estudios Sociales,2025-10-07
+DOC-11,EST-088,10mo EGB,A,Educación Física,2025-10-16
+DOC-13,EST-088,10mo EGB,A,Educación Cultural y Artística,2025-10-17
+DOC-13,EST-088,10mo EGB,A,Educación Cultural y Artística,2025-10-24
+DOC-07,EST-088,10mo EGB,A,Estudios Sociales,2025-10-28
+DOC-09,EST-088,10mo EGB,A,Inglés,2025-10-29
+DOC-07,EST-088,10mo EGB,A,Estudios Sociales,2025-11-11
+DOC-09,EST-088,10mo EGB,A,Inglés,2025-11-12
+DOC-11,EST-088,10mo EGB,A,Educación Física,2025-11-13
+DOC-11,EST-088,10mo EGB,A,Educación Física,2025-12-18
+DOC-13,EST-089,10mo EGB,A,Educación Cultural y Artística,2025-09-19
+DOC-09,EST-089,10mo EGB,A,Inglés,2025-09-24
+DOC-09,EST-089,10mo EGB,A,Inglés,2025-10-22
+DOC-09,EST-089,10mo EGB,A,Inglés,2025-11-05
+DOC-13,EST-089,10mo EGB,A,Educación Cultural y Artística,2025-11-07
+DOC-07,EST-089,10mo EGB,A,Estudios Sociales,2025-11-25
+DOC-09,EST-089,10mo EGB,A,Inglés,2025-12-17
+DOC-11,EST-091,10mo EGB,A,Educación Física,2025-09-11
+DOC-13,EST-091,10mo EGB,A,Educación Cultural y Artística,2025-11-28
+DOC-11,EST-092,10mo EGB,A,Educación Física,2025-09-11
+DOC-05,EST-093,10mo EGB,A,Ciencias Naturales,2025-09-01
+DOC-07,EST-093,10mo EGB,A,Estudios Sociales,2025-09-02
+DOC-09,EST-093,10mo EGB,A,Inglés,2025-09-03
+DOC-05,EST-093,10mo EGB,A,Ciencias Naturales,2025-09-29
+DOC-09,EST-093,10mo EGB,A,Inglés,2025-10-08
+DOC-05,EST-093,10mo EGB,A,Ciencias Naturales,2025-10-27
+DOC-11,EST-093,10mo EGB,A,Educación Física,2025-11-06
+DOC-13,EST-093,10mo EGB,A,Educación Cultural y Artística,2025-11-14
+DOC-07,EST-093,10mo EGB,A,Estudios Sociales,2025-12-16
+DOC-05,EST-094,10mo EGB,A,Ciencias Naturales,2025-09-15
+DOC-05,EST-094,10mo EGB,A,Ciencias Naturales,2025-10-27
+DOC-13,EST-094,10mo EGB,A,Educación Cultural y Artística,2025-11-07
+DOC-09,EST-094,10mo EGB,A,Inglés,2025-11-19
+DOC-11,EST-094,10mo EGB,A,Educación Física,2025-12-11
+DOC-07,EST-095,10mo EGB,A,Estudios Sociales,2025-09-16
+DOC-07,EST-095,10mo EGB,A,Estudios Sociales,2025-09-23
+DOC-13,EST-095,10mo EGB,A,Educación Cultural y Artística,2025-10-24
+DOC-13,EST-095,10mo EGB,A,Educación Cultural y Artística,2025-11-07
+DOC-05,EST-095,10mo EGB,A,Ciencias Naturales,2025-11-17
+DOC-11,EST-095,10mo EGB,A,Educación Física,2025-12-18
+DOC-11,EST-096,10mo EGB,A,Educación Física,2025-09-25
+DOC-11,EST-097,10mo EGB,A,Educación Física,2025-10-02
+DOC-07,EST-098,10mo EGB,A,Estudios Sociales,2025-09-02
+DOC-13,EST-098,10mo EGB,A,Educación Cultural y Artística,2025-11-21
+DOC-11,EST-098,10mo EGB,A,Educación Física,2025-12-11
+DOC-13,EST-099,10mo EGB,A,Educación Cultural y Artística,2025-09-05
+DOC-09,EST-099,10mo EGB,A,Inglés,2025-09-10
+DOC-13,EST-100,10mo EGB,A,Educación Cultural y Artística,2025-09-05
+DOC-07,EST-100,10mo EGB,A,Estudios Sociales,2025-09-16
+DOC-11,EST-100,10mo EGB,A,Educación Física,2025-10-09
+DOC-07,EST-100,10mo EGB,A,Estudios Sociales,2025-10-14
+DOC-11,EST-100,10mo EGB,A,Educación Física,2025-12-11
+DOC-06,EST-101,10mo EGB,B,Ciencias Naturales,2025-09-01
+DOC-10,EST-101,10mo EGB,B,Inglés,2025-10-15
+DOC-06,EST-101,10mo EGB,B,Ciencias Naturales,2025-11-17
+DOC-14,EST-101,10mo EGB,B,Educación Cultural y Artística,2025-12-12
+DOC-14,EST-103,10mo EGB,B,Educación Cultural y Artística,2025-09-12
+DOC-08,EST-103,10mo EGB,B,Estudios Sociales,2025-10-14
+DOC-14,EST-103,10mo EGB,B,Educación Cultural y Artística,2025-12-05
+DOC-10,EST-103,10mo EGB,B,Inglés,2025-12-17
+DOC-12,EST-104,10mo EGB,B,Educación Física,2025-12-11
+DOC-12,EST-105,10mo EGB,B,Educación Física,2025-09-04
+DOC-14,EST-105,10mo EGB,B,Educación Cultural y Artística,2025-09-05
+DOC-10,EST-105,10mo EGB,B,Inglés,2025-11-26
+DOC-14,EST-106,10mo EGB,B,Educación Cultural y Artística,2025-09-19
+DOC-06,EST-107,10mo EGB,B,Ciencias Naturales,2025-10-27
+DOC-14,EST-107,10mo EGB,B,Educación Cultural y Artística,2025-11-07
+DOC-10,EST-107,10mo EGB,B,Inglés,2025-11-26
+DOC-14,EST-107,10mo EGB,B,Educación Cultural y Artística,2025-12-05
+DOC-08,EST-107,10mo EGB,B,Estudios Sociales,2025-12-09
+DOC-10,EST-107,10mo EGB,B,Inglés,2025-12-10
+DOC-12,EST-107,10mo EGB,B,Educación Física,2025-12-11
+DOC-12,EST-108,10mo EGB,B,Educación Física,2025-10-09
+DOC-10,EST-108,10mo EGB,B,Inglés,2025-11-12
+DOC-10,EST-108,10mo EGB,B,Inglés,2025-11-26
+DOC-08,EST-108,10mo EGB,B,Estudios Sociales,2025-12-02
+DOC-10,EST-109,10mo EGB,B,Inglés,2025-10-01
+DOC-06,EST-109,10mo EGB,B,Ciencias Naturales,2025-11-24
+DOC-08,EST-109,10mo EGB,B,Estudios Sociales,2025-12-09
+DOC-08,EST-110,10mo EGB,B,Estudios Sociales,2025-09-30
+DOC-06,EST-111,10mo EGB,B,Ciencias Naturales,2025-09-29
+DOC-06,EST-111,10mo EGB,B,Ciencias Naturales,2025-12-01
+DOC-14,EST-111,10mo EGB,B,Educación Cultural y Artística,2025-12-19
+DOC-14,EST-112,10mo EGB,B,Educación Cultural y Artística,2025-10-24
+DOC-10,EST-113,10mo EGB,B,Inglés,2025-09-03
+DOC-10,EST-113,10mo EGB,B,Inglés,2025-10-08
+DOC-12,EST-113,10mo EGB,B,Educación Física,2025-10-09
+DOC-12,EST-113,10mo EGB,B,Educación Física,2025-11-13
+DOC-10,EST-113,10mo EGB,B,Inglés,2025-11-19
+DOC-14,EST-113,10mo EGB,B,Educación Cultural y Artística,2025-11-21
+DOC-14,EST-114,10mo EGB,B,Educación Cultural y Artística,2025-10-24
+DOC-14,EST-114,10mo EGB,B,Educación Cultural y Artística,2025-11-14
+DOC-12,EST-115,10mo EGB,B,Educación Física,2025-09-25
+DOC-12,EST-115,10mo EGB,B,Educación Física,2025-10-30
+DOC-10,EST-115,10mo EGB,B,Inglés,2025-12-10
+DOC-12,EST-115,10mo EGB,B,Educación Física,2025-12-18
+DOC-06,EST-117,10mo EGB,B,Ciencias Naturales,2025-10-06
+DOC-12,EST-117,10mo EGB,B,Educación Física,2025-10-16
+DOC-06,EST-117,10mo EGB,B,Ciencias Naturales,2025-10-27
+DOC-08,EST-117,10mo EGB,B,Estudios Sociales,2025-11-18
+DOC-12,EST-117,10mo EGB,B,Educación Física,2025-12-04
+DOC-10,EST-119,10mo EGB,B,Inglés,2025-10-15
+DOC-12,EST-119,10mo EGB,B,Educación Física,2025-12-11
+DOC-06,EST-120,10mo EGB,B,Ciencias Naturales,2025-09-01
+DOC-14,EST-120,10mo EGB,B,Educación Cultural y Artística,2025-09-26
+DOC-06,EST-120,10mo EGB,B,Ciencias Naturales,2025-11-10
+DOC-14,EST-120,10mo EGB,B,Educación Cultural y Artística,2025-11-21
+DOC-06,EST-120,10mo EGB,B,Ciencias Naturales,2025-12-08
+DOC-14,EST-120,10mo EGB,B,Educación Cultural y Artística,2025-12-12
+DOC-01,EST-122,1ro BGU,A,Matemática,2025-09-05
+DOC-01,EST-122,1ro BGU,A,Matemática,2025-10-03
+DOC-11,EST-122,1ro BGU,A,Educación Física,2025-10-08
+DOC-11,EST-122,1ro BGU,A,Educación Física,2025-10-15
+DOC-07,EST-122,1ro BGU,A,Estudios Sociales,2025-10-20
+DOC-13,EST-122,1ro BGU,A,Educación Cultural y Artística,2025-10-23
+DOC-07,EST-122,1ro BGU,A,Estudios Sociales,2025-11-10
+DOC-07,EST-122,1ro BGU,A,Estudios Sociales,2025-12-08
+DOC-09,EST-122,1ro BGU,A,Inglés,2025-12-16
+DOC-13,EST-123,1ro BGU,A,Educación Cultural y Artística,2025-10-23
+DOC-13,EST-123,1ro BGU,A,Educación Cultural y Artística,2025-10-30
+DOC-07,EST-124,1ro BGU,A,Estudios Sociales,2025-09-22
+DOC-07,EST-124,1ro BGU,A,Estudios Sociales,2025-10-20
+DOC-09,EST-124,1ro BGU,A,Inglés,2025-10-21
+DOC-07,EST-124,1ro BGU,A,Estudios Sociales,2025-10-27
+DOC-01,EST-124,1ro BGU,A,Matemática,2025-11-21
+DOC-11,EST-124,1ro BGU,A,Educación Física,2025-12-03
+DOC-07,EST-125,1ro BGU,A,Estudios Sociales,2025-11-24
+DOC-07,EST-127,1ro BGU,A,Estudios Sociales,2025-09-01
+DOC-07,EST-127,1ro BGU,A,Estudios Sociales,2025-09-08
+DOC-13,EST-127,1ro BGU,A,Educación Cultural y Artística,2025-09-18
+DOC-11,EST-127,1ro BGU,A,Educación Física,2025-10-01
+DOC-07,EST-127,1ro BGU,A,Estudios Sociales,2025-10-27
+DOC-01,EST-127,1ro BGU,A,Matemática,2025-11-07
+DOC-11,EST-127,1ro BGU,A,Educación Física,2025-11-12
+DOC-13,EST-127,1ro BGU,A,Educación Cultural y Artística,2025-11-27
+DOC-11,EST-128,1ro BGU,A,Educación Física,2025-10-01
+DOC-09,EST-128,1ro BGU,A,Inglés,2025-10-14
+DOC-07,EST-128,1ro BGU,A,Estudios Sociales,2025-10-27
+DOC-11,EST-128,1ro BGU,A,Educación Física,2025-11-05
+DOC-09,EST-128,1ro BGU,A,Inglés,2025-12-09
+DOC-13,EST-128,1ro BGU,A,Educación Cultural y Artística,2025-12-11
+DOC-01,EST-129,1ro BGU,A,Matemática,2025-10-24
+DOC-11,EST-130,1ro BGU,A,Educación Física,2025-09-03
+DOC-01,EST-130,1ro BGU,A,Matemática,2025-09-12
+DOC-09,EST-130,1ro BGU,A,Inglés,2025-10-28
+DOC-11,EST-130,1ro BGU,A,Educación Física,2025-11-05
+DOC-13,EST-130,1ro BGU,A,Educación Cultural y Artística,2025-11-20
+DOC-13,EST-131,1ro BGU,A,Educación Cultural y Artística,2025-09-18
+DOC-13,EST-131,1ro BGU,A,Educación Cultural y Artística,2025-12-18
+DOC-11,EST-132,1ro BGU,A,Educación Física,2025-09-24
+DOC-09,EST-132,1ro BGU,A,Inglés,2025-10-28
+DOC-11,EST-132,1ro BGU,A,Educación Física,2025-11-05
+DOC-01,EST-132,1ro BGU,A,Matemática,2025-11-14
+DOC-13,EST-132,1ro BGU,A,Educación Cultural y Artística,2025-11-27
+DOC-11,EST-133,1ro BGU,A,Educación Física,2025-10-22
+DOC-07,EST-133,1ro BGU,A,Estudios Sociales,2025-11-24
+DOC-07,EST-136,1ro BGU,A,Estudios Sociales,2025-09-01
+DOC-13,EST-136,1ro BGU,A,Educación Cultural y Artística,2025-09-04
+DOC-01,EST-136,1ro BGU,A,Matemática,2025-09-05
+DOC-07,EST-136,1ro BGU,A,Estudios Sociales,2025-09-15
+DOC-07,EST-136,1ro BGU,A,Estudios Sociales,2025-10-27
+DOC-01,EST-136,1ro BGU,A,Matemática,2025-11-28
+DOC-13,EST-137,1ro BGU,A,Educación Cultural y Artística,2025-09-04
+DOC-13,EST-137,1ro BGU,A,Educación Cultural y Artística,2025-09-11
+DOC-09,EST-137,1ro BGU,A,Inglés,2025-11-25
+DOC-01,EST-137,1ro BGU,A,Matemática,2025-11-28
+DOC-09,EST-137,1ro BGU,A,Inglés,2025-12-02
+DOC-01,EST-137,1ro BGU,A,Matemática,2025-12-12
+DOC-07,EST-138,1ro BGU,A,Estudios Sociales,2025-10-20
+DOC-11,EST-140,1ro BGU,A,Educación Física,2025-09-03
+DOC-09,EST-140,1ro BGU,A,Inglés,2025-09-23
+DOC-09,EST-140,1ro BGU,A,Inglés,2025-10-21
+DOC-01,EST-140,1ro BGU,A,Matemática,2025-11-21
+DOC-01,EST-140,1ro BGU,A,Matemática,2025-12-05
+DOC-07,EST-140,1ro BGU,A,Estudios Sociales,2025-12-08
+DOC-02,EST-141,1ro BGU,B,Matemática,2025-10-03
+DOC-08,EST-141,1ro BGU,B,Estudios Sociales,2025-10-20
+DOC-10,EST-141,1ro BGU,B,Inglés,2025-10-28
+DOC-14,EST-141,1ro BGU,B,Educación Cultural y Artística,2025-11-20
+DOC-12,EST-141,1ro BGU,B,Educación Física,2025-12-03
+DOC-14,EST-141,1ro BGU,B,Educación Cultural y Artística,2025-12-18
+DOC-12,EST-142,1ro BGU,B,Educación Física,2025-09-24
+DOC-08,EST-142,1ro BGU,B,Estudios Sociales,2025-11-24
+DOC-08,EST-142,1ro BGU,B,Estudios Sociales,2025-12-08
+DOC-02,EST-145,1ro BGU,B,Matemática,2025-09-19
+DOC-08,EST-145,1ro BGU,B,Estudios Sociales,2025-11-10
+DOC-14,EST-145,1ro BGU,B,Educación Cultural y Artística,2025-11-27
+DOC-08,EST-146,1ro BGU,B,Estudios Sociales,2025-09-29
+DOC-10,EST-146,1ro BGU,B,Inglés,2025-10-07
+DOC-02,EST-146,1ro BGU,B,Matemática,2025-10-24
+DOC-14,EST-149,1ro BGU,B,Educación Cultural y Artística,2025-11-20
+DOC-02,EST-150,1ro BGU,B,Matemática,2025-10-03
+DOC-08,EST-150,1ro BGU,B,Estudios Sociales,2025-12-15
+DOC-10,EST-152,1ro BGU,B,Inglés,2025-09-16
+DOC-10,EST-152,1ro BGU,B,Inglés,2025-10-07
+DOC-02,EST-152,1ro BGU,B,Matemática,2025-11-07
+DOC-14,EST-153,1ro BGU,B,Educación Cultural y Artística,2025-09-04
+DOC-12,EST-153,1ro BGU,B,Educación Física,2025-09-17
+DOC-10,EST-153,1ro BGU,B,Inglés,2025-10-07
+DOC-02,EST-153,1ro BGU,B,Matemática,2025-10-17
+DOC-08,EST-153,1ro BGU,B,Estudios Sociales,2025-11-24
+DOC-10,EST-153,1ro BGU,B,Inglés,2025-11-25
+DOC-10,EST-153,1ro BGU,B,Inglés,2025-12-16
+DOC-08,EST-155,1ro BGU,B,Estudios Sociales,2025-11-17
+DOC-08,EST-155,1ro BGU,B,Estudios Sociales,2025-12-15
+DOC-12,EST-156,1ro BGU,B,Educación Física,2025-10-01
+DOC-02,EST-156,1ro BGU,B,Matemática,2025-10-03
+DOC-08,EST-157,1ro BGU,B,Estudios Sociales,2025-09-01
+DOC-02,EST-157,1ro BGU,B,Matemática,2025-09-19
+DOC-10,EST-157,1ro BGU,B,Inglés,2025-10-21
+DOC-14,EST-157,1ro BGU,B,Educación Cultural y Artística,2025-11-20
+DOC-14,EST-157,1ro BGU,B,Educación Cultural y Artística,2025-12-11
+DOC-10,EST-157,1ro BGU,B,Inglés,2025-12-16
+DOC-12,EST-158,1ro BGU,B,Educación Física,2025-10-15
+DOC-10,EST-158,1ro BGU,B,Inglés,2025-10-28
+DOC-12,EST-159,1ro BGU,B,Educación Física,2025-10-15
+DOC-10,EST-159,1ro BGU,B,Inglés,2025-10-28
+DOC-12,EST-159,1ro BGU,B,Educación Física,2025-12-10
+DOC-14,EST-160,1ro BGU,B,Educación Cultural y Artística,2025-10-02
+DOC-10,EST-160,1ro BGU,B,Inglés,2025-10-21
+DOC-13,EST-161,2do BGU,A,Educación Cultural y Artística,2025-09-03
+DOC-13,EST-161,2do BGU,A,Educación Cultural y Artística,2025-10-22
+DOC-01,EST-161,2do BGU,A,Matemática,2025-10-23
+DOC-01,EST-161,2do BGU,A,Matemática,2025-12-18
+DOC-01,EST-162,2do BGU,A,Matemática,2025-09-04
+DOC-03,EST-162,2do BGU,A,Lengua y Literatura,2025-10-24
+DOC-01,EST-162,2do BGU,A,Matemática,2025-12-11
+DOC-09,EST-163,2do BGU,A,Inglés,2025-10-20
+DOC-03,EST-164,2do BGU,A,Lengua y Literatura,2025-09-05
+DOC-11,EST-164,2do BGU,A,Educación Física,2025-09-23
+DOC-09,EST-164,2do BGU,A,Inglés,2025-10-20
+DOC-03,EST-164,2do BGU,A,Lengua y Literatura,2025-10-24
+DOC-09,EST-164,2do BGU,A,Inglés,2025-11-24
+DOC-09,EST-166,2do BGU,A,Inglés,2025-09-01
+DOC-13,EST-166,2do BGU,A,Educación Cultural y Artística,2025-09-10
+DOC-11,EST-166,2do BGU,A,Educación Física,2025-10-21
+DOC-09,EST-166,2do BGU,A,Inglés,2025-11-17
+DOC-01,EST-167,2do BGU,A,Matemática,2025-10-09
+DOC-09,EST-168,2do BGU,A,Inglés,2025-09-08
+DOC-11,EST-168,2do BGU,A,Educación Física,2025-09-30
+DOC-09,EST-168,2do BGU,A,Inglés,2025-10-06
+DOC-13,EST-168,2do BGU,A,Educación Cultural y Artística,2025-10-15
+DOC-09,EST-169,2do BGU,A,Inglés,2025-09-01
+DOC-03,EST-169,2do BGU,A,Lengua y Literatura,2025-10-03
+DOC-03,EST-169,2do BGU,A,Lengua y Literatura,2025-11-07
+DOC-13,EST-170,2do BGU,A,Educación Cultural y Artística,2025-11-26
+DOC-13,EST-172,2do BGU,A,Educación Cultural y Artística,2025-11-12
+DOC-03,EST-172,2do BGU,A,Lengua y Literatura,2025-11-21
+DOC-01,EST-173,2do BGU,A,Matemática,2025-09-04
+DOC-13,EST-173,2do BGU,A,Educación Cultural y Artística,2025-11-12
+DOC-03,EST-173,2do BGU,A,Lengua y Literatura,2025-11-21
+DOC-01,EST-174,2do BGU,A,Matemática,2025-10-23
+DOC-13,EST-175,2do BGU,A,Educación Cultural y Artística,2025-09-24
+DOC-11,EST-175,2do BGU,A,Educación Física,2025-10-21
+DOC-01,EST-176,2do BGU,A,Matemática,2025-09-04
+DOC-11,EST-176,2do BGU,A,Educación Física,2025-09-16
+DOC-01,EST-176,2do BGU,A,Matemática,2025-10-02
+DOC-03,EST-176,2do BGU,A,Lengua y Literatura,2025-11-14
+DOC-09,EST-177,2do BGU,A,Inglés,2025-12-01
+DOC-11,EST-178,2do BGU,A,Educación Física,2025-10-21
+DOC-13,EST-178,2do BGU,A,Educación Cultural y Artística,2025-10-29
+DOC-01,EST-178,2do BGU,A,Matemática,2025-11-27
+DOC-03,EST-178,2do BGU,A,Lengua y Literatura,2025-12-12
+DOC-03,EST-179,2do BGU,A,Lengua y Literatura,2025-09-05
+DOC-11,EST-179,2do BGU,A,Educación Física,2025-09-23
+DOC-13,EST-179,2do BGU,A,Educación Cultural y Artística,2025-11-26
+DOC-13,EST-179,2do BGU,A,Educación Cultural y Artística,2025-12-10
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-09-02
+DOC-01,EST-180,2do BGU,A,Matemática,2025-09-18
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-09-23
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-09-30
+DOC-13,EST-180,2do BGU,A,Educación Cultural y Artística,2025-10-01
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-10-14
+DOC-01,EST-180,2do BGU,A,Matemática,2025-11-06
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-11-11
+DOC-03,EST-180,2do BGU,A,Lengua y Literatura,2025-11-14
+DOC-09,EST-180,2do BGU,A,Inglés,2025-11-17
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-11-18
+DOC-09,EST-180,2do BGU,A,Inglés,2025-11-24
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-11-25
+DOC-11,EST-180,2do BGU,A,Educación Física,2025-12-16
+DOC-04,EST-182,2do BGU,B,Lengua y Literatura,2025-09-05
+DOC-02,EST-182,2do BGU,B,Matemática,2025-09-25
+DOC-02,EST-182,2do BGU,B,Matemática,2025-10-16
+DOC-04,EST-182,2do BGU,B,Lengua y Literatura,2025-10-24
+DOC-10,EST-182,2do BGU,B,Inglés,2025-11-17
+DOC-14,EST-182,2do BGU,B,Educación Cultural y Artística,2025-11-19
+DOC-02,EST-182,2do BGU,B,Matemática,2025-12-11
+DOC-02,EST-184,2do BGU,B,Matemática,2025-09-04
+DOC-10,EST-184,2do BGU,B,Inglés,2025-09-22
+DOC-02,EST-184,2do BGU,B,Matemática,2025-10-16
+DOC-02,EST-184,2do BGU,B,Matemática,2025-11-20
+DOC-04,EST-184,2do BGU,B,Lengua y Literatura,2025-11-28
+DOC-04,EST-185,2do BGU,B,Lengua y Literatura,2025-09-12
+DOC-02,EST-186,2do BGU,B,Matemática,2025-10-23
+DOC-12,EST-187,2do BGU,B,Educación Física,2025-10-07
+DOC-10,EST-187,2do BGU,B,Inglés,2025-11-17
+DOC-10,EST-187,2do BGU,B,Inglés,2025-12-08
+DOC-12,EST-188,2do BGU,B,Educación Física,2025-09-30
+DOC-04,EST-189,2do BGU,B,Lengua y Literatura,2025-09-12
+DOC-12,EST-189,2do BGU,B,Educación Física,2025-10-14
+DOC-14,EST-189,2do BGU,B,Educación Cultural y Artística,2025-11-12
+DOC-02,EST-190,2do BGU,B,Matemática,2025-11-06
+DOC-14,EST-190,2do BGU,B,Educación Cultural y Artística,2025-12-10
+DOC-04,EST-192,2do BGU,B,Lengua y Literatura,2025-09-12
+DOC-04,EST-192,2do BGU,B,Lengua y Literatura,2025-09-26
+DOC-02,EST-192,2do BGU,B,Matemática,2025-11-06
+DOC-12,EST-192,2do BGU,B,Educación Física,2025-11-11
+DOC-10,EST-194,2do BGU,B,Inglés,2025-09-22
+DOC-14,EST-194,2do BGU,B,Educación Cultural y Artística,2025-12-17
+DOC-02,EST-194,2do BGU,B,Matemática,2025-12-18
+DOC-02,EST-195,2do BGU,B,Matemática,2025-12-04
+DOC-14,EST-196,2do BGU,B,Educación Cultural y Artística,2025-09-17
+DOC-02,EST-196,2do BGU,B,Matemática,2025-11-13
+DOC-10,EST-196,2do BGU,B,Inglés,2025-12-08
+DOC-12,EST-196,2do BGU,B,Educación Física,2025-12-16
+DOC-04,EST-198,2do BGU,B,Lengua y Literatura,2025-10-03
+DOC-12,EST-200,2do BGU,B,Educación Física,2025-09-09
+DOC-14,EST-200,2do BGU,B,Educación Cultural y Artística,2025-11-05
+DOC-03,EST-201,3ro BGU,A,Lengua y Literatura,2025-09-04
+DOC-13,EST-201,3ro BGU,A,Educación Cultural y Artística,2025-09-09
+DOC-03,EST-201,3ro BGU,A,Lengua y Literatura,2025-09-11
+DOC-11,EST-201,3ro BGU,A,Educación Física,2025-09-15
+DOC-01,EST-201,3ro BGU,A,Matemática,2025-10-08
+DOC-05,EST-201,3ro BGU,A,Ciencias Naturales,2025-10-17
+DOC-05,EST-201,3ro BGU,A,Ciencias Naturales,2025-11-07
+DOC-11,EST-201,3ro BGU,A,Educación Física,2025-11-10
+DOC-05,EST-201,3ro BGU,A,Ciencias Naturales,2025-12-12
+DOC-11,EST-202,3ro BGU,A,Educación Física,2025-09-01
+DOC-03,EST-202,3ro BGU,A,Lengua y Literatura,2025-09-18
+DOC-01,EST-202,3ro BGU,A,Matemática,2025-09-24
+DOC-01,EST-202,3ro BGU,A,Matemática,2025-10-01
+DOC-03,EST-202,3ro BGU,A,Lengua y Literatura,2025-11-06
+DOC-01,EST-202,3ro BGU,A,Matemática,2025-11-12
+DOC-11,EST-202,3ro BGU,A,Educación Física,2025-12-01
+DOC-05,EST-202,3ro BGU,A,Ciencias Naturales,2025-12-12
+DOC-11,EST-205,3ro BGU,A,Educación Física,2025-09-22
+DOC-03,EST-205,3ro BGU,A,Lengua y Literatura,2025-11-27
+DOC-13,EST-206,3ro BGU,A,Educación Cultural y Artística,2025-09-02
+DOC-11,EST-206,3ro BGU,A,Educación Física,2025-09-08
+DOC-01,EST-207,3ro BGU,A,Matemática,2025-10-08
+DOC-03,EST-207,3ro BGU,A,Lengua y Literatura,2025-10-30
+DOC-11,EST-207,3ro BGU,A,Educación Física,2025-11-17
+DOC-05,EST-208,3ro BGU,A,Ciencias Naturales,2025-09-26
+DOC-13,EST-208,3ro BGU,A,Educación Cultural y Artística,2025-10-21
+DOC-13,EST-208,3ro BGU,A,Educación Cultural y Artística,2025-11-11
+DOC-03,EST-209,3ro BGU,A,Lengua y Literatura,2025-09-04
+DOC-05,EST-209,3ro BGU,A,Ciencias Naturales,2025-10-03
+DOC-11,EST-209,3ro BGU,A,Educación Física,2025-10-27
+DOC-03,EST-209,3ro BGU,A,Lengua y Literatura,2025-11-06
+DOC-13,EST-209,3ro BGU,A,Educación Cultural y Artística,2025-11-11
+DOC-01,EST-209,3ro BGU,A,Matemática,2025-12-03
+DOC-03,EST-209,3ro BGU,A,Lengua y Literatura,2025-12-11
+DOC-05,EST-209,3ro BGU,A,Ciencias Naturales,2025-12-12
+DOC-05,EST-209,3ro BGU,A,Ciencias Naturales,2025-12-19
+DOC-11,EST-210,3ro BGU,A,Educación Física,2025-10-20
+DOC-11,EST-210,3ro BGU,A,Educación Física,2025-11-10
+DOC-11,EST-212,3ro BGU,A,Educación Física,2025-09-15
+DOC-05,EST-212,3ro BGU,A,Ciencias Naturales,2025-09-19
+DOC-03,EST-212,3ro BGU,A,Lengua y Literatura,2025-10-09
+DOC-11,EST-213,3ro BGU,A,Educación Física,2025-09-01
+DOC-05,EST-213,3ro BGU,A,Ciencias Naturales,2025-09-19
+DOC-01,EST-213,3ro BGU,A,Matemática,2025-09-24
+DOC-05,EST-213,3ro BGU,A,Ciencias Naturales,2025-09-26
+DOC-11,EST-213,3ro BGU,A,Educación Física,2025-10-06
+DOC-01,EST-213,3ro BGU,A,Matemática,2025-11-12
+DOC-01,EST-213,3ro BGU,A,Matemática,2025-11-26
+DOC-13,EST-213,3ro BGU,A,Educación Cultural y Artística,2025-12-09
+DOC-01,EST-214,3ro BGU,A,Matemática,2025-09-03
+DOC-13,EST-214,3ro BGU,A,Educación Cultural y Artística,2025-10-21
+DOC-11,EST-214,3ro BGU,A,Educación Física,2025-11-17
+DOC-03,EST-214,3ro BGU,A,Lengua y Literatura,2025-12-04
+DOC-13,EST-216,3ro BGU,A,Educación Cultural y Artística,2025-09-09
+DOC-11,EST-216,3ro BGU,A,Educación Física,2025-09-15
+DOC-05,EST-216,3ro BGU,A,Ciencias Naturales,2025-09-19
+DOC-03,EST-216,3ro BGU,A,Lengua y Literatura,2025-10-16
+DOC-13,EST-216,3ro BGU,A,Educación Cultural y Artística,2025-11-11
+DOC-05,EST-217,3ro BGU,A,Ciencias Naturales,2025-10-24
+DOC-11,EST-217,3ro BGU,A,Educación Física,2025-11-17
+DOC-11,EST-220,3ro BGU,A,Educación Física,2025-09-22
+DOC-03,EST-220,3ro BGU,A,Lengua y Literatura,2025-09-25
+DOC-13,EST-220,3ro BGU,A,Educación Cultural y Artística,2025-10-14
+DOC-13,EST-220,3ro BGU,A,Educación Cultural y Artística,2025-10-21
+DOC-01,EST-220,3ro BGU,A,Matemática,2025-10-22
+DOC-04,EST-221,3ro BGU,B,Lengua y Literatura,2025-11-06
+DOC-06,EST-221,3ro BGU,B,Ciencias Naturales,2025-11-07
+DOC-14,EST-221,3ro BGU,B,Educación Cultural y Artística,2025-11-11
+DOC-14,EST-221,3ro BGU,B,Educación Cultural y Artística,2025-11-18
+DOC-06,EST-221,3ro BGU,B,Ciencias Naturales,2025-11-21
+DOC-06,EST-221,3ro BGU,B,Ciencias Naturales,2025-12-12
+DOC-04,EST-223,3ro BGU,B,Lengua y Literatura,2025-10-09
+DOC-06,EST-223,3ro BGU,B,Ciencias Naturales,2025-10-31
+DOC-04,EST-223,3ro BGU,B,Lengua y Literatura,2025-11-06
+DOC-14,EST-223,3ro BGU,B,Educación Cultural y Artística,2025-11-25
+DOC-04,EST-223,3ro BGU,B,Lengua y Literatura,2025-12-11
+DOC-02,EST-224,3ro BGU,B,Matemática,2025-09-24
+DOC-06,EST-224,3ro BGU,B,Ciencias Naturales,2025-09-26
+DOC-04,EST-224,3ro BGU,B,Lengua y Literatura,2025-10-30
+DOC-06,EST-224,3ro BGU,B,Ciencias Naturales,2025-10-31
+DOC-12,EST-224,3ro BGU,B,Educación Física,2025-11-10
+DOC-06,EST-224,3ro BGU,B,Ciencias Naturales,2025-12-12
+DOC-02,EST-225,3ro BGU,B,Matemática,2025-10-29
+DOC-06,EST-225,3ro BGU,B,Ciencias Naturales,2025-11-21
+DOC-14,EST-226,3ro BGU,B,Educación Cultural y Artística,2025-09-23
+DOC-12,EST-227,3ro BGU,B,Educación Física,2025-09-15
+DOC-04,EST-227,3ro BGU,B,Lengua y Literatura,2025-09-25
+DOC-02,EST-227,3ro BGU,B,Matemática,2025-11-19
+DOC-12,EST-227,3ro BGU,B,Educación Física,2025-11-24
+DOC-04,EST-227,3ro BGU,B,Lengua y Literatura,2025-11-27
+DOC-14,EST-227,3ro BGU,B,Educación Cultural y Artística,2025-12-16
+DOC-02,EST-229,3ro BGU,B,Matemática,2025-11-19
+DOC-06,EST-232,3ro BGU,B,Ciencias Naturales,2025-10-17
+DOC-12,EST-232,3ro BGU,B,Educación Física,2025-10-27
+DOC-04,EST-232,3ro BGU,B,Lengua y Literatura,2025-11-20
+DOC-02,EST-232,3ro BGU,B,Matemática,2025-12-17
+DOC-14,EST-234,3ro BGU,B,Educación Cultural y Artística,2025-09-30
+DOC-12,EST-234,3ro BGU,B,Educación Física,2025-10-13
+DOC-12,EST-234,3ro BGU,B,Educación Física,2025-11-24
+DOC-14,EST-234,3ro BGU,B,Educación Cultural y Artística,2025-12-09
+DOC-14,EST-234,3ro BGU,B,Educación Cultural y Artística,2025-12-16
+DOC-02,EST-234,3ro BGU,B,Matemática,2025-12-17
+DOC-06,EST-235,3ro BGU,B,Ciencias Naturales,2025-09-19
+DOC-14,EST-235,3ro BGU,B,Educación Cultural y Artística,2025-10-28
+DOC-04,EST-235,3ro BGU,B,Lengua y Literatura,2025-11-20
+DOC-12,EST-235,3ro BGU,B,Educación Física,2025-11-24
+DOC-14,EST-235,3ro BGU,B,Educación Cultural y Artística,2025-11-25
+DOC-06,EST-235,3ro BGU,B,Ciencias Naturales,2025-12-12
+DOC-14,EST-236,3ro BGU,B,Educación Cultural y Artística,2025-09-23
+DOC-12,EST-236,3ro BGU,B,Educación Física,2025-10-27
+DOC-14,EST-236,3ro BGU,B,Educación Cultural y Artística,2025-10-28
+DOC-14,EST-236,3ro BGU,B,Educación Cultural y Artística,2025-12-02
+DOC-06,EST-236,3ro BGU,B,Ciencias Naturales,2025-12-05
+DOC-12,EST-236,3ro BGU,B,Educación Física,2025-12-08
+DOC-04,EST-236,3ro BGU,B,Lengua y Literatura,2025-12-18
+DOC-06,EST-236,3ro BGU,B,Ciencias Naturales,2025-12-19
+DOC-14,EST-237,3ro BGU,B,Educación Cultural y Artística,2025-09-23
+DOC-06,EST-237,3ro BGU,B,Ciencias Naturales,2025-11-14
+DOC-12,EST-237,3ro BGU,B,Educación Física,2025-11-17
+DOC-06,EST-237,3ro BGU,B,Ciencias Naturales,2025-11-28
+DOC-04,EST-237,3ro BGU,B,Lengua y Literatura,2025-12-18
+DOC-12,EST-238,3ro BGU,B,Educación Física,2025-09-01
+DOC-12,EST-238,3ro BGU,B,Educación Física,2025-10-13
+DOC-02,EST-238,3ro BGU,B,Matemática,2025-12-03
+DOC-14,EST-239,3ro BGU,B,Educación Cultural y Artística,2025-09-02
+DOC-02,EST-239,3ro BGU,B,Matemática,2025-10-15
+DOC-02,EST-239,3ro BGU,B,Matemática,2025-10-22
+DOC-04,EST-239,3ro BGU,B,Lengua y Literatura,2025-10-23
+DOC-06,EST-239,3ro BGU,B,Ciencias Naturales,2025-10-31
+DOC-04,EST-239,3ro BGU,B,Lengua y Literatura,2025-12-18
+DOC-14,EST-240,3ro BGU,B,Educación Cultural y Artística,2025-09-23
+DOC-06,EST-240,3ro BGU,B,Ciencias Naturales,2025-10-17
+DOC-04,EST-240,3ro BGU,B,Lengua y Literatura,2025-10-23
+DOC-04,EST-240,3ro BGU,B,Lengua y Literatura,2025-11-13
+DOC-14,EST-240,3ro BGU,B,Educación Cultural y Artística,2025-12-02
+DOC-14,EST-240,3ro BGU,B,Educación Cultural y Artística,2025-12-16
+DOC-04,EST-240,3ro BGU,B,Lengua y Literatura,2025-12-18

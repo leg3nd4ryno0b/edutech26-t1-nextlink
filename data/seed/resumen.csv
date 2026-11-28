@@ -1,0 +1,1681 @@
+docente,est,curso,paralelo,materia,p1,p2,p3,promedio,tendencia,pendientes,faltas,motivos,dia_plazo,nivel,estado,propuesta
+DOC-05,EST-001,8vo EGB,A,Ciencias Naturales,5.82,8.22,6.27,6.77,estable,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-001,8vo EGB,A,Educación Cultural y Artística,5.38,6.61,6.80,6.26,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-11,EST-001,8vo EGB,A,Educación Física,6.77,5.97,6.60,6.45,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-07,EST-001,8vo EGB,A,Estudios Sociales,6.47,7.70,7.33,7.17,sube,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-001,8vo EGB,A,Inglés,8.54,8.31,7.30,8.05,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-001,8vo EGB,A,Lengua y Literatura,5.73,6.98,5.97,6.23,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-001,8vo EGB,A,Matemática,6.64,7.16,7.96,7.25,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-002,8vo EGB,A,Ciencias Naturales,6.14,6.54,8.22,6.97,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-13,EST-002,8vo EGB,A,Educación Cultural y Artística,6.90,6.45,5.13,6.16,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-11,EST-002,8vo EGB,A,Educación Física,6.74,6.23,7.31,6.76,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-002,8vo EGB,A,Estudios Sociales,6.13,7.04,6.69,6.62,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-002,8vo EGB,A,Inglés,6.61,5.34,6.56,6.17,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-002,8vo EGB,A,Lengua y Literatura,7.42,7.99,7.03,7.48,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-002,8vo EGB,A,Matemática,6.45,7.50,6.93,6.96,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-003,8vo EGB,A,Ciencias Naturales,8.12,6.40,10.00,8.17,sube,0,2,,0,0,sin_caso,ninguna
+DOC-13,EST-003,8vo EGB,A,Educación Cultural y Artística,8.64,8.83,8.57,8.68,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-003,8vo EGB,A,Educación Física,8.80,8.92,8.26,8.66,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-003,8vo EGB,A,Estudios Sociales,7.97,7.93,8.39,8.10,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-003,8vo EGB,A,Inglés,8.30,8.47,7.82,8.20,estable,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-003,8vo EGB,A,Lengua y Literatura,6.22,7.45,7.58,7.08,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-01,EST-003,8vo EGB,A,Matemática,8.47,9.10,9.94,9.17,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-05,EST-004,8vo EGB,A,Ciencias Naturales,7.93,9.35,7.30,8.19,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-004,8vo EGB,A,Educación Cultural y Artística,9.80,9.00,10.00,9.60,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-004,8vo EGB,A,Educación Física,7.31,9.26,8.89,8.49,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-004,8vo EGB,A,Estudios Sociales,9.41,8.55,6.87,8.28,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-004,8vo EGB,A,Inglés,9.15,9.17,8.14,8.82,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-004,8vo EGB,A,Lengua y Literatura,9.57,9.83,8.73,9.38,baja,1,0,tendencia_baja|pendientes,0,0,sin_caso,ninguna
+DOC-01,EST-004,8vo EGB,A,Matemática,9.83,9.49,8.05,9.12,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-005,8vo EGB,A,Ciencias Naturales,6.07,5.54,4.99,5.53,baja,1,1,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-13,EST-005,8vo EGB,A,Educación Cultural y Artística,3.56,4.15,4.79,4.17,sube,2,0,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-005,8vo EGB,A,Educación Física,5.25,4.24,4.35,4.61,baja,2,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-005,8vo EGB,A,Estudios Sociales,5.43,5.31,5.25,5.33,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-005,8vo EGB,A,Inglés,4.03,4.88,3.52,4.14,baja,1,1,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-03,EST-005,8vo EGB,A,Lengua y Literatura,3.81,4.15,5.00,4.32,sube,1,1,nota_baja|tarea_no_entregada|promedio_bajo,7,0,vencido,escalar
+DOC-01,EST-005,8vo EGB,A,Matemática,6.26,6.30,6.50,6.35,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-006,8vo EGB,A,Ciencias Naturales,9.12,8.05,8.45,8.54,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-006,8vo EGB,A,Educación Cultural y Artística,8.87,9.34,7.94,8.72,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-006,8vo EGB,A,Educación Física,7.42,7.74,7.38,7.51,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-006,8vo EGB,A,Estudios Sociales,8.18,9.20,7.38,8.25,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-006,8vo EGB,A,Inglés,5.89,6.49,7.16,6.51,sube,1,0,tarea_no_entregada|promedio_bajo,8,0,vencido,escalar
+DOC-03,EST-006,8vo EGB,A,Lengua y Literatura,6.59,6.92,8.13,7.21,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-006,8vo EGB,A,Matemática,8.19,8.41,7.43,8.01,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-007,8vo EGB,A,Ciencias Naturales,6.86,6.46,6.68,6.67,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-007,8vo EGB,A,Educación Cultural y Artística,7.48,7.89,6.23,7.20,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-007,8vo EGB,A,Educación Física,7.65,7.07,6.98,7.23,baja,1,0,nota_baja|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-07,EST-007,8vo EGB,A,Estudios Sociales,7.08,7.19,7.06,7.11,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-007,8vo EGB,A,Inglés,7.06,8.32,7.77,7.72,sube,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-007,8vo EGB,A,Lengua y Literatura,7.50,7.13,7.61,7.41,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-007,8vo EGB,A,Matemática,8.63,8.77,7.08,8.16,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-008,8vo EGB,A,Ciencias Naturales,7.43,9.18,7.93,8.18,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-13,EST-008,8vo EGB,A,Educación Cultural y Artística,8.95,7.37,8.92,8.41,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-008,8vo EGB,A,Educación Física,7.19,6.78,8.12,7.36,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-008,8vo EGB,A,Estudios Sociales,6.83,8.01,7.51,7.45,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-008,8vo EGB,A,Inglés,8.96,10.00,10.00,9.65,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-008,8vo EGB,A,Lengua y Literatura,9.65,8.33,9.27,9.08,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-008,8vo EGB,A,Matemática,6.07,8.19,8.46,7.57,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-009,8vo EGB,A,Ciencias Naturales,5.18,5.79,5.44,5.47,estable,1,0,nota_baja|entrega_tardia_olvido|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-009,8vo EGB,A,Educación Cultural y Artística,6.20,4.37,4.72,5.10,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-009,8vo EGB,A,Educación Física,6.53,6.80,7.30,6.88,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-009,8vo EGB,A,Estudios Sociales,6.70,6.08,5.73,6.17,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-009,8vo EGB,A,Inglés,4.48,3.37,3.92,3.92,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-009,8vo EGB,A,Lengua y Literatura,3.94,4.21,4.04,4.06,estable,2,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-01,EST-009,8vo EGB,A,Matemática,6.33,5.59,6.51,6.14,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-010,8vo EGB,A,Ciencias Naturales,5.95,5.46,6.69,6.03,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-010,8vo EGB,A,Educación Cultural y Artística,6.56,5.96,6.88,6.47,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-010,8vo EGB,A,Educación Física,7.13,7.90,6.85,7.29,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-07,EST-010,8vo EGB,A,Estudios Sociales,6.42,5.80,5.97,6.06,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-010,8vo EGB,A,Inglés,7.97,8.92,7.29,8.06,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-010,8vo EGB,A,Lengua y Literatura,8.42,7.17,6.72,7.44,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-010,8vo EGB,A,Matemática,7.58,7.51,8.27,7.79,sube,0,2,,0,0,sin_caso,ninguna
+DOC-05,EST-011,8vo EGB,A,Ciencias Naturales,7.11,7.51,7.65,7.42,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-011,8vo EGB,A,Educación Cultural y Artística,7.74,8.31,7.68,7.91,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-011,8vo EGB,A,Educación Física,7.75,5.88,6.74,6.79,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-011,8vo EGB,A,Estudios Sociales,8.45,8.63,10.00,9.03,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-011,8vo EGB,A,Inglés,8.38,7.46,8.58,8.14,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-011,8vo EGB,A,Lengua y Literatura,7.53,6.07,7.82,7.14,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-011,8vo EGB,A,Matemática,8.08,7.94,8.78,8.27,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-012,8vo EGB,A,Ciencias Naturales,9.04,9.94,7.22,8.73,baja,0,2,entrega_tardia_olvido|tendencia_baja,0,0,informativo,ninguna
+DOC-13,EST-012,8vo EGB,A,Educación Cultural y Artística,8.88,9.45,8.37,8.90,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-012,8vo EGB,A,Educación Física,8.03,9.46,8.48,8.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-012,8vo EGB,A,Estudios Sociales,9.54,10.00,9.97,9.84,estable,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-012,8vo EGB,A,Inglés,9.37,8.52,9.33,9.07,estable,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-012,8vo EGB,A,Lengua y Literatura,8.04,8.16,8.03,8.08,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-012,8vo EGB,A,Matemática,8.16,7.92,8.87,8.32,sube,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-013,8vo EGB,A,Ciencias Naturales,9.46,8.57,9.01,9.01,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-013,8vo EGB,A,Educación Cultural y Artística,7.49,8.15,7.37,7.67,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-013,8vo EGB,A,Educación Física,5.46,6.33,7.29,6.36,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-013,8vo EGB,A,Estudios Sociales,7.32,7.66,6.73,7.24,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-013,8vo EGB,A,Inglés,6.29,6.35,5.63,6.09,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-03,EST-013,8vo EGB,A,Lengua y Literatura,7.41,7.26,6.82,7.16,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-013,8vo EGB,A,Matemática,7.70,6.81,7.26,7.26,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-014,8vo EGB,A,Ciencias Naturales,9.85,8.91,8.58,9.11,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-014,8vo EGB,A,Educación Cultural y Artística,9.32,7.81,9.27,8.80,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-11,EST-014,8vo EGB,A,Educación Física,10.00,9.82,9.53,9.78,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-014,8vo EGB,A,Estudios Sociales,8.38,9.12,9.61,9.04,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-014,8vo EGB,A,Inglés,8.69,8.34,9.38,8.80,sube,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-014,8vo EGB,A,Lengua y Literatura,9.46,9.09,9.80,9.45,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-014,8vo EGB,A,Matemática,8.69,9.04,7.92,8.55,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-015,8vo EGB,A,Ciencias Naturales,5.91,6.22,6.58,6.24,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-015,8vo EGB,A,Educación Cultural y Artística,5.78,5.26,5.42,5.49,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-11,EST-015,8vo EGB,A,Educación Física,5.38,5.02,4.49,4.96,baja,3,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,6,0,vencido,escalar
+DOC-07,EST-015,8vo EGB,A,Estudios Sociales,4.72,4.22,5.79,4.91,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-09,EST-015,8vo EGB,A,Inglés,5.77,5.99,6.69,6.15,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-015,8vo EGB,A,Lengua y Literatura,5.86,4.86,5.65,5.46,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-015,8vo EGB,A,Matemática,4.50,5.31,3.94,4.58,baja,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-016,8vo EGB,A,Ciencias Naturales,7.16,8.08,7.93,7.72,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-016,8vo EGB,A,Educación Cultural y Artística,7.84,6.25,6.63,6.91,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-11,EST-016,8vo EGB,A,Educación Física,8.09,7.33,6.42,7.28,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-016,8vo EGB,A,Estudios Sociales,7.66,7.23,6.97,7.29,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-016,8vo EGB,A,Inglés,6.54,6.86,6.18,6.53,estable,1,2,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-03,EST-016,8vo EGB,A,Lengua y Literatura,8.36,8.05,8.64,8.35,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-016,8vo EGB,A,Matemática,7.33,6.75,6.90,6.99,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-017,8vo EGB,A,Ciencias Naturales,7.31,7.76,7.34,7.47,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-017,8vo EGB,A,Educación Cultural y Artística,8.59,8.71,7.87,8.39,baja,0,0,entrega_tardia_olvido|tendencia_baja,0,0,informativo,ninguna
+DOC-11,EST-017,8vo EGB,A,Educación Física,7.53,7.57,7.62,7.57,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-017,8vo EGB,A,Estudios Sociales,8.99,8.27,9.82,9.03,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-017,8vo EGB,A,Inglés,8.98,9.27,9.15,9.13,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-017,8vo EGB,A,Lengua y Literatura,6.76,8.18,9.07,8.00,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-01,EST-017,8vo EGB,A,Matemática,8.18,7.24,7.99,7.80,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-018,8vo EGB,A,Ciencias Naturales,7.10,7.24,6.94,7.09,estable,2,1,nota_baja|tarea_no_entregada,4,0,abierto,ninguna
+DOC-13,EST-018,8vo EGB,A,Educación Cultural y Artística,7.74,8.41,6.97,7.71,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-018,8vo EGB,A,Educación Física,6.64,6.82,7.02,6.83,estable,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-018,8vo EGB,A,Estudios Sociales,6.90,8.63,7.42,7.65,sube,0,2,,0,0,sin_caso,ninguna
+DOC-09,EST-018,8vo EGB,A,Inglés,8.94,7.27,6.25,7.49,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-018,8vo EGB,A,Lengua y Literatura,7.40,7.35,7.80,7.52,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-018,8vo EGB,A,Matemática,7.87,7.70,7.70,7.76,estable,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-019,8vo EGB,A,Ciencias Naturales,10.00,9.87,10.00,9.96,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-019,8vo EGB,A,Educación Cultural y Artística,8.22,9.84,10.00,9.35,sube,1,0,tarea_no_entregada,5,0,abierto,ninguna
+DOC-11,EST-019,8vo EGB,A,Educación Física,9.02,10.00,10.00,9.67,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-07,EST-019,8vo EGB,A,Estudios Sociales,10.00,9.86,9.72,9.86,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-019,8vo EGB,A,Inglés,10.00,10.00,9.77,9.92,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-019,8vo EGB,A,Lengua y Literatura,9.67,10.00,10.00,9.89,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-019,8vo EGB,A,Matemática,9.29,10.00,10.00,9.76,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-020,8vo EGB,A,Ciencias Naturales,6.18,7.39,5.64,6.40,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-020,8vo EGB,A,Educación Cultural y Artística,7.81,7.29,6.88,7.33,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-020,8vo EGB,A,Educación Física,7.85,9.21,10.00,9.02,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-020,8vo EGB,A,Estudios Sociales,8.09,7.22,6.61,7.31,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-020,8vo EGB,A,Inglés,7.25,7.31,6.93,7.16,estable,0,1,nota_baja,4,0,abierto,ninguna
+DOC-03,EST-020,8vo EGB,A,Lengua y Literatura,7.93,7.03,6.50,7.15,baja,0,1,nota_baja|entrega_tardia_olvido|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-020,8vo EGB,A,Matemática,5.74,5.88,6.85,6.16,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-021,8vo EGB,B,Ciencias Naturales,5.60,5.77,7.43,6.27,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-14,EST-021,8vo EGB,B,Educación Cultural y Artística,6.76,4.82,5.97,5.85,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-12,EST-021,8vo EGB,B,Educación Física,5.19,5.26,4.69,5.05,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-021,8vo EGB,B,Estudios Sociales,8.39,5.94,7.54,7.29,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-021,8vo EGB,B,Inglés,5.00,4.30,5.12,4.81,estable,2,0,nota_baja|tarea_no_entregada|promedio_bajo,7,0,vencido,escalar
+DOC-04,EST-021,8vo EGB,B,Lengua y Literatura,6.14,6.31,6.55,6.33,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-021,8vo EGB,B,Matemática,7.31,6.14,6.22,6.56,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-022,8vo EGB,B,Ciencias Naturales,8.85,10.00,9.71,9.52,sube,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-022,8vo EGB,B,Educación Cultural y Artística,10.00,9.47,10.00,9.82,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-022,8vo EGB,B,Educación Física,9.51,9.22,8.86,9.20,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-022,8vo EGB,B,Estudios Sociales,8.77,9.73,9.33,9.28,sube,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-022,8vo EGB,B,Inglés,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-022,8vo EGB,B,Lengua y Literatura,9.96,8.52,8.10,8.86,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-022,8vo EGB,B,Matemática,10.00,9.65,10.00,9.88,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-023,8vo EGB,B,Ciencias Naturales,9.31,8.98,9.63,9.31,estable,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-023,8vo EGB,B,Educación Cultural y Artística,7.27,9.42,10.00,8.90,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-023,8vo EGB,B,Educación Física,8.60,9.09,7.95,8.55,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-023,8vo EGB,B,Estudios Sociales,8.12,8.48,8.36,8.32,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-023,8vo EGB,B,Inglés,8.00,7.52,9.21,8.24,sube,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-023,8vo EGB,B,Lengua y Literatura,9.13,7.95,8.37,8.48,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-023,8vo EGB,B,Matemática,7.71,7.01,7.34,7.35,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-024,8vo EGB,B,Ciencias Naturales,7.20,7.73,6.04,6.99,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-024,8vo EGB,B,Educación Cultural y Artística,6.75,6.99,6.00,6.58,baja,2,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,10,0,vencido,escalar
+DOC-12,EST-024,8vo EGB,B,Educación Física,5.18,7.21,7.58,6.66,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-08,EST-024,8vo EGB,B,Estudios Sociales,8.04,8.44,10.00,8.83,sube,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-024,8vo EGB,B,Inglés,6.38,7.43,8.10,7.30,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-024,8vo EGB,B,Lengua y Literatura,8.62,7.86,6.78,7.75,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-024,8vo EGB,B,Matemática,7.17,6.60,6.71,6.83,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-025,8vo EGB,B,Ciencias Naturales,8.38,7.91,6.71,7.67,baja,1,1,nota_baja|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-14,EST-025,8vo EGB,B,Educación Cultural y Artística,9.23,8.20,7.20,8.21,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-025,8vo EGB,B,Educación Física,8.75,8.46,8.04,8.42,baja,1,0,tarea_no_entregada|tendencia_baja,5,0,abierto,ninguna
+DOC-08,EST-025,8vo EGB,B,Estudios Sociales,9.21,8.66,9.03,8.97,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-025,8vo EGB,B,Inglés,8.88,8.02,8.94,8.61,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-04,EST-025,8vo EGB,B,Lengua y Literatura,8.28,8.19,7.79,8.09,estable,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-025,8vo EGB,B,Matemática,9.03,9.87,9.92,9.61,sube,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-026,8vo EGB,B,Ciencias Naturales,7.53,7.07,6.88,7.16,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-026,8vo EGB,B,Educación Cultural y Artística,7.22,7.57,8.53,7.77,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-026,8vo EGB,B,Educación Física,7.58,6.91,6.57,7.02,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-026,8vo EGB,B,Estudios Sociales,6.03,6.56,6.60,6.40,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-026,8vo EGB,B,Inglés,6.41,8.78,7.31,7.50,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-026,8vo EGB,B,Lengua y Literatura,7.07,7.51,7.40,7.33,estable,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-026,8vo EGB,B,Matemática,7.86,7.90,7.57,7.78,estable,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-027,8vo EGB,B,Ciencias Naturales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-027,8vo EGB,B,Educación Cultural y Artística,6.98,8.07,7.56,7.54,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-027,8vo EGB,B,Educación Física,9.69,8.94,9.14,9.26,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-027,8vo EGB,B,Estudios Sociales,9.18,8.43,8.39,8.67,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-027,8vo EGB,B,Inglés,8.94,7.28,8.46,8.23,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-027,8vo EGB,B,Lengua y Literatura,8.79,7.46,8.98,8.41,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-027,8vo EGB,B,Matemática,8.99,8.87,9.16,9.01,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-028,8vo EGB,B,Ciencias Naturales,8.72,9.35,9.02,9.03,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-028,8vo EGB,B,Educación Cultural y Artística,9.44,9.28,9.19,9.30,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-028,8vo EGB,B,Educación Física,10.00,9.49,10.00,9.83,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-028,8vo EGB,B,Estudios Sociales,8.42,9.48,9.99,9.30,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-028,8vo EGB,B,Inglés,8.57,9.76,8.94,9.09,estable,1,1,tarea_no_entregada,1,0,abierto,ninguna
+DOC-04,EST-028,8vo EGB,B,Lengua y Literatura,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-028,8vo EGB,B,Matemática,8.92,9.09,8.48,8.83,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-029,8vo EGB,B,Ciencias Naturales,7.57,8.16,8.07,7.93,sube,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-14,EST-029,8vo EGB,B,Educación Cultural y Artística,6.89,5.25,7.48,6.54,sube,1,0,tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-029,8vo EGB,B,Educación Física,6.66,7.25,7.28,7.06,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-029,8vo EGB,B,Estudios Sociales,7.76,8.35,6.98,7.70,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-029,8vo EGB,B,Inglés,8.01,8.12,7.83,7.99,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-029,8vo EGB,B,Lengua y Literatura,7.98,8.47,7.20,7.88,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-029,8vo EGB,B,Matemática,6.47,7.21,6.94,6.87,estable,0,3,nota_baja|promedio_bajo|faltas_reiteradas,4,0,abierto,ninguna
+DOC-06,EST-030,8vo EGB,B,Ciencias Naturales,8.74,10.00,9.42,9.39,sube,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-030,8vo EGB,B,Educación Cultural y Artística,7.39,7.76,7.05,7.40,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-030,8vo EGB,B,Educación Física,7.14,7.57,7.54,7.42,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-030,8vo EGB,B,Estudios Sociales,8.32,8.18,8.94,8.48,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-030,8vo EGB,B,Inglés,7.29,8.04,8.42,7.92,sube,0,2,,0,0,sin_caso,ninguna
+DOC-04,EST-030,8vo EGB,B,Lengua y Literatura,7.15,7.09,6.45,6.90,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-030,8vo EGB,B,Matemática,6.51,6.24,8.22,6.99,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-06,EST-031,8vo EGB,B,Ciencias Naturales,8.15,8.07,7.23,7.82,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-031,8vo EGB,B,Educación Cultural y Artística,8.66,7.98,7.63,8.09,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-031,8vo EGB,B,Educación Física,8.81,8.62,8.59,8.67,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-031,8vo EGB,B,Estudios Sociales,7.80,8.71,8.45,8.32,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-031,8vo EGB,B,Inglés,9.20,7.32,9.31,8.61,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-031,8vo EGB,B,Lengua y Literatura,8.14,6.56,8.69,7.80,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-031,8vo EGB,B,Matemática,8.27,6.92,7.89,7.69,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-032,8vo EGB,B,Ciencias Naturales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-032,8vo EGB,B,Educación Cultural y Artística,7.62,7.84,9.27,8.24,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-032,8vo EGB,B,Educación Física,8.70,10.00,10.00,9.57,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-032,8vo EGB,B,Estudios Sociales,9.17,10.00,9.53,9.57,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-032,8vo EGB,B,Inglés,7.91,9.37,9.35,8.88,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-032,8vo EGB,B,Lengua y Literatura,10.00,9.33,10.00,9.78,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-02,EST-032,8vo EGB,B,Matemática,8.04,8.44,9.13,8.54,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-033,8vo EGB,B,Ciencias Naturales,8.53,7.95,7.84,8.11,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-033,8vo EGB,B,Educación Cultural y Artística,9.03,8.48,9.34,8.95,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-033,8vo EGB,B,Educación Física,10.00,9.05,9.93,9.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-033,8vo EGB,B,Estudios Sociales,9.68,9.68,9.48,9.61,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-033,8vo EGB,B,Inglés,8.85,8.43,9.10,8.79,estable,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-033,8vo EGB,B,Lengua y Literatura,7.10,7.76,8.71,7.86,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-033,8vo EGB,B,Matemática,9.42,9.85,8.61,9.29,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-034,8vo EGB,B,Ciencias Naturales,8.37,8.74,7.71,8.27,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-034,8vo EGB,B,Educación Cultural y Artística,7.69,7.04,6.64,7.12,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-034,8vo EGB,B,Educación Física,7.10,7.35,6.76,7.07,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-08,EST-034,8vo EGB,B,Estudios Sociales,7.88,6.27,8.10,7.42,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-034,8vo EGB,B,Inglés,6.79,7.79,8.07,7.55,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-034,8vo EGB,B,Lengua y Literatura,8.18,8.74,9.24,8.72,sube,1,1,tarea_no_entregada,6,0,vencido,escalar
+DOC-02,EST-034,8vo EGB,B,Matemática,6.19,6.90,6.54,6.54,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-035,8vo EGB,B,Ciencias Naturales,6.41,7.79,5.74,6.65,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-035,8vo EGB,B,Educación Cultural y Artística,5.06,4.74,5.16,4.99,estable,2,0,nota_baja|tarea_no_entregada|promedio_bajo,6,0,vencido,escalar
+DOC-12,EST-035,8vo EGB,B,Educación Física,6.67,4.67,5.23,5.52,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-035,8vo EGB,B,Estudios Sociales,4.64,4.01,4.97,4.54,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-035,8vo EGB,B,Inglés,4.19,5.86,4.42,4.82,estable,2,0,nota_baja|tarea_no_entregada|promedio_bajo,7,0,vencido,escalar
+DOC-04,EST-035,8vo EGB,B,Lengua y Literatura,4.40,4.20,4.62,4.41,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-035,8vo EGB,B,Matemática,4.79,4.89,3.12,4.27,baja,2,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-06,EST-036,8vo EGB,B,Ciencias Naturales,6.56,6.90,7.32,6.93,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-14,EST-036,8vo EGB,B,Educación Cultural y Artística,7.41,8.10,6.28,7.26,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-036,8vo EGB,B,Educación Física,5.25,6.17,5.45,5.62,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-036,8vo EGB,B,Estudios Sociales,6.64,7.97,6.66,7.09,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-10,EST-036,8vo EGB,B,Inglés,7.00,8.48,7.54,7.67,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-04,EST-036,8vo EGB,B,Lengua y Literatura,8.01,5.75,7.67,7.14,estable,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-036,8vo EGB,B,Matemática,5.87,6.22,6.99,6.36,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-037,8vo EGB,B,Ciencias Naturales,7.70,7.94,7.80,7.81,estable,0,2,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-14,EST-037,8vo EGB,B,Educación Cultural y Artística,7.75,6.48,7.65,7.29,estable,1,0,tarea_no_entregada,2,0,abierto,ninguna
+DOC-12,EST-037,8vo EGB,B,Educación Física,7.29,6.84,8.44,7.52,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-037,8vo EGB,B,Estudios Sociales,7.50,8.21,7.58,7.76,estable,0,2,,0,0,sin_caso,ninguna
+DOC-10,EST-037,8vo EGB,B,Inglés,7.66,7.75,6.51,7.31,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-037,8vo EGB,B,Lengua y Literatura,8.54,8.21,9.41,8.72,sube,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-02,EST-037,8vo EGB,B,Matemática,7.43,8.94,7.96,8.11,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-038,8vo EGB,B,Ciencias Naturales,7.61,7.92,8.13,7.89,sube,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-038,8vo EGB,B,Educación Cultural y Artística,6.22,7.14,6.80,6.72,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-038,8vo EGB,B,Educación Física,7.25,7.63,7.67,7.52,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-038,8vo EGB,B,Estudios Sociales,4.65,4.38,5.97,5.00,sube,1,0,nota_baja|tarea_no_entregada|promedio_bajo,7,0,vencido,escalar
+DOC-10,EST-038,8vo EGB,B,Inglés,6.55,7.82,8.77,7.71,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-038,8vo EGB,B,Lengua y Literatura,7.44,7.08,6.94,7.15,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-038,8vo EGB,B,Matemática,6.21,8.18,6.98,7.12,sube,0,0,nota_baja,4,0,abierto,ninguna
+DOC-06,EST-039,8vo EGB,B,Ciencias Naturales,9.94,9.97,10.00,9.97,estable,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-039,8vo EGB,B,Educación Cultural y Artística,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-039,8vo EGB,B,Educación Física,7.45,7.19,8.01,7.55,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-039,8vo EGB,B,Estudios Sociales,10.00,9.23,10.00,9.74,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-039,8vo EGB,B,Inglés,9.93,10.00,10.00,9.98,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-039,8vo EGB,B,Lengua y Literatura,10.00,9.98,8.49,9.49,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-039,8vo EGB,B,Matemática,10.00,10.00,9.03,9.68,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-040,8vo EGB,B,Ciencias Naturales,7.28,7.81,8.32,7.80,sube,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-040,8vo EGB,B,Educación Cultural y Artística,6.74,6.09,7.86,6.90,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-12,EST-040,8vo EGB,B,Educación Física,7.54,8.25,8.09,7.96,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-040,8vo EGB,B,Estudios Sociales,6.22,7.86,7.34,7.14,sube,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-040,8vo EGB,B,Inglés,7.49,6.24,7.19,6.97,estable,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-04,EST-040,8vo EGB,B,Lengua y Literatura,6.75,8.17,6.05,6.99,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-02,EST-040,8vo EGB,B,Matemática,7.11,6.49,6.40,6.67,baja,0,2,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-041,9no EGB,A,Ciencias Naturales,9.27,7.78,9.61,8.89,estable,0,1,,0,0,sin_caso,ninguna
+DOC-13,EST-041,9no EGB,A,Educación Cultural y Artística,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-041,9no EGB,A,Educación Física,7.37,7.91,8.20,7.83,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-041,9no EGB,A,Estudios Sociales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-041,9no EGB,A,Inglés,10.00,8.64,9.39,9.34,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-041,9no EGB,A,Lengua y Literatura,9.18,10.00,8.07,9.08,baja,0,3,tendencia_baja|faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-01,EST-041,9no EGB,A,Matemática,8.64,7.42,7.54,7.87,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-042,9no EGB,A,Ciencias Naturales,8.69,7.70,8.39,8.26,estable,0,1,,0,0,sin_caso,ninguna
+DOC-13,EST-042,9no EGB,A,Educación Cultural y Artística,8.85,9.55,8.70,9.03,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-11,EST-042,9no EGB,A,Educación Física,7.82,8.53,7.89,8.08,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-042,9no EGB,A,Estudios Sociales,9.08,7.84,6.98,7.97,baja,0,2,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-042,9no EGB,A,Inglés,8.21,8.06,8.30,8.19,estable,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-042,9no EGB,A,Lengua y Literatura,8.50,7.06,6.91,7.49,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-042,9no EGB,A,Matemática,6.37,5.91,5.31,5.86,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-043,9no EGB,A,Ciencias Naturales,8.11,9.04,8.55,8.57,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-043,9no EGB,A,Educación Cultural y Artística,9.42,9.64,8.68,9.25,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-043,9no EGB,A,Educación Física,8.59,8.22,7.55,8.12,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-043,9no EGB,A,Estudios Sociales,8.94,8.25,8.89,8.69,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-043,9no EGB,A,Inglés,9.55,10.00,9.04,9.53,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-043,9no EGB,A,Lengua y Literatura,7.78,8.54,8.63,8.32,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-043,9no EGB,A,Matemática,8.62,8.15,8.68,8.48,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-044,9no EGB,A,Ciencias Naturales,7.46,8.74,7.91,8.04,estable,0,1,,0,0,sin_caso,ninguna
+DOC-13,EST-044,9no EGB,A,Educación Cultural y Artística,6.93,8.02,8.21,7.72,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-044,9no EGB,A,Educación Física,7.31,8.20,7.88,7.80,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-044,9no EGB,A,Estudios Sociales,8.27,6.82,7.00,7.36,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-044,9no EGB,A,Inglés,8.69,7.93,7.25,7.96,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-044,9no EGB,A,Lengua y Literatura,9.89,8.18,10.00,9.36,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-044,9no EGB,A,Matemática,8.53,9.55,9.06,9.05,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-045,9no EGB,A,Ciencias Naturales,9.07,8.57,8.84,8.83,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-045,9no EGB,A,Educación Cultural y Artística,8.66,10.00,10.00,9.55,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-045,9no EGB,A,Educación Física,10.00,8.37,7.97,8.78,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-045,9no EGB,A,Estudios Sociales,8.05,6.93,8.21,7.73,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-045,9no EGB,A,Inglés,8.43,8.08,7.10,7.87,baja,1,2,tendencia_baja|pendientes,0,0,sin_caso,ninguna
+DOC-03,EST-045,9no EGB,A,Lengua y Literatura,8.58,8.57,9.29,8.81,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-045,9no EGB,A,Matemática,8.52,9.89,8.37,8.93,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-046,9no EGB,A,Ciencias Naturales,6.78,6.52,7.39,6.90,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-13,EST-046,9no EGB,A,Educación Cultural y Artística,6.98,5.19,5.43,5.87,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-046,9no EGB,A,Educación Física,5.28,7.43,7.21,6.64,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-046,9no EGB,A,Estudios Sociales,5.13,5.83,7.17,6.04,sube,1,0,tarea_no_entregada|promedio_bajo,1,0,abierto,ninguna
+DOC-09,EST-046,9no EGB,A,Inglés,6.10,6.94,7.28,6.77,sube,2,2,tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-046,9no EGB,A,Lengua y Literatura,7.22,7.72,7.07,7.34,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-046,9no EGB,A,Matemática,7.70,5.90,6.32,6.64,baja,2,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-05,EST-047,9no EGB,A,Ciencias Naturales,5.91,7.10,8.27,7.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-047,9no EGB,A,Educación Cultural y Artística,7.47,7.90,7.68,7.68,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-047,9no EGB,A,Educación Física,6.83,6.95,7.40,7.06,sube,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-07,EST-047,9no EGB,A,Estudios Sociales,6.28,6.76,5.99,6.34,estable,1,1,nota_baja|tarea_no_entregada|promedio_bajo,10,0,vencido,escalar
+DOC-09,EST-047,9no EGB,A,Inglés,7.29,8.73,6.64,7.55,baja,0,2,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-047,9no EGB,A,Lengua y Literatura,7.94,7.70,9.97,8.54,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-047,9no EGB,A,Matemática,7.93,8.07,7.79,7.93,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-048,9no EGB,A,Ciencias Naturales,5.33,7.42,6.05,6.27,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-048,9no EGB,A,Educación Cultural y Artística,7.47,7.70,7.67,7.61,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-048,9no EGB,A,Educación Física,8.36,7.66,9.02,8.35,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-048,9no EGB,A,Estudios Sociales,7.83,7.85,7.62,7.77,estable,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-048,9no EGB,A,Inglés,8.49,7.86,7.28,7.88,baja,0,3,tendencia_baja|faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-03,EST-048,9no EGB,A,Lengua y Literatura,6.80,6.94,6.87,6.87,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-048,9no EGB,A,Matemática,7.59,7.10,8.18,7.62,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-049,9no EGB,A,Ciencias Naturales,8.85,9.92,10.00,9.59,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-049,9no EGB,A,Educación Cultural y Artística,7.80,7.03,9.12,7.98,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-049,9no EGB,A,Educación Física,7.49,7.57,8.87,7.98,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-049,9no EGB,A,Estudios Sociales,8.15,7.28,8.28,7.90,estable,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-049,9no EGB,A,Inglés,7.23,8.16,9.08,8.16,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-049,9no EGB,A,Lengua y Literatura,9.63,8.52,8.19,8.78,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-049,9no EGB,A,Matemática,10.00,9.11,8.99,9.37,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-050,9no EGB,A,Ciencias Naturales,8.09,10.00,8.08,8.72,estable,1,0,tarea_no_entregada,3,0,abierto,ninguna
+DOC-13,EST-050,9no EGB,A,Educación Cultural y Artística,9.76,7.36,9.33,8.82,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-050,9no EGB,A,Educación Física,6.87,7.79,8.80,7.82,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-050,9no EGB,A,Estudios Sociales,8.83,7.74,8.83,8.47,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-050,9no EGB,A,Inglés,9.99,8.06,9.61,9.22,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-050,9no EGB,A,Lengua y Literatura,8.26,8.24,8.24,8.25,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-050,9no EGB,A,Matemática,7.71,7.61,6.78,7.37,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-051,9no EGB,A,Ciencias Naturales,4.46,5.34,5.18,4.99,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-051,9no EGB,A,Educación Cultural y Artística,7.37,6.83,5.44,6.55,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-051,9no EGB,A,Educación Física,4.26,5.39,3.60,4.42,baja,0,3,nota_baja|promedio_bajo|tendencia_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-07,EST-051,9no EGB,A,Estudios Sociales,6.20,6.48,6.56,6.41,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-051,9no EGB,A,Inglés,5.38,5.17,5.41,5.32,estable,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-03,EST-051,9no EGB,A,Lengua y Literatura,4.11,5.29,4.66,4.69,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-051,9no EGB,A,Matemática,7.57,5.96,6.77,6.77,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-052,9no EGB,A,Ciencias Naturales,8.13,7.19,7.66,7.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-052,9no EGB,A,Educación Cultural y Artística,7.31,5.62,6.88,6.60,estable,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-052,9no EGB,A,Educación Física,7.05,8.63,8.17,7.95,sube,0,2,,0,0,sin_caso,ninguna
+DOC-07,EST-052,9no EGB,A,Estudios Sociales,6.31,6.94,5.81,6.35,baja,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-052,9no EGB,A,Inglés,6.56,6.16,5.32,6.01,baja,1,1,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-03,EST-052,9no EGB,A,Lengua y Literatura,5.78,6.09,4.41,5.43,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-01,EST-052,9no EGB,A,Matemática,6.58,7.93,7.51,7.34,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-053,9no EGB,A,Ciencias Naturales,10.00,9.22,9.29,9.50,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-053,9no EGB,A,Educación Cultural y Artística,9.60,10.00,9.48,9.69,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-053,9no EGB,A,Educación Física,10.00,9.12,10.00,9.71,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-053,9no EGB,A,Estudios Sociales,9.81,10.00,9.46,9.76,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-09,EST-053,9no EGB,A,Inglés,10.00,10.00,10.00,10.00,estable,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-03,EST-053,9no EGB,A,Lengua y Literatura,7.96,9.24,8.17,8.46,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-053,9no EGB,A,Matemática,10.00,8.55,10.00,9.52,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-054,9no EGB,A,Ciencias Naturales,7.39,7.49,6.45,7.11,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-054,9no EGB,A,Educación Cultural y Artística,6.74,7.99,7.59,7.44,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-054,9no EGB,A,Educación Física,8.20,9.49,7.79,8.49,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-054,9no EGB,A,Estudios Sociales,8.16,7.77,9.43,8.45,sube,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-054,9no EGB,A,Inglés,9.28,7.98,9.04,8.77,estable,0,2,,0,0,sin_caso,ninguna
+DOC-03,EST-054,9no EGB,A,Lengua y Literatura,5.62,7.08,6.78,6.49,sube,0,1,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-054,9no EGB,A,Matemática,7.31,7.83,8.90,8.01,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-055,9no EGB,A,Ciencias Naturales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-055,9no EGB,A,Educación Cultural y Artística,10.00,10.00,10.00,10.00,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-11,EST-055,9no EGB,A,Educación Física,9.08,10.00,9.41,9.50,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-055,9no EGB,A,Estudios Sociales,9.70,10.00,10.00,9.90,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-055,9no EGB,A,Inglés,9.60,8.77,9.82,9.40,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-055,9no EGB,A,Lengua y Literatura,8.77,9.51,9.45,9.24,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-055,9no EGB,A,Matemática,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-056,9no EGB,A,Ciencias Naturales,9.81,9.72,8.18,9.24,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-056,9no EGB,A,Educación Cultural y Artística,9.13,9.21,9.67,9.34,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-056,9no EGB,A,Educación Física,9.34,9.00,9.32,9.22,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-056,9no EGB,A,Estudios Sociales,8.83,8.00,7.55,8.13,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-056,9no EGB,A,Inglés,9.88,10.00,10.00,9.96,estable,1,1,tarea_no_entregada,5,0,abierto,ninguna
+DOC-03,EST-056,9no EGB,A,Lengua y Literatura,8.46,9.04,9.00,8.83,sube,0,2,,0,0,sin_caso,ninguna
+DOC-01,EST-056,9no EGB,A,Matemática,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-057,9no EGB,A,Ciencias Naturales,7.21,6.34,8.20,7.25,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-057,9no EGB,A,Educación Cultural y Artística,7.04,8.13,7.16,7.44,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-057,9no EGB,A,Educación Física,8.62,8.05,9.22,8.63,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-057,9no EGB,A,Estudios Sociales,9.77,6.91,8.70,8.46,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-057,9no EGB,A,Inglés,8.57,9.04,9.40,9.00,sube,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-057,9no EGB,A,Lengua y Literatura,7.68,7.99,8.14,7.94,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-057,9no EGB,A,Matemática,7.14,7.37,7.92,7.48,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-058,9no EGB,A,Ciencias Naturales,6.29,6.38,7.03,6.57,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-13,EST-058,9no EGB,A,Educación Cultural y Artística,6.66,5.51,6.37,6.18,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,8,0,vencido,escalar
+DOC-11,EST-058,9no EGB,A,Educación Física,7.84,7.10,6.44,7.13,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-058,9no EGB,A,Estudios Sociales,3.92,5.96,5.25,5.04,sube,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-09,EST-058,9no EGB,A,Inglés,4.75,5.46,7.06,5.76,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-03,EST-058,9no EGB,A,Lengua y Literatura,5.75,5.52,5.99,5.75,estable,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-01,EST-058,9no EGB,A,Matemática,5.49,6.36,7.01,6.29,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-05,EST-059,9no EGB,A,Ciencias Naturales,5.62,5.90,5.91,5.81,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-059,9no EGB,A,Educación Cultural y Artística,5.68,6.09,4.47,5.41,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,8,0,vencido,escalar
+DOC-11,EST-059,9no EGB,A,Educación Física,5.09,7.52,5.79,6.13,sube,1,0,nota_baja|tarea_no_entregada|promedio_bajo,7,0,vencido,escalar
+DOC-07,EST-059,9no EGB,A,Estudios Sociales,6.34,5.82,5.94,6.03,estable,0,1,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-059,9no EGB,A,Inglés,5.75,6.90,6.77,6.47,sube,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-059,9no EGB,A,Lengua y Literatura,5.68,4.39,5.03,5.03,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-059,9no EGB,A,Matemática,6.11,5.09,6.39,5.86,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-060,9no EGB,A,Ciencias Naturales,9.64,9.86,8.60,9.37,baja,0,1,entrega_tardia_olvido|tendencia_baja,0,0,informativo,ninguna
+DOC-13,EST-060,9no EGB,A,Educación Cultural y Artística,8.49,9.21,8.84,8.85,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-060,9no EGB,A,Educación Física,9.42,8.34,9.74,9.17,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-060,9no EGB,A,Estudios Sociales,10.00,8.44,9.55,9.33,estable,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-060,9no EGB,A,Inglés,9.49,8.96,8.11,8.85,baja,0,3,tendencia_baja|faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-03,EST-060,9no EGB,A,Lengua y Literatura,8.30,8.52,8.76,8.53,estable,0,2,,0,0,sin_caso,ninguna
+DOC-01,EST-060,9no EGB,A,Matemática,8.82,10.00,9.49,9.44,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-061,9no EGB,B,Ciencias Naturales,7.63,7.66,6.95,7.41,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-061,9no EGB,B,Educación Cultural y Artística,5.33,6.53,6.29,6.05,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-061,9no EGB,B,Educación Física,5.95,6.79,6.61,6.45,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-061,9no EGB,B,Estudios Sociales,6.91,6.87,6.30,6.69,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-10,EST-061,9no EGB,B,Inglés,6.07,5.78,5.56,5.80,baja,1,1,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-061,9no EGB,B,Lengua y Literatura,6.92,7.62,4.59,6.38,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-02,EST-061,9no EGB,B,Matemática,6.02,7.41,7.07,6.83,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-06,EST-062,9no EGB,B,Ciencias Naturales,6.47,8.14,6.10,6.90,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-062,9no EGB,B,Educación Cultural y Artística,7.62,7.62,7.76,7.67,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-062,9no EGB,B,Educación Física,8.03,9.05,8.06,8.38,estable,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-062,9no EGB,B,Estudios Sociales,5.58,6.07,6.07,5.91,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-062,9no EGB,B,Inglés,6.88,7.21,7.93,7.34,sube,0,2,,0,0,sin_caso,ninguna
+DOC-04,EST-062,9no EGB,B,Lengua y Literatura,8.30,6.88,8.82,8.00,sube,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-062,9no EGB,B,Matemática,7.75,7.93,6.81,7.50,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-063,9no EGB,B,Ciencias Naturales,5.95,7.61,6.85,6.80,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-063,9no EGB,B,Educación Cultural y Artística,6.81,5.64,7.54,6.66,sube,1,0,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-12,EST-063,9no EGB,B,Educación Física,7.64,6.06,7.52,7.07,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-063,9no EGB,B,Estudios Sociales,7.31,5.53,6.87,6.57,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-063,9no EGB,B,Inglés,6.29,6.55,5.78,6.21,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-063,9no EGB,B,Lengua y Literatura,8.20,7.94,7.88,8.01,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-063,9no EGB,B,Matemática,5.62,5.56,6.15,5.78,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-06,EST-064,9no EGB,B,Ciencias Naturales,7.54,5.87,6.34,6.58,baja,0,3,nota_baja|promedio_bajo|tendencia_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-14,EST-064,9no EGB,B,Educación Cultural y Artística,6.73,5.07,5.44,5.75,baja,1,0,nota_baja|entrega_tardia_olvido|tarea_no_entregada|promedio_bajo|tendencia_baja,5,0,abierto,ninguna
+DOC-12,EST-064,9no EGB,B,Educación Física,7.41,7.40,7.38,7.40,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-08,EST-064,9no EGB,B,Estudios Sociales,7.44,6.40,6.68,6.84,baja,1,1,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,5,0,abierto,ninguna
+DOC-10,EST-064,9no EGB,B,Inglés,4.56,5.84,5.69,5.36,sube,2,1,nota_baja|tarea_no_entregada|promedio_bajo,10,0,vencido,escalar
+DOC-04,EST-064,9no EGB,B,Lengua y Literatura,7.00,6.36,5.81,6.39,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-064,9no EGB,B,Matemática,7.04,6.47,7.57,7.03,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-065,9no EGB,B,Ciencias Naturales,7.23,6.96,7.69,7.29,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-065,9no EGB,B,Educación Cultural y Artística,8.13,8.17,7.77,8.02,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-065,9no EGB,B,Educación Física,8.18,8.51,8.58,8.42,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-065,9no EGB,B,Estudios Sociales,8.00,7.87,8.52,8.13,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-065,9no EGB,B,Inglés,8.95,8.14,7.62,8.24,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-065,9no EGB,B,Lengua y Literatura,7.14,7.05,6.46,6.88,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,10,0,vencido,escalar
+DOC-02,EST-065,9no EGB,B,Matemática,5.63,7.20,5.80,6.21,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-066,9no EGB,B,Ciencias Naturales,8.68,6.58,8.82,8.03,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-14,EST-066,9no EGB,B,Educación Cultural y Artística,6.76,6.92,5.71,6.46,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-066,9no EGB,B,Educación Física,6.96,7.82,8.15,7.64,sube,0,4,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-08,EST-066,9no EGB,B,Estudios Sociales,8.20,6.28,5.97,6.82,baja,0,2,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-066,9no EGB,B,Inglés,7.02,7.45,7.27,7.25,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-066,9no EGB,B,Lengua y Literatura,5.74,7.62,7.50,6.95,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-02,EST-066,9no EGB,B,Matemática,7.80,6.97,8.53,7.77,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-067,9no EGB,B,Ciencias Naturales,8.88,8.37,8.96,8.74,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-067,9no EGB,B,Educación Cultural y Artística,8.09,9.36,8.70,8.72,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-067,9no EGB,B,Educación Física,8.85,8.07,8.92,8.61,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-067,9no EGB,B,Estudios Sociales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-067,9no EGB,B,Inglés,9.91,9.12,9.98,9.67,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-067,9no EGB,B,Lengua y Literatura,8.68,9.40,8.15,8.74,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-067,9no EGB,B,Matemática,8.36,10.00,9.02,9.13,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-068,9no EGB,B,Ciencias Naturales,5.98,6.33,5.62,5.98,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-068,9no EGB,B,Educación Cultural y Artística,5.45,6.28,5.29,5.67,estable,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-12,EST-068,9no EGB,B,Educación Física,6.02,4.99,5.10,5.37,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-08,EST-068,9no EGB,B,Estudios Sociales,5.38,5.95,6.13,5.82,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-068,9no EGB,B,Inglés,5.86,5.63,5.04,5.51,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-04,EST-068,9no EGB,B,Lengua y Literatura,4.07,5.08,4.27,4.47,estable,1,2,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-02,EST-068,9no EGB,B,Matemática,5.81,6.34,5.88,6.01,estable,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-069,9no EGB,B,Ciencias Naturales,8.86,7.26,8.50,8.21,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-14,EST-069,9no EGB,B,Educación Cultural y Artística,9.48,10.00,9.06,9.51,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-069,9no EGB,B,Educación Física,10.00,10.00,9.29,9.76,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-069,9no EGB,B,Estudios Sociales,7.76,7.20,8.54,7.83,sube,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-069,9no EGB,B,Inglés,9.53,9.50,8.77,9.27,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-069,9no EGB,B,Lengua y Literatura,9.35,10.00,9.34,9.56,estable,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-069,9no EGB,B,Matemática,8.52,9.08,9.57,9.06,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-070,9no EGB,B,Ciencias Naturales,8.40,9.32,8.81,8.84,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-070,9no EGB,B,Educación Cultural y Artística,8.96,7.68,9.27,8.64,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-070,9no EGB,B,Educación Física,7.68,7.63,7.38,7.56,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-070,9no EGB,B,Estudios Sociales,9.06,9.59,9.50,9.38,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-070,9no EGB,B,Inglés,10.00,8.54,9.65,9.40,estable,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-070,9no EGB,B,Lengua y Literatura,8.25,8.96,9.07,8.76,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-070,9no EGB,B,Matemática,7.97,8.21,8.33,8.17,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-071,9no EGB,B,Ciencias Naturales,9.64,9.57,10.00,9.74,estable,0,2,,0,0,sin_caso,ninguna
+DOC-14,EST-071,9no EGB,B,Educación Cultural y Artística,8.34,7.84,7.85,8.01,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-071,9no EGB,B,Educación Física,8.19,8.44,9.35,8.66,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-071,9no EGB,B,Estudios Sociales,10.00,10.00,10.00,10.00,estable,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-071,9no EGB,B,Inglés,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-071,9no EGB,B,Lengua y Literatura,10.00,8.90,9.45,9.45,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-071,9no EGB,B,Matemática,9.53,10.00,10.00,9.84,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-072,9no EGB,B,Ciencias Naturales,8.93,8.68,8.01,8.54,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-072,9no EGB,B,Educación Cultural y Artística,9.89,7.54,9.79,9.07,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-072,9no EGB,B,Educación Física,6.82,9.59,8.71,8.37,sube,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-072,9no EGB,B,Estudios Sociales,8.13,9.19,10.00,9.11,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-072,9no EGB,B,Inglés,7.43,8.50,8.32,8.08,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-072,9no EGB,B,Lengua y Literatura,9.47,7.85,7.96,8.43,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-072,9no EGB,B,Matemática,10.00,8.83,9.10,9.31,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-073,9no EGB,B,Ciencias Naturales,7.98,7.72,8.35,8.02,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-073,9no EGB,B,Educación Cultural y Artística,9.42,9.12,9.75,9.43,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-073,9no EGB,B,Educación Física,10.00,10.00,10.00,10.00,estable,1,1,tarea_no_entregada,1,0,abierto,ninguna
+DOC-08,EST-073,9no EGB,B,Estudios Sociales,8.59,9.45,10.00,9.35,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-073,9no EGB,B,Inglés,9.16,9.41,9.60,9.39,estable,0,2,,0,0,sin_caso,ninguna
+DOC-04,EST-073,9no EGB,B,Lengua y Literatura,9.41,9.69,7.14,8.75,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-073,9no EGB,B,Matemática,9.76,10.00,10.00,9.92,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-074,9no EGB,B,Ciencias Naturales,6.97,7.56,6.44,6.99,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-074,9no EGB,B,Educación Cultural y Artística,4.54,5.76,4.52,4.94,estable,2,0,nota_baja|tarea_no_entregada|promedio_bajo,10,0,vencido,escalar
+DOC-12,EST-074,9no EGB,B,Educación Física,6.99,7.30,7.00,7.10,estable,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-074,9no EGB,B,Estudios Sociales,6.58,5.85,7.43,6.62,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-10,EST-074,9no EGB,B,Inglés,6.75,6.55,7.97,7.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-074,9no EGB,B,Lengua y Literatura,7.23,7.79,9.26,8.09,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-02,EST-074,9no EGB,B,Matemática,8.11,6.91,7.69,7.57,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-06,EST-075,9no EGB,B,Ciencias Naturales,6.53,7.99,8.50,7.67,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-075,9no EGB,B,Educación Cultural y Artística,8.19,7.37,7.77,7.78,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-12,EST-075,9no EGB,B,Educación Física,6.52,7.79,5.52,6.61,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-075,9no EGB,B,Estudios Sociales,6.75,7.24,7.50,7.16,sube,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-075,9no EGB,B,Inglés,7.20,7.32,6.43,6.98,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-075,9no EGB,B,Lengua y Literatura,7.17,6.67,7.03,6.96,estable,1,0,tarea_no_entregada|promedio_bajo,6,0,vencido,escalar
+DOC-02,EST-075,9no EGB,B,Matemática,7.26,7.02,7.40,7.23,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-076,9no EGB,B,Ciencias Naturales,7.77,8.20,8.40,8.12,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-076,9no EGB,B,Educación Cultural y Artística,5.93,5.99,5.91,5.94,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-076,9no EGB,B,Educación Física,5.76,5.34,5.63,5.58,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-08,EST-076,9no EGB,B,Estudios Sociales,7.36,8.14,9.25,8.25,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-076,9no EGB,B,Inglés,6.94,5.75,6.97,6.55,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-076,9no EGB,B,Lengua y Literatura,7.58,7.21,6.98,7.26,baja,0,0,nota_baja|entrega_tardia_olvido|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-076,9no EGB,B,Matemática,8.14,7.60,7.44,7.73,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-077,9no EGB,B,Ciencias Naturales,8.13,7.87,9.11,8.37,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-077,9no EGB,B,Educación Cultural y Artística,7.93,8.89,8.23,8.35,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-077,9no EGB,B,Educación Física,9.75,8.65,9.00,9.13,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-077,9no EGB,B,Estudios Sociales,8.08,8.78,9.13,8.66,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-077,9no EGB,B,Inglés,8.26,8.52,9.27,8.68,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-077,9no EGB,B,Lengua y Literatura,8.16,8.01,7.75,7.97,estable,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-077,9no EGB,B,Matemática,8.02,8.04,6.79,7.62,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-078,9no EGB,B,Ciencias Naturales,8.98,8.53,9.76,9.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-078,9no EGB,B,Educación Cultural y Artística,8.91,7.89,7.64,8.15,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-078,9no EGB,B,Educación Física,8.70,9.56,9.34,9.20,sube,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-078,9no EGB,B,Estudios Sociales,7.84,9.14,8.10,8.36,estable,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-10,EST-078,9no EGB,B,Inglés,9.43,8.13,8.87,8.81,baja,1,2,tarea_no_entregada|tendencia_baja,1,0,abierto,ninguna
+DOC-04,EST-078,9no EGB,B,Lengua y Literatura,9.46,8.64,9.74,9.28,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-078,9no EGB,B,Matemática,7.65,8.03,8.06,7.91,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-079,9no EGB,B,Ciencias Naturales,8.29,7.10,6.08,7.16,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-079,9no EGB,B,Educación Cultural y Artística,10.00,7.76,7.70,8.49,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-079,9no EGB,B,Educación Física,7.62,5.81,6.12,6.52,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-079,9no EGB,B,Estudios Sociales,7.06,7.94,6.78,7.26,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-10,EST-079,9no EGB,B,Inglés,8.38,8.69,6.98,8.02,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-079,9no EGB,B,Lengua y Literatura,9.44,8.72,7.85,8.67,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-079,9no EGB,B,Matemática,8.64,7.64,9.70,8.66,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-080,9no EGB,B,Ciencias Naturales,9.41,7.94,8.26,8.54,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-080,9no EGB,B,Educación Cultural y Artística,8.63,8.47,8.41,8.50,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-12,EST-080,9no EGB,B,Educación Física,8.01,7.51,7.75,7.76,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-080,9no EGB,B,Estudios Sociales,7.24,7.95,7.92,7.70,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-080,9no EGB,B,Inglés,9.09,8.05,8.52,8.55,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-080,9no EGB,B,Lengua y Literatura,7.39,7.36,7.33,7.36,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-080,9no EGB,B,Matemática,6.87,7.31,7.46,7.21,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-081,10mo EGB,A,Ciencias Naturales,8.17,7.76,9.27,8.40,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-13,EST-081,10mo EGB,A,Educación Cultural y Artística,9.32,8.95,8.78,9.02,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-081,10mo EGB,A,Educación Física,8.86,6.79,7.11,7.59,baja,1,0,tarea_no_entregada|tendencia_baja,9,0,vencido,escalar
+DOC-07,EST-081,10mo EGB,A,Estudios Sociales,7.58,8.49,8.93,8.33,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-081,10mo EGB,A,Inglés,7.73,9.01,8.41,8.38,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-081,10mo EGB,A,Lengua y Literatura,7.72,7.53,8.90,8.05,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-081,10mo EGB,A,Matemática,7.99,6.66,7.87,7.51,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-05,EST-082,10mo EGB,A,Ciencias Naturales,7.93,7.12,9.44,8.16,sube,0,2,,0,0,sin_caso,ninguna
+DOC-13,EST-082,10mo EGB,A,Educación Cultural y Artística,7.90,8.46,6.99,7.78,baja,0,3,nota_baja|tendencia_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-11,EST-082,10mo EGB,A,Educación Física,7.52,7.54,9.61,8.22,sube,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-082,10mo EGB,A,Estudios Sociales,7.98,8.19,7.87,8.01,estable,0,2,,0,0,sin_caso,ninguna
+DOC-09,EST-082,10mo EGB,A,Inglés,6.77,7.38,6.75,6.97,estable,0,2,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-082,10mo EGB,A,Lengua y Literatura,10.00,9.03,8.63,9.22,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-082,10mo EGB,A,Matemática,5.43,6.72,4.88,5.68,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-083,10mo EGB,A,Ciencias Naturales,7.66,6.73,7.52,7.30,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-083,10mo EGB,A,Educación Cultural y Artística,7.96,7.47,8.80,8.08,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-083,10mo EGB,A,Educación Física,7.16,7.39,6.32,6.96,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,8,0,vencido,escalar
+DOC-07,EST-083,10mo EGB,A,Estudios Sociales,6.27,5.82,7.22,6.44,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-09,EST-083,10mo EGB,A,Inglés,7.03,9.59,8.99,8.54,sube,0,2,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-03,EST-083,10mo EGB,A,Lengua y Literatura,7.66,6.60,6.39,6.88,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,9,0,vencido,escalar
+DOC-01,EST-083,10mo EGB,A,Matemática,6.92,8.18,5.87,6.99,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-084,10mo EGB,A,Ciencias Naturales,8.92,8.69,8.09,8.57,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-084,10mo EGB,A,Educación Cultural y Artística,9.12,8.15,7.57,8.28,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-084,10mo EGB,A,Educación Física,8.11,8.40,8.90,8.47,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-07,EST-084,10mo EGB,A,Estudios Sociales,6.21,6.77,6.92,6.63,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-084,10mo EGB,A,Inglés,9.59,7.71,7.33,8.21,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-084,10mo EGB,A,Lengua y Literatura,9.99,9.68,8.12,9.26,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-084,10mo EGB,A,Matemática,9.08,8.29,8.32,8.56,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-085,10mo EGB,A,Ciencias Naturales,8.70,8.64,8.78,8.71,estable,0,1,,0,0,sin_caso,ninguna
+DOC-13,EST-085,10mo EGB,A,Educación Cultural y Artística,10.00,10.00,9.42,9.81,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-085,10mo EGB,A,Educación Física,9.20,8.81,8.49,8.83,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-085,10mo EGB,A,Estudios Sociales,9.57,8.10,9.09,8.92,estable,0,2,,0,0,sin_caso,ninguna
+DOC-09,EST-085,10mo EGB,A,Inglés,9.46,6.81,8.17,8.15,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-085,10mo EGB,A,Lengua y Literatura,9.20,9.21,10.00,9.47,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-085,10mo EGB,A,Matemática,7.83,9.10,9.10,8.68,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-086,10mo EGB,A,Ciencias Naturales,5.99,6.07,4.89,5.65,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-086,10mo EGB,A,Educación Cultural y Artística,7.61,8.48,7.45,7.85,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-086,10mo EGB,A,Educación Física,6.42,5.41,6.16,6.00,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,10,0,vencido,escalar
+DOC-07,EST-086,10mo EGB,A,Estudios Sociales,6.82,6.44,7.34,6.87,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-09,EST-086,10mo EGB,A,Inglés,7.23,5.37,5.45,6.02,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-086,10mo EGB,A,Lengua y Literatura,6.37,6.10,6.06,6.18,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-086,10mo EGB,A,Matemática,5.39,4.31,4.45,4.72,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-05,EST-087,10mo EGB,A,Ciencias Naturales,9.53,7.86,9.54,8.98,estable,0,2,,0,0,sin_caso,ninguna
+DOC-13,EST-087,10mo EGB,A,Educación Cultural y Artística,8.94,7.95,8.51,8.47,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-087,10mo EGB,A,Educación Física,10.00,9.34,7.65,9.00,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-087,10mo EGB,A,Estudios Sociales,7.12,9.62,9.35,8.70,sube,0,2,,0,0,sin_caso,ninguna
+DOC-09,EST-087,10mo EGB,A,Inglés,8.44,7.90,9.08,8.47,sube,0,2,,0,0,sin_caso,ninguna
+DOC-03,EST-087,10mo EGB,A,Lengua y Literatura,9.38,8.39,8.64,8.80,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-087,10mo EGB,A,Matemática,7.21,9.04,7.53,7.93,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-088,10mo EGB,A,Ciencias Naturales,6.83,5.72,5.51,6.02,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-088,10mo EGB,A,Educación Cultural y Artística,7.26,7.91,8.53,7.90,sube,0,2,,0,0,sin_caso,ninguna
+DOC-11,EST-088,10mo EGB,A,Educación Física,7.16,8.67,7.93,7.92,sube,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-07,EST-088,10mo EGB,A,Estudios Sociales,6.99,7.49,6.94,7.14,estable,0,3,nota_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-09,EST-088,10mo EGB,A,Inglés,7.78,6.52,7.15,7.15,baja,0,4,tendencia_baja|faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-03,EST-088,10mo EGB,A,Lengua y Literatura,8.17,8.75,7.08,8.00,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-088,10mo EGB,A,Matemática,6.81,6.35,5.10,6.09,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-089,10mo EGB,A,Ciencias Naturales,5.80,5.27,6.36,5.81,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-089,10mo EGB,A,Educación Cultural y Artística,5.93,7.41,4.08,5.81,baja,2,2,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-089,10mo EGB,A,Educación Física,4.82,4.75,4.50,4.69,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,9,0,vencido,escalar
+DOC-07,EST-089,10mo EGB,A,Estudios Sociales,5.78,5.86,7.22,6.29,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-09,EST-089,10mo EGB,A,Inglés,3.25,4.35,6.29,4.63,sube,3,4,nota_baja|tarea_no_entregada|promedio_bajo|faltas_reiteradas,6,0,vencido,escalar
+DOC-03,EST-089,10mo EGB,A,Lengua y Literatura,5.36,6.14,5.58,5.69,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-089,10mo EGB,A,Matemática,4.04,4.80,4.75,4.53,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-05,EST-090,10mo EGB,A,Ciencias Naturales,6.54,6.63,7.08,6.75,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-13,EST-090,10mo EGB,A,Educación Cultural y Artística,8.24,6.82,9.34,8.13,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-090,10mo EGB,A,Educación Física,9.50,9.06,9.65,9.40,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-090,10mo EGB,A,Estudios Sociales,8.36,9.60,8.15,8.70,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-090,10mo EGB,A,Inglés,7.67,6.75,8.67,7.70,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-090,10mo EGB,A,Lengua y Literatura,7.51,6.81,8.19,7.50,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-01,EST-090,10mo EGB,A,Matemática,8.28,9.10,7.27,8.22,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-091,10mo EGB,A,Ciencias Naturales,8.68,7.37,8.65,8.23,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-091,10mo EGB,A,Educación Cultural y Artística,8.77,6.91,7.88,7.85,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-091,10mo EGB,A,Educación Física,7.62,7.69,7.25,7.52,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-091,10mo EGB,A,Estudios Sociales,7.56,7.09,6.80,7.15,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-091,10mo EGB,A,Inglés,7.30,7.09,5.23,6.54,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-091,10mo EGB,A,Lengua y Literatura,8.41,6.94,6.82,7.39,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-091,10mo EGB,A,Matemática,7.27,6.94,8.42,7.54,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-092,10mo EGB,A,Ciencias Naturales,8.85,8.15,10.00,9.00,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-092,10mo EGB,A,Educación Cultural y Artística,9.47,8.55,7.83,8.62,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-092,10mo EGB,A,Educación Física,9.27,9.17,9.13,9.19,estable,1,1,tarea_no_entregada,7,0,vencido,escalar
+DOC-07,EST-092,10mo EGB,A,Estudios Sociales,9.36,9.05,8.34,8.92,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-092,10mo EGB,A,Inglés,8.36,8.06,8.38,8.27,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-092,10mo EGB,A,Lengua y Literatura,9.86,9.01,9.56,9.48,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-092,10mo EGB,A,Matemática,7.07,7.79,8.21,7.69,sube,1,0,tarea_no_entregada,2,0,abierto,ninguna
+DOC-05,EST-093,10mo EGB,A,Ciencias Naturales,6.45,6.82,7.12,6.80,sube,0,3,promedio_bajo|faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-13,EST-093,10mo EGB,A,Educación Cultural y Artística,6.26,5.94,6.10,6.10,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-093,10mo EGB,A,Educación Física,6.45,6.33,7.61,6.80,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-093,10mo EGB,A,Estudios Sociales,8.05,7.89,8.71,8.22,sube,0,2,,0,0,sin_caso,ninguna
+DOC-09,EST-093,10mo EGB,A,Inglés,7.09,6.69,6.63,6.80,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-093,10mo EGB,A,Lengua y Literatura,9.16,6.99,7.64,7.93,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-093,10mo EGB,A,Matemática,5.54,6.25,8.09,6.63,sube,1,0,tarea_no_entregada|promedio_bajo,6,3,vencido,dece
+DOC-05,EST-094,10mo EGB,A,Ciencias Naturales,7.83,7.60,10.00,8.48,sube,0,2,,0,0,sin_caso,ninguna
+DOC-13,EST-094,10mo EGB,A,Educación Cultural y Artística,8.21,7.94,6.49,7.55,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-094,10mo EGB,A,Educación Física,9.24,8.94,8.30,8.83,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-094,10mo EGB,A,Estudios Sociales,8.78,9.65,8.29,8.91,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-094,10mo EGB,A,Inglés,7.47,7.86,8.18,7.84,sube,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-094,10mo EGB,A,Lengua y Literatura,9.83,8.20,8.03,8.69,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-094,10mo EGB,A,Matemática,7.59,8.42,6.20,7.40,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-095,10mo EGB,A,Ciencias Naturales,8.26,10.00,9.64,9.30,sube,0,1,,0,0,sin_caso,ninguna
+DOC-13,EST-095,10mo EGB,A,Educación Cultural y Artística,9.39,10.00,10.00,9.80,sube,1,2,tarea_no_entregada,5,0,abierto,ninguna
+DOC-11,EST-095,10mo EGB,A,Educación Física,8.20,9.22,6.84,8.09,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-095,10mo EGB,A,Estudios Sociales,8.56,8.95,8.28,8.60,estable,0,2,,0,0,sin_caso,ninguna
+DOC-09,EST-095,10mo EGB,A,Inglés,8.35,8.32,9.19,8.62,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-095,10mo EGB,A,Lengua y Literatura,8.63,7.30,8.23,8.05,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-095,10mo EGB,A,Matemática,9.10,9.10,8.61,8.94,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-096,10mo EGB,A,Ciencias Naturales,5.51,6.83,5.65,6.00,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-096,10mo EGB,A,Educación Cultural y Artística,8.89,9.09,9.13,9.04,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-096,10mo EGB,A,Educación Física,6.85,6.19,6.29,6.44,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-096,10mo EGB,A,Estudios Sociales,7.80,5.67,6.95,6.81,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,7,0,vencido,escalar
+DOC-09,EST-096,10mo EGB,A,Inglés,7.54,7.29,7.52,7.45,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-096,10mo EGB,A,Lengua y Literatura,4.98,6.64,8.21,6.61,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-01,EST-096,10mo EGB,A,Matemática,6.87,8.13,7.19,7.40,estable,1,0,tarea_no_entregada,4,0,abierto,ninguna
+DOC-05,EST-097,10mo EGB,A,Ciencias Naturales,7.55,6.12,7.80,7.16,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-097,10mo EGB,A,Educación Cultural y Artística,8.70,6.88,6.55,7.38,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-097,10mo EGB,A,Educación Física,6.92,6.31,8.08,7.10,sube,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-097,10mo EGB,A,Estudios Sociales,7.00,6.76,7.90,7.22,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-097,10mo EGB,A,Inglés,6.53,6.84,7.36,6.91,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-03,EST-097,10mo EGB,A,Lengua y Literatura,6.84,7.33,6.70,6.96,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-097,10mo EGB,A,Matemática,8.05,6.73,7.55,7.44,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-098,10mo EGB,A,Ciencias Naturales,7.99,7.99,7.02,7.67,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-098,10mo EGB,A,Educación Cultural y Artística,8.72,8.43,9.11,8.75,estable,0,1,,0,0,sin_caso,ninguna
+DOC-11,EST-098,10mo EGB,A,Educación Física,8.29,8.97,9.32,8.86,sube,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-098,10mo EGB,A,Estudios Sociales,7.84,8.78,9.66,8.76,sube,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-098,10mo EGB,A,Inglés,10.00,10.00,10.00,10.00,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-03,EST-098,10mo EGB,A,Lengua y Literatura,6.50,7.84,7.02,7.12,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-098,10mo EGB,A,Matemática,8.36,7.71,8.48,8.18,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-099,10mo EGB,A,Ciencias Naturales,4.97,4.45,4.04,4.49,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-13,EST-099,10mo EGB,A,Educación Cultural y Artística,4.96,5.57,4.14,4.89,baja,1,1,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-099,10mo EGB,A,Educación Física,5.73,4.87,5.82,5.47,estable,2,0,nota_baja|tarea_no_entregada|promedio_bajo,9,0,vencido,escalar
+DOC-07,EST-099,10mo EGB,A,Estudios Sociales,4.04,4.21,3.49,3.91,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-09,EST-099,10mo EGB,A,Inglés,4.80,3.70,3.49,4.00,baja,3,1,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,7,0,vencido,escalar
+DOC-03,EST-099,10mo EGB,A,Lengua y Literatura,5.19,5.04,5.30,5.18,estable,3,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-01,EST-099,10mo EGB,A,Matemática,2.79,2.22,3.11,2.71,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-05,EST-100,10mo EGB,A,Ciencias Naturales,8.94,6.65,6.87,7.49,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-100,10mo EGB,A,Educación Cultural y Artística,9.79,10.00,8.36,9.38,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-100,10mo EGB,A,Educación Física,9.28,9.00,8.83,9.04,estable,0,2,,0,0,sin_caso,ninguna
+DOC-07,EST-100,10mo EGB,A,Estudios Sociales,7.79,9.19,7.36,8.11,estable,0,2,,0,0,sin_caso,ninguna
+DOC-09,EST-100,10mo EGB,A,Inglés,7.97,7.92,9.34,8.41,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-100,10mo EGB,A,Lengua y Literatura,7.13,7.71,7.51,7.45,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-100,10mo EGB,A,Matemática,4.99,4.87,7.04,5.63,sube,1,0,tarea_no_entregada|promedio_bajo,5,0,abierto,ninguna
+DOC-06,EST-101,10mo EGB,B,Ciencias Naturales,6.18,7.93,6.26,6.79,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-101,10mo EGB,B,Educación Cultural y Artística,8.17,7.20,8.15,7.84,estable,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-101,10mo EGB,B,Educación Física,6.41,6.38,6.44,6.41,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-101,10mo EGB,B,Estudios Sociales,7.69,6.81,7.37,7.29,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-101,10mo EGB,B,Inglés,7.03,6.17,8.10,7.10,sube,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-101,10mo EGB,B,Lengua y Literatura,6.78,5.65,6.45,6.29,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-101,10mo EGB,B,Matemática,9.29,7.71,7.31,8.10,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-102,10mo EGB,B,Ciencias Naturales,7.02,7.45,8.63,7.70,sube,2,0,tarea_no_entregada,9,0,vencido,escalar
+DOC-14,EST-102,10mo EGB,B,Educación Cultural y Artística,9.33,10.00,8.83,9.39,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-102,10mo EGB,B,Educación Física,6.90,6.89,6.92,6.90,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-102,10mo EGB,B,Estudios Sociales,8.13,8.15,8.27,8.18,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-102,10mo EGB,B,Inglés,10.00,8.23,8.67,8.97,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-102,10mo EGB,B,Lengua y Literatura,7.27,6.98,7.41,7.22,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-102,10mo EGB,B,Matemática,8.19,8.93,7.02,8.05,baja,2,0,tarea_no_entregada|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-103,10mo EGB,B,Ciencias Naturales,8.26,8.42,7.97,8.22,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-103,10mo EGB,B,Educación Cultural y Artística,7.28,6.67,7.18,7.04,estable,0,2,,0,0,sin_caso,ninguna
+DOC-12,EST-103,10mo EGB,B,Educación Física,7.79,7.37,7.48,7.55,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-103,10mo EGB,B,Estudios Sociales,6.47,6.70,6.91,6.69,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-103,10mo EGB,B,Inglés,7.55,7.24,8.12,7.64,sube,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-103,10mo EGB,B,Lengua y Literatura,6.49,6.96,7.71,7.05,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-103,10mo EGB,B,Matemática,5.58,5.04,4.99,5.20,baja,1,0,nota_baja|entrega_tardia_olvido|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-06,EST-104,10mo EGB,B,Ciencias Naturales,7.70,6.97,7.65,7.44,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-104,10mo EGB,B,Educación Cultural y Artística,7.32,7.17,6.88,7.12,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-12,EST-104,10mo EGB,B,Educación Física,8.14,6.39,6.99,7.17,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-104,10mo EGB,B,Estudios Sociales,8.21,6.88,7.10,7.40,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-104,10mo EGB,B,Inglés,8.57,7.68,8.96,8.40,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-104,10mo EGB,B,Lengua y Literatura,8.76,8.72,9.13,8.87,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-104,10mo EGB,B,Matemática,8.40,8.24,8.31,8.32,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-105,10mo EGB,B,Ciencias Naturales,7.16,6.66,7.65,7.16,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-105,10mo EGB,B,Educación Cultural y Artística,8.32,9.09,8.92,8.78,sube,1,1,tarea_no_entregada,9,0,vencido,escalar
+DOC-12,EST-105,10mo EGB,B,Educación Física,8.18,7.69,6.67,7.51,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-105,10mo EGB,B,Estudios Sociales,7.11,7.85,8.14,7.70,sube,1,0,tarea_no_entregada,1,0,abierto,ninguna
+DOC-10,EST-105,10mo EGB,B,Inglés,9.12,8.32,7.84,8.43,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-105,10mo EGB,B,Lengua y Literatura,7.63,6.43,8.77,7.61,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-105,10mo EGB,B,Matemática,6.89,6.39,6.86,6.71,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-106,10mo EGB,B,Ciencias Naturales,8.24,9.23,9.34,8.94,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-106,10mo EGB,B,Educación Cultural y Artística,9.47,8.75,7.87,8.70,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-106,10mo EGB,B,Educación Física,7.92,9.16,8.02,8.37,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-106,10mo EGB,B,Estudios Sociales,9.65,8.16,9.46,9.09,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-106,10mo EGB,B,Inglés,9.22,7.53,9.25,8.67,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-106,10mo EGB,B,Lengua y Literatura,8.16,9.53,9.52,9.07,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-106,10mo EGB,B,Matemática,9.92,8.08,6.96,8.32,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-107,10mo EGB,B,Ciencias Naturales,7.75,6.55,6.73,7.01,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-107,10mo EGB,B,Educación Cultural y Artística,7.34,7.86,5.87,7.02,baja,0,2,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-107,10mo EGB,B,Educación Física,6.73,8.21,8.69,7.88,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-08,EST-107,10mo EGB,B,Estudios Sociales,5.83,6.12,7.76,6.57,sube,0,1,entrega_tardia_olvido|promedio_bajo,0,0,informativo,ninguna
+DOC-10,EST-107,10mo EGB,B,Inglés,6.54,6.78,6.15,6.49,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-107,10mo EGB,B,Lengua y Literatura,5.16,5.77,6.21,5.71,sube,1,0,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-107,10mo EGB,B,Matemática,7.98,7.28,7.28,7.51,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-108,10mo EGB,B,Ciencias Naturales,7.92,8.06,6.98,7.65,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-108,10mo EGB,B,Educación Cultural y Artística,6.40,7.40,6.30,6.70,estable,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-12,EST-108,10mo EGB,B,Educación Física,7.01,6.85,7.01,6.96,estable,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-08,EST-108,10mo EGB,B,Estudios Sociales,6.59,6.99,6.79,6.79,estable,2,1,nota_baja|tarea_no_entregada|promedio_bajo,8,0,vencido,escalar
+DOC-10,EST-108,10mo EGB,B,Inglés,7.71,8.23,7.76,7.90,estable,0,2,,0,0,sin_caso,ninguna
+DOC-04,EST-108,10mo EGB,B,Lengua y Literatura,7.37,8.81,8.55,8.24,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-108,10mo EGB,B,Matemática,8.85,6.69,8.47,8.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-109,10mo EGB,B,Ciencias Naturales,5.65,5.17,3.92,4.91,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-109,10mo EGB,B,Educación Cultural y Artística,6.07,5.59,6.24,5.97,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-109,10mo EGB,B,Educación Física,6.13,5.18,5.94,5.75,estable,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-08,EST-109,10mo EGB,B,Estudios Sociales,6.08,6.18,5.62,5.96,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-109,10mo EGB,B,Inglés,6.55,6.51,7.19,6.75,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-04,EST-109,10mo EGB,B,Lengua y Literatura,5.62,5.76,4.63,5.34,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-02,EST-109,10mo EGB,B,Matemática,6.02,6.47,5.66,6.05,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,9,0,vencido,escalar
+DOC-06,EST-110,10mo EGB,B,Ciencias Naturales,6.83,6.52,5.97,6.44,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-14,EST-110,10mo EGB,B,Educación Cultural y Artística,9.65,9.57,9.93,9.72,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-110,10mo EGB,B,Educación Física,8.16,8.17,7.28,7.87,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-110,10mo EGB,B,Estudios Sociales,8.04,6.40,7.52,7.32,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-110,10mo EGB,B,Inglés,7.99,8.21,8.58,8.26,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-110,10mo EGB,B,Lengua y Literatura,7.94,6.62,7.42,7.33,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-110,10mo EGB,B,Matemática,9.52,8.10,9.91,9.18,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-111,10mo EGB,B,Ciencias Naturales,9.11,9.36,8.54,9.00,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-111,10mo EGB,B,Educación Cultural y Artística,8.81,10.00,10.00,9.60,sube,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-111,10mo EGB,B,Educación Física,8.79,7.94,8.76,8.50,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-111,10mo EGB,B,Estudios Sociales,8.82,8.43,8.72,8.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-111,10mo EGB,B,Inglés,8.99,8.30,8.69,8.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-111,10mo EGB,B,Lengua y Literatura,8.41,8.30,9.50,8.74,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-111,10mo EGB,B,Matemática,7.82,8.10,7.67,7.86,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-112,10mo EGB,B,Ciencias Naturales,6.10,7.10,7.55,6.92,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-14,EST-112,10mo EGB,B,Educación Cultural y Artística,5.73,6.82,5.23,5.93,baja,1,1,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-112,10mo EGB,B,Educación Física,6.98,7.25,7.10,7.11,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-112,10mo EGB,B,Estudios Sociales,8.50,6.39,8.02,7.64,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-112,10mo EGB,B,Inglés,8.86,6.55,8.60,8.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-112,10mo EGB,B,Lengua y Literatura,8.44,7.66,7.50,7.87,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-112,10mo EGB,B,Matemática,8.41,6.86,6.27,7.18,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-113,10mo EGB,B,Ciencias Naturales,7.53,7.42,6.28,7.08,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-113,10mo EGB,B,Educación Cultural y Artística,7.69,7.63,7.55,7.62,estable,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-113,10mo EGB,B,Educación Física,7.19,7.02,7.99,7.40,sube,0,2,,0,0,sin_caso,ninguna
+DOC-08,EST-113,10mo EGB,B,Estudios Sociales,5.75,7.21,6.62,6.53,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-113,10mo EGB,B,Inglés,6.89,5.49,6.54,6.31,estable,1,3,nota_baja|tarea_no_entregada|promedio_bajo|faltas_reiteradas,5,0,abierto,ninguna
+DOC-04,EST-113,10mo EGB,B,Lengua y Literatura,8.24,6.66,6.77,7.22,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-113,10mo EGB,B,Matemática,6.44,7.00,8.24,7.23,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-114,10mo EGB,B,Ciencias Naturales,7.22,5.91,7.05,6.73,estable,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-14,EST-114,10mo EGB,B,Educación Cultural y Artística,8.53,7.94,7.78,8.08,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-114,10mo EGB,B,Educación Física,7.08,7.17,8.03,7.43,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-114,10mo EGB,B,Estudios Sociales,5.79,7.70,5.05,6.18,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-114,10mo EGB,B,Inglés,6.58,5.25,5.11,5.65,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-04,EST-114,10mo EGB,B,Lengua y Literatura,4.95,5.75,6.81,5.84,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-114,10mo EGB,B,Matemática,5.77,6.31,6.14,6.07,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-115,10mo EGB,B,Ciencias Naturales,9.05,9.16,9.36,9.19,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-115,10mo EGB,B,Educación Cultural y Artística,8.02,8.10,8.60,8.24,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-115,10mo EGB,B,Educación Física,9.64,8.52,10.00,9.39,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-08,EST-115,10mo EGB,B,Estudios Sociales,8.13,8.95,8.83,8.64,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-115,10mo EGB,B,Inglés,7.47,9.61,7.12,8.07,estable,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-115,10mo EGB,B,Lengua y Literatura,9.24,9.20,9.48,9.31,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-115,10mo EGB,B,Matemática,9.04,10.00,9.18,9.41,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-116,10mo EGB,B,Ciencias Naturales,8.35,7.74,7.62,7.90,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-116,10mo EGB,B,Educación Cultural y Artística,7.19,7.16,6.92,7.09,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-12,EST-116,10mo EGB,B,Educación Física,8.34,7.18,8.70,8.07,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-116,10mo EGB,B,Estudios Sociales,5.94,6.09,7.31,6.45,sube,1,0,entrega_tardia_olvido|promedio_bajo|pendientes,0,0,informativo,ninguna
+DOC-10,EST-116,10mo EGB,B,Inglés,7.12,7.76,7.08,7.32,estable,1,0,tarea_no_entregada,3,0,abierto,ninguna
+DOC-04,EST-116,10mo EGB,B,Lengua y Literatura,8.52,8.50,7.85,8.29,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-116,10mo EGB,B,Matemática,5.27,7.27,6.65,6.40,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-117,10mo EGB,B,Ciencias Naturales,6.21,6.02,5.66,5.96,baja,0,2,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-117,10mo EGB,B,Educación Cultural y Artística,7.17,6.03,7.06,6.75,estable,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-12,EST-117,10mo EGB,B,Educación Física,6.31,7.43,6.71,6.82,estable,1,2,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-08,EST-117,10mo EGB,B,Estudios Sociales,6.18,6.57,5.11,5.95,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-117,10mo EGB,B,Inglés,5.06,6.89,6.50,6.15,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-117,10mo EGB,B,Lengua y Literatura,6.63,4.33,5.05,5.34,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-117,10mo EGB,B,Matemática,5.60,5.26,5.52,5.46,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-06,EST-118,10mo EGB,B,Ciencias Naturales,3.62,4.03,5.66,4.44,sube,2,0,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-118,10mo EGB,B,Educación Cultural y Artística,6.68,7.11,6.73,6.84,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-118,10mo EGB,B,Educación Física,6.17,5.75,5.89,5.94,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-118,10mo EGB,B,Estudios Sociales,5.99,6.44,6.97,6.47,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-118,10mo EGB,B,Inglés,6.69,6.97,7.16,6.94,estable,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-04,EST-118,10mo EGB,B,Lengua y Literatura,5.81,5.84,5.04,5.56,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-118,10mo EGB,B,Matemática,7.50,7.15,7.39,7.35,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-06,EST-119,10mo EGB,B,Ciencias Naturales,9.77,8.86,9.10,9.24,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-119,10mo EGB,B,Educación Cultural y Artística,8.82,8.61,8.36,8.60,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-119,10mo EGB,B,Educación Física,9.37,9.67,9.65,9.56,estable,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-119,10mo EGB,B,Estudios Sociales,8.09,7.70,8.10,7.96,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-10,EST-119,10mo EGB,B,Inglés,6.64,6.71,7.14,6.83,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-04,EST-119,10mo EGB,B,Lengua y Literatura,8.98,9.70,8.73,9.14,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-119,10mo EGB,B,Matemática,9.24,7.22,9.10,8.52,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-120,10mo EGB,B,Ciencias Naturales,6.37,7.84,5.85,6.69,baja,1,3,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-14,EST-120,10mo EGB,B,Educación Cultural y Artística,6.38,7.34,6.94,6.89,sube,0,3,nota_baja|promedio_bajo|faltas_reiteradas,4,0,abierto,ninguna
+DOC-12,EST-120,10mo EGB,B,Educación Física,6.65,6.03,5.15,5.94,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-120,10mo EGB,B,Estudios Sociales,5.77,6.01,6.66,6.15,sube,1,0,nota_baja|tarea_no_entregada|promedio_bajo,8,0,vencido,escalar
+DOC-10,EST-120,10mo EGB,B,Inglés,7.21,7.53,5.98,6.91,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-120,10mo EGB,B,Lengua y Literatura,6.43,7.38,6.26,6.69,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,7,0,vencido,escalar
+DOC-02,EST-120,10mo EGB,B,Matemática,6.38,6.17,4.86,5.80,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-05,EST-121,1ro BGU,A,Ciencias Naturales,7.03,6.70,6.30,6.68,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-13,EST-121,1ro BGU,A,Educación Cultural y Artística,6.15,3.96,4.52,4.88,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-121,1ro BGU,A,Educación Física,7.10,6.77,8.13,7.33,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-121,1ro BGU,A,Estudios Sociales,6.57,7.30,7.40,7.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-121,1ro BGU,A,Inglés,7.27,6.33,6.56,6.72,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-121,1ro BGU,A,Lengua y Literatura,6.88,6.49,6.62,6.66,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-01,EST-121,1ro BGU,A,Matemática,6.70,4.67,5.70,5.69,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-122,1ro BGU,A,Ciencias Naturales,6.40,8.37,7.81,7.53,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-122,1ro BGU,A,Educación Cultural y Artística,6.35,5.93,7.04,6.44,sube,0,1,entrega_tardia_olvido|promedio_bajo,0,0,informativo,ninguna
+DOC-11,EST-122,1ro BGU,A,Educación Física,6.98,7.04,6.74,6.92,estable,2,2,nota_baja|tarea_no_entregada|promedio_bajo,10,0,vencido,escalar
+DOC-07,EST-122,1ro BGU,A,Estudios Sociales,5.64,6.08,5.15,5.62,estable,1,3,nota_baja|promedio_bajo|pendientes|faltas_reiteradas,4,0,abierto,ninguna
+DOC-09,EST-122,1ro BGU,A,Inglés,6.73,7.35,7.58,7.22,sube,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-122,1ro BGU,A,Lengua y Literatura,7.15,7.17,6.74,7.02,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-01,EST-122,1ro BGU,A,Matemática,6.72,6.41,7.72,6.95,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-05,EST-123,1ro BGU,A,Ciencias Naturales,6.21,7.62,7.39,7.07,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-123,1ro BGU,A,Educación Cultural y Artística,10.00,10.00,9.19,9.73,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-123,1ro BGU,A,Educación Física,6.99,6.28,5.54,6.27,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-123,1ro BGU,A,Estudios Sociales,9.15,8.02,6.68,7.95,baja,1,0,nota_baja|tarea_no_entregada|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-123,1ro BGU,A,Inglés,6.04,6.29,6.61,6.31,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-123,1ro BGU,A,Lengua y Literatura,8.38,6.38,8.40,7.72,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-123,1ro BGU,A,Matemática,8.42,8.00,8.64,8.35,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-124,1ro BGU,A,Ciencias Naturales,5.30,5.81,6.60,5.90,sube,1,0,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-124,1ro BGU,A,Educación Cultural y Artística,5.49,5.41,6.84,5.91,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-11,EST-124,1ro BGU,A,Educación Física,5.89,5.61,5.88,5.79,estable,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-07,EST-124,1ro BGU,A,Estudios Sociales,5.87,5.67,5.12,5.55,baja,0,3,nota_baja|promedio_bajo|tendencia_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-09,EST-124,1ro BGU,A,Inglés,6.33,6.53,6.38,6.41,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-124,1ro BGU,A,Lengua y Literatura,6.19,6.90,7.31,6.80,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-01,EST-124,1ro BGU,A,Matemática,5.54,5.10,6.20,5.61,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-125,1ro BGU,A,Ciencias Naturales,5.24,5.39,4.77,5.13,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-125,1ro BGU,A,Educación Cultural y Artística,5.80,4.56,5.59,5.32,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-11,EST-125,1ro BGU,A,Educación Física,6.93,4.90,6.69,6.17,estable,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-07,EST-125,1ro BGU,A,Estudios Sociales,6.75,5.83,5.53,6.04,baja,1,1,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-09,EST-125,1ro BGU,A,Inglés,5.37,5.07,5.82,5.42,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-125,1ro BGU,A,Lengua y Literatura,4.79,4.90,6.04,5.24,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-125,1ro BGU,A,Matemática,4.55,5.77,6.00,5.44,sube,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-05,EST-126,1ro BGU,A,Ciencias Naturales,9.86,9.95,8.00,9.27,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-126,1ro BGU,A,Educación Cultural y Artística,6.81,7.42,8.05,7.43,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-126,1ro BGU,A,Educación Física,7.83,8.10,7.05,7.66,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-126,1ro BGU,A,Estudios Sociales,7.45,7.68,7.12,7.42,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-126,1ro BGU,A,Inglés,7.91,8.18,7.63,7.91,estable,1,0,entrega_tardia_olvido|pendientes,0,0,informativo,ninguna
+DOC-03,EST-126,1ro BGU,A,Lengua y Literatura,9.44,8.49,10.00,9.31,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-126,1ro BGU,A,Matemática,7.19,7.44,8.03,7.55,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-127,1ro BGU,A,Ciencias Naturales,5.30,5.11,4.55,4.99,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-127,1ro BGU,A,Educación Cultural y Artística,5.51,5.89,4.67,5.36,baja,0,2,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-127,1ro BGU,A,Educación Física,4.01,3.56,4.38,3.98,estable,4,2,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-07,EST-127,1ro BGU,A,Estudios Sociales,5.88,7.19,4.66,5.91,baja,1,3,nota_baja|promedio_bajo|tendencia_baja|pendientes|faltas_reiteradas,4,0,abierto,ninguna
+DOC-09,EST-127,1ro BGU,A,Inglés,4.39,5.89,4.79,5.02,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-127,1ro BGU,A,Lengua y Literatura,5.00,5.09,4.87,4.99,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-127,1ro BGU,A,Matemática,3.10,3.44,3.03,3.19,estable,0,1,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-128,1ro BGU,A,Ciencias Naturales,6.45,8.02,8.32,7.60,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-13,EST-128,1ro BGU,A,Educación Cultural y Artística,6.26,7.30,6.13,6.56,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-128,1ro BGU,A,Educación Física,8.31,7.93,7.95,8.06,estable,0,2,,0,0,sin_caso,ninguna
+DOC-07,EST-128,1ro BGU,A,Estudios Sociales,8.86,8.96,7.25,8.36,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-128,1ro BGU,A,Inglés,6.09,6.18,5.46,5.91,baja,0,2,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-128,1ro BGU,A,Lengua y Literatura,6.95,5.76,6.04,6.25,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-01,EST-128,1ro BGU,A,Matemática,8.27,7.47,6.55,7.43,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-129,1ro BGU,A,Ciencias Naturales,7.43,7.97,6.75,7.38,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-129,1ro BGU,A,Educación Cultural y Artística,8.54,7.94,9.94,8.81,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-129,1ro BGU,A,Educación Física,6.45,7.00,7.09,6.85,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-129,1ro BGU,A,Estudios Sociales,7.60,7.36,8.14,7.70,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-129,1ro BGU,A,Inglés,9.03,8.59,8.11,8.58,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-129,1ro BGU,A,Lengua y Literatura,7.79,7.00,8.84,7.88,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-129,1ro BGU,A,Matemática,8.11,6.69,7.74,7.51,estable,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-130,1ro BGU,A,Ciencias Naturales,6.49,8.23,8.46,7.73,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-130,1ro BGU,A,Educación Cultural y Artística,7.40,7.95,9.01,8.12,sube,0,1,,0,0,sin_caso,ninguna
+DOC-11,EST-130,1ro BGU,A,Educación Física,8.35,8.69,9.39,8.81,sube,0,2,,0,0,sin_caso,ninguna
+DOC-07,EST-130,1ro BGU,A,Estudios Sociales,8.30,8.84,8.56,8.57,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-130,1ro BGU,A,Inglés,7.79,8.35,7.90,8.01,estable,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-130,1ro BGU,A,Lengua y Literatura,6.47,7.47,6.62,6.85,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,10,0,vencido,escalar
+DOC-01,EST-130,1ro BGU,A,Matemática,7.04,8.54,7.16,7.58,estable,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-131,1ro BGU,A,Ciencias Naturales,8.60,6.60,7.89,7.70,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-131,1ro BGU,A,Educación Cultural y Artística,6.44,6.08,7.52,6.68,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-11,EST-131,1ro BGU,A,Educación Física,7.68,6.92,6.18,6.93,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-131,1ro BGU,A,Estudios Sociales,7.00,6.25,5.17,6.14,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-131,1ro BGU,A,Inglés,7.44,7.04,8.15,7.54,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-03,EST-131,1ro BGU,A,Lengua y Literatura,7.09,7.09,6.19,6.79,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-131,1ro BGU,A,Matemática,8.07,8.59,7.67,8.11,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-132,1ro BGU,A,Ciencias Naturales,7.49,6.67,4.86,6.34,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-13,EST-132,1ro BGU,A,Educación Cultural y Artística,6.76,7.15,6.23,6.71,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-132,1ro BGU,A,Educación Física,8.01,7.81,6.77,7.53,baja,0,2,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-132,1ro BGU,A,Estudios Sociales,7.24,5.81,8.21,7.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-132,1ro BGU,A,Inglés,7.14,8.15,6.18,7.16,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-132,1ro BGU,A,Lengua y Literatura,7.41,7.88,8.11,7.80,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-132,1ro BGU,A,Matemática,7.48,7.19,5.47,6.71,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-133,1ro BGU,A,Ciencias Naturales,9.29,9.51,8.08,8.96,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-133,1ro BGU,A,Educación Cultural y Artística,7.44,8.34,8.18,7.99,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-133,1ro BGU,A,Educación Física,8.11,7.26,7.90,7.76,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-133,1ro BGU,A,Estudios Sociales,7.80,7.11,7.57,7.49,estable,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-133,1ro BGU,A,Inglés,9.40,9.37,8.59,9.12,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-133,1ro BGU,A,Lengua y Literatura,7.29,7.20,7.89,7.46,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-133,1ro BGU,A,Matemática,8.48,8.06,8.61,8.38,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-134,1ro BGU,A,Ciencias Naturales,9.06,7.43,8.37,8.29,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-134,1ro BGU,A,Educación Cultural y Artística,9.60,9.48,10.00,9.69,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-134,1ro BGU,A,Educación Física,7.61,7.01,6.05,6.89,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-07,EST-134,1ro BGU,A,Estudios Sociales,9.01,10.00,8.97,9.33,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-134,1ro BGU,A,Inglés,8.23,7.23,8.80,8.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-134,1ro BGU,A,Lengua y Literatura,7.48,7.08,6.91,7.16,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-134,1ro BGU,A,Matemática,8.16,8.68,7.90,8.25,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-135,1ro BGU,A,Ciencias Naturales,7.84,6.69,7.39,7.31,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-135,1ro BGU,A,Educación Cultural y Artística,7.48,8.29,7.84,7.87,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-135,1ro BGU,A,Educación Física,9.18,9.49,7.68,8.78,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-135,1ro BGU,A,Estudios Sociales,8.19,8.55,9.63,8.79,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-135,1ro BGU,A,Inglés,8.88,8.57,9.61,9.02,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-135,1ro BGU,A,Lengua y Literatura,9.40,7.55,8.00,8.32,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-135,1ro BGU,A,Matemática,8.12,7.83,7.59,7.85,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-136,1ro BGU,A,Ciencias Naturales,7.79,8.14,8.00,7.98,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-136,1ro BGU,A,Educación Cultural y Artística,6.82,6.77,7.44,7.01,sube,0,1,,0,0,sin_caso,ninguna
+DOC-11,EST-136,1ro BGU,A,Educación Física,6.43,8.11,7.56,7.37,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-136,1ro BGU,A,Estudios Sociales,6.39,5.73,7.59,6.57,sube,0,3,promedio_bajo|faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-09,EST-136,1ro BGU,A,Inglés,7.73,6.08,6.93,6.91,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-136,1ro BGU,A,Lengua y Literatura,7.24,6.04,6.88,6.72,estable,1,0,nota_baja|entrega_tardia_olvido|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-136,1ro BGU,A,Matemática,8.72,8.29,8.55,8.52,estable,0,2,,0,0,sin_caso,ninguna
+DOC-05,EST-137,1ro BGU,A,Ciencias Naturales,7.18,8.11,8.41,7.90,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-137,1ro BGU,A,Educación Cultural y Artística,7.33,8.49,7.98,7.93,sube,0,2,,0,0,sin_caso,ninguna
+DOC-11,EST-137,1ro BGU,A,Educación Física,6.40,6.92,6.19,6.50,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-07,EST-137,1ro BGU,A,Estudios Sociales,7.71,8.79,8.31,8.27,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-137,1ro BGU,A,Inglés,7.79,8.88,7.27,7.98,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-137,1ro BGU,A,Lengua y Literatura,6.31,8.69,6.17,7.06,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-01,EST-137,1ro BGU,A,Matemática,7.31,8.32,7.36,7.66,estable,0,2,,0,0,sin_caso,ninguna
+DOC-05,EST-138,1ro BGU,A,Ciencias Naturales,9.58,9.39,10.00,9.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-138,1ro BGU,A,Educación Cultural y Artística,9.62,10.00,9.55,9.72,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-11,EST-138,1ro BGU,A,Educación Física,8.11,8.80,8.13,8.35,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-138,1ro BGU,A,Estudios Sociales,9.31,8.42,9.93,9.22,sube,1,1,pendientes,0,0,sin_caso,ninguna
+DOC-09,EST-138,1ro BGU,A,Inglés,8.89,8.62,9.70,9.07,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-138,1ro BGU,A,Lengua y Literatura,9.23,10.00,10.00,9.74,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-138,1ro BGU,A,Matemática,8.99,8.55,8.46,8.67,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-139,1ro BGU,A,Ciencias Naturales,7.85,8.48,8.88,8.40,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-139,1ro BGU,A,Educación Cultural y Artística,6.65,7.65,7.05,7.12,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-139,1ro BGU,A,Educación Física,8.55,8.42,7.29,8.09,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-139,1ro BGU,A,Estudios Sociales,7.13,8.60,7.03,7.59,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-139,1ro BGU,A,Inglés,7.45,7.24,7.88,7.52,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-03,EST-139,1ro BGU,A,Lengua y Literatura,9.91,7.55,7.61,8.36,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-139,1ro BGU,A,Matemática,8.36,8.14,9.33,8.61,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-140,1ro BGU,A,Ciencias Naturales,8.44,7.22,7.76,7.81,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-140,1ro BGU,A,Educación Cultural y Artística,8.26,6.00,8.18,7.48,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-140,1ro BGU,A,Educación Física,8.47,8.79,8.17,8.48,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-140,1ro BGU,A,Estudios Sociales,8.24,8.22,8.17,8.21,estable,0,1,,0,0,sin_caso,ninguna
+DOC-09,EST-140,1ro BGU,A,Inglés,8.07,7.83,7.63,7.84,estable,0,2,,0,0,sin_caso,ninguna
+DOC-03,EST-140,1ro BGU,A,Lengua y Literatura,8.16,9.06,9.43,8.88,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-01,EST-140,1ro BGU,A,Matemática,8.82,8.13,8.62,8.52,estable,0,2,,0,0,sin_caso,ninguna
+DOC-06,EST-141,1ro BGU,B,Ciencias Naturales,7.76,8.04,7.11,7.64,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-141,1ro BGU,B,Educación Cultural y Artística,6.04,6.08,7.24,6.45,sube,1,2,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-12,EST-141,1ro BGU,B,Educación Física,6.14,6.64,5.89,6.22,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-141,1ro BGU,B,Estudios Sociales,6.53,6.28,7.36,6.72,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-10,EST-141,1ro BGU,B,Inglés,6.89,6.47,6.80,6.72,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-141,1ro BGU,B,Lengua y Literatura,6.11,8.69,7.95,7.58,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-141,1ro BGU,B,Matemática,6.29,6.96,6.58,6.61,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-142,1ro BGU,B,Ciencias Naturales,8.11,7.90,7.64,7.88,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-142,1ro BGU,B,Educación Cultural y Artística,7.09,7.84,7.30,7.41,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-142,1ro BGU,B,Educación Física,6.61,5.67,6.65,6.31,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-142,1ro BGU,B,Estudios Sociales,7.88,6.21,7.02,7.04,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-142,1ro BGU,B,Inglés,5.80,8.79,6.78,7.12,sube,0,0,nota_baja,4,0,abierto,ninguna
+DOC-04,EST-142,1ro BGU,B,Lengua y Literatura,7.11,6.48,6.90,6.83,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-142,1ro BGU,B,Matemática,7.01,7.69,8.13,7.61,sube,1,0,tarea_no_entregada,6,0,vencido,escalar
+DOC-06,EST-143,1ro BGU,B,Ciencias Naturales,6.64,6.74,7.25,6.88,sube,1,0,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-14,EST-143,1ro BGU,B,Educación Cultural y Artística,5.91,6.29,7.02,6.41,sube,1,0,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-12,EST-143,1ro BGU,B,Educación Física,8.50,6.53,7.77,7.60,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-143,1ro BGU,B,Estudios Sociales,7.83,8.37,7.76,7.99,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-143,1ro BGU,B,Inglés,7.86,6.73,6.91,7.17,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-143,1ro BGU,B,Lengua y Literatura,8.63,9.10,7.83,8.52,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-143,1ro BGU,B,Matemática,7.44,7.82,8.14,7.80,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-06,EST-144,1ro BGU,B,Ciencias Naturales,8.18,8.06,9.17,8.47,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-144,1ro BGU,B,Educación Cultural y Artística,9.14,9.75,7.49,8.79,baja,1,0,tendencia_baja|pendientes,0,0,sin_caso,ninguna
+DOC-12,EST-144,1ro BGU,B,Educación Física,8.38,10.00,9.05,9.14,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-144,1ro BGU,B,Estudios Sociales,10.00,9.27,10.00,9.76,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-144,1ro BGU,B,Inglés,9.61,10.00,9.64,9.75,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-144,1ro BGU,B,Lengua y Literatura,8.90,8.48,9.51,8.96,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-144,1ro BGU,B,Matemática,8.87,7.43,9.07,8.46,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-145,1ro BGU,B,Ciencias Naturales,6.64,7.15,6.93,6.91,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-145,1ro BGU,B,Educación Cultural y Artística,6.42,6.81,7.13,6.79,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-12,EST-145,1ro BGU,B,Educación Física,9.23,8.42,8.62,8.76,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-145,1ro BGU,B,Estudios Sociales,6.93,7.53,7.00,7.15,estable,1,1,pendientes,0,0,sin_caso,ninguna
+DOC-10,EST-145,1ro BGU,B,Inglés,8.14,8.44,8.17,8.25,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-145,1ro BGU,B,Lengua y Literatura,6.73,7.00,6.58,6.77,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-145,1ro BGU,B,Matemática,6.78,6.66,7.18,6.87,estable,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-06,EST-146,1ro BGU,B,Ciencias Naturales,9.44,8.76,8.98,9.06,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-146,1ro BGU,B,Educación Cultural y Artística,7.98,7.30,9.22,8.17,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-146,1ro BGU,B,Educación Física,7.86,7.34,8.03,7.74,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-08,EST-146,1ro BGU,B,Estudios Sociales,7.24,7.43,7.42,7.36,estable,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-146,1ro BGU,B,Inglés,7.03,7.47,7.19,7.23,estable,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-146,1ro BGU,B,Lengua y Literatura,9.35,8.52,8.19,8.69,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-146,1ro BGU,B,Matemática,7.30,8.48,8.28,8.02,sube,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-147,1ro BGU,B,Ciencias Naturales,6.80,6.75,6.70,6.75,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-14,EST-147,1ro BGU,B,Educación Cultural y Artística,7.07,6.75,7.28,7.03,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-147,1ro BGU,B,Educación Física,8.50,8.51,8.84,8.62,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-147,1ro BGU,B,Estudios Sociales,8.77,8.06,8.16,8.33,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-147,1ro BGU,B,Inglés,7.54,6.31,8.26,7.37,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-147,1ro BGU,B,Lengua y Literatura,9.38,10.00,8.76,9.38,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-147,1ro BGU,B,Matemática,8.18,7.77,7.67,7.87,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-148,1ro BGU,B,Ciencias Naturales,7.14,8.94,7.56,7.88,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-148,1ro BGU,B,Educación Cultural y Artística,6.62,7.62,6.71,6.98,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-148,1ro BGU,B,Educación Física,7.60,6.67,9.76,8.01,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-148,1ro BGU,B,Estudios Sociales,9.17,8.34,8.12,8.54,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-148,1ro BGU,B,Inglés,8.50,8.21,7.42,8.04,baja,0,0,entrega_tardia_olvido|tendencia_baja,0,0,informativo,ninguna
+DOC-04,EST-148,1ro BGU,B,Lengua y Literatura,7.22,7.27,7.35,7.28,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-148,1ro BGU,B,Matemática,8.52,8.24,6.66,7.81,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-149,1ro BGU,B,Ciencias Naturales,5.99,8.01,7.26,7.09,sube,1,0,tarea_no_entregada,2,0,abierto,ninguna
+DOC-14,EST-149,1ro BGU,B,Educación Cultural y Artística,8.60,8.43,8.75,8.59,estable,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-149,1ro BGU,B,Educación Física,6.85,7.34,7.70,7.30,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-149,1ro BGU,B,Estudios Sociales,9.26,9.56,8.34,9.05,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-149,1ro BGU,B,Inglés,7.74,7.30,7.60,7.55,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-149,1ro BGU,B,Lengua y Literatura,7.21,7.06,6.30,6.86,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-149,1ro BGU,B,Matemática,8.39,8.07,6.71,7.72,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-150,1ro BGU,B,Ciencias Naturales,7.31,7.03,8.64,7.66,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-150,1ro BGU,B,Educación Cultural y Artística,9.43,9.74,8.05,9.07,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-150,1ro BGU,B,Educación Física,8.10,7.32,7.88,7.77,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-150,1ro BGU,B,Estudios Sociales,7.31,9.44,7.61,8.12,estable,0,1,,0,0,sin_caso,ninguna
+DOC-10,EST-150,1ro BGU,B,Inglés,6.89,6.94,6.52,6.78,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-150,1ro BGU,B,Lengua y Literatura,6.79,7.42,8.31,7.51,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-150,1ro BGU,B,Matemática,7.40,8.56,8.54,8.17,sube,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-151,1ro BGU,B,Ciencias Naturales,7.98,7.89,7.07,7.65,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-151,1ro BGU,B,Educación Cultural y Artística,7.04,5.97,6.96,6.66,estable,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-151,1ro BGU,B,Educación Física,9.72,8.79,7.64,8.72,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-151,1ro BGU,B,Estudios Sociales,8.65,6.27,7.40,7.44,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-151,1ro BGU,B,Inglés,8.07,7.77,9.40,8.41,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-151,1ro BGU,B,Lengua y Literatura,8.60,7.58,8.60,8.26,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-02,EST-151,1ro BGU,B,Matemática,8.16,7.36,7.78,7.77,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-152,1ro BGU,B,Ciencias Naturales,7.14,7.82,6.55,7.17,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-152,1ro BGU,B,Educación Cultural y Artística,8.46,8.65,7.97,8.36,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-152,1ro BGU,B,Educación Física,6.29,7.81,8.75,7.62,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-152,1ro BGU,B,Estudios Sociales,7.77,8.43,7.31,7.84,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-152,1ro BGU,B,Inglés,6.70,8.05,7.52,7.42,sube,0,2,,0,0,sin_caso,ninguna
+DOC-04,EST-152,1ro BGU,B,Lengua y Literatura,8.12,8.88,9.88,8.96,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-152,1ro BGU,B,Matemática,7.21,6.93,7.11,7.08,estable,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-153,1ro BGU,B,Ciencias Naturales,5.37,6.20,4.76,5.44,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-153,1ro BGU,B,Educación Cultural y Artística,3.60,4.41,4.20,4.07,sube,2,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-12,EST-153,1ro BGU,B,Educación Física,4.72,5.02,4.17,4.64,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-153,1ro BGU,B,Estudios Sociales,4.80,4.79,5.54,5.04,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-153,1ro BGU,B,Inglés,4.06,5.30,3.66,4.34,estable,2,3,nota_baja|tarea_no_entregada|promedio_bajo|faltas_reiteradas,6,0,vencido,escalar
+DOC-04,EST-153,1ro BGU,B,Lengua y Literatura,5.51,4.76,4.99,5.09,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-02,EST-153,1ro BGU,B,Matemática,4.53,6.21,5.42,5.39,sube,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-06,EST-154,1ro BGU,B,Ciencias Naturales,9.54,7.45,9.76,8.92,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-14,EST-154,1ro BGU,B,Educación Cultural y Artística,7.13,6.98,6.97,7.03,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-12,EST-154,1ro BGU,B,Educación Física,8.69,9.14,10.00,9.28,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-154,1ro BGU,B,Estudios Sociales,8.12,8.79,7.42,8.11,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-154,1ro BGU,B,Inglés,7.35,7.28,5.72,6.78,baja,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-154,1ro BGU,B,Lengua y Literatura,7.73,8.35,7.16,7.75,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-154,1ro BGU,B,Matemática,6.72,7.75,6.41,6.96,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-06,EST-155,1ro BGU,B,Ciencias Naturales,6.20,6.00,7.30,6.50,sube,1,0,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-14,EST-155,1ro BGU,B,Educación Cultural y Artística,9.02,9.04,8.65,8.90,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-155,1ro BGU,B,Educación Física,9.95,10.00,8.65,9.53,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-155,1ro BGU,B,Estudios Sociales,7.48,8.92,8.48,8.29,sube,0,2,,0,0,sin_caso,ninguna
+DOC-10,EST-155,1ro BGU,B,Inglés,7.51,7.79,7.99,7.76,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-04,EST-155,1ro BGU,B,Lengua y Literatura,8.31,8.01,8.85,8.39,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-155,1ro BGU,B,Matemática,5.67,8.52,7.03,7.07,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-156,1ro BGU,B,Ciencias Naturales,7.38,6.88,7.17,7.14,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-14,EST-156,1ro BGU,B,Educación Cultural y Artística,7.20,8.29,7.19,7.56,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-156,1ro BGU,B,Educación Física,8.79,8.71,8.10,8.53,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-156,1ro BGU,B,Estudios Sociales,8.08,9.14,9.10,8.77,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-156,1ro BGU,B,Inglés,5.92,6.19,7.00,6.37,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-04,EST-156,1ro BGU,B,Lengua y Literatura,6.69,6.85,7.54,7.03,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-156,1ro BGU,B,Matemática,7.85,7.74,7.21,7.60,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-157,1ro BGU,B,Ciencias Naturales,8.42,8.88,9.06,8.79,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-157,1ro BGU,B,Educación Cultural y Artística,10.00,9.74,10.00,9.91,estable,0,2,,0,0,sin_caso,ninguna
+DOC-12,EST-157,1ro BGU,B,Educación Física,9.20,8.69,9.50,9.13,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-08,EST-157,1ro BGU,B,Estudios Sociales,8.09,9.01,8.69,8.60,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-10,EST-157,1ro BGU,B,Inglés,8.46,8.76,8.20,8.47,estable,0,2,,0,0,sin_caso,ninguna
+DOC-04,EST-157,1ro BGU,B,Lengua y Literatura,7.97,9.75,10.00,9.24,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-157,1ro BGU,B,Matemática,9.69,9.89,8.90,9.49,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-158,1ro BGU,B,Ciencias Naturales,7.23,7.26,6.24,6.91,baja,2,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,6,0,vencido,escalar
+DOC-14,EST-158,1ro BGU,B,Educación Cultural y Artística,6.52,8.20,7.06,7.26,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-158,1ro BGU,B,Educación Física,6.58,7.24,6.75,6.86,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-158,1ro BGU,B,Estudios Sociales,6.42,6.78,6.72,6.64,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-158,1ro BGU,B,Inglés,6.13,6.04,6.95,6.37,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-158,1ro BGU,B,Lengua y Literatura,8.23,6.91,7.35,7.50,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-158,1ro BGU,B,Matemática,6.61,7.38,8.37,7.45,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-159,1ro BGU,B,Ciencias Naturales,4.21,4.38,6.31,4.97,sube,2,0,nota_baja|tarea_no_entregada|promedio_bajo,7,0,vencido,escalar
+DOC-14,EST-159,1ro BGU,B,Educación Cultural y Artística,6.34,5.74,5.25,5.78,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-12,EST-159,1ro BGU,B,Educación Física,4.56,3.96,2.05,3.52,baja,2,2,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-08,EST-159,1ro BGU,B,Estudios Sociales,4.63,6.15,6.31,5.70,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-159,1ro BGU,B,Inglés,4.71,5.30,4.99,5.00,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-159,1ro BGU,B,Lengua y Literatura,4.43,3.84,4.17,4.15,estable,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-02,EST-159,1ro BGU,B,Matemática,5.44,6.08,5.22,5.58,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-160,1ro BGU,B,Ciencias Naturales,7.85,7.67,7.82,7.78,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-160,1ro BGU,B,Educación Cultural y Artística,7.84,6.74,7.73,7.44,estable,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-160,1ro BGU,B,Educación Física,6.19,6.83,6.58,6.53,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-160,1ro BGU,B,Estudios Sociales,8.46,8.95,6.68,8.03,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-160,1ro BGU,B,Inglés,7.24,6.58,7.13,6.98,estable,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-04,EST-160,1ro BGU,B,Lengua y Literatura,7.38,7.72,5.83,6.98,baja,2,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-02,EST-160,1ro BGU,B,Matemática,8.60,7.89,9.51,8.67,sube,1,0,tarea_no_entregada,2,0,abierto,ninguna
+DOC-05,EST-161,2do BGU,A,Ciencias Naturales,6.33,7.22,7.19,6.91,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-13,EST-161,2do BGU,A,Educación Cultural y Artística,7.77,7.39,7.87,7.68,estable,1,2,tarea_no_entregada,5,0,abierto,ninguna
+DOC-11,EST-161,2do BGU,A,Educación Física,5.87,6.81,6.14,6.27,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-07,EST-161,2do BGU,A,Estudios Sociales,6.90,7.05,5.71,6.55,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-09,EST-161,2do BGU,A,Inglés,5.95,5.24,5.38,5.52,baja,2,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-03,EST-161,2do BGU,A,Lengua y Literatura,4.68,5.94,6.42,5.68,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-161,2do BGU,A,Matemática,6.09,5.88,7.33,6.43,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-05,EST-162,2do BGU,A,Ciencias Naturales,9.03,8.10,9.21,8.78,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-162,2do BGU,A,Educación Cultural y Artística,7.36,8.24,7.38,7.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-162,2do BGU,A,Educación Física,8.82,8.77,9.52,9.04,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-07,EST-162,2do BGU,A,Estudios Sociales,8.40,7.85,8.23,8.16,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-162,2do BGU,A,Inglés,10.00,9.48,8.74,9.41,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-162,2do BGU,A,Lengua y Literatura,8.05,8.51,7.29,7.95,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-162,2do BGU,A,Matemática,7.34,6.96,7.34,7.21,estable,0,2,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-05,EST-163,2do BGU,A,Ciencias Naturales,4.46,5.75,5.75,5.32,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-163,2do BGU,A,Educación Cultural y Artística,6.88,6.40,8.53,7.27,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-11,EST-163,2do BGU,A,Educación Física,6.89,7.17,6.99,7.02,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-07,EST-163,2do BGU,A,Estudios Sociales,6.77,6.37,5.86,6.33,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-163,2do BGU,A,Inglés,7.00,7.50,6.88,7.13,estable,0,1,nota_baja,4,0,abierto,ninguna
+DOC-03,EST-163,2do BGU,A,Lengua y Literatura,8.15,6.42,7.67,7.41,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-163,2do BGU,A,Matemática,5.61,5.65,5.17,5.48,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-05,EST-164,2do BGU,A,Ciencias Naturales,6.76,7.19,7.83,7.26,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-164,2do BGU,A,Educación Cultural y Artística,6.21,6.34,5.73,6.09,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-11,EST-164,2do BGU,A,Educación Física,6.63,5.92,6.70,6.42,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-07,EST-164,2do BGU,A,Estudios Sociales,7.94,8.87,7.75,8.19,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-164,2do BGU,A,Inglés,7.30,7.61,7.48,7.46,estable,0,2,,0,0,sin_caso,ninguna
+DOC-03,EST-164,2do BGU,A,Lengua y Literatura,7.59,7.34,7.10,7.34,estable,0,2,,0,0,sin_caso,ninguna
+DOC-01,EST-164,2do BGU,A,Matemática,8.42,8.02,8.03,8.16,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-165,2do BGU,A,Ciencias Naturales,6.75,7.88,7.18,7.27,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-165,2do BGU,A,Educación Cultural y Artística,7.71,7.00,7.69,7.47,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-165,2do BGU,A,Educación Física,7.98,8.95,9.08,8.67,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-07,EST-165,2do BGU,A,Estudios Sociales,8.29,7.74,8.24,8.09,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-165,2do BGU,A,Inglés,6.76,7.31,8.12,7.40,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-165,2do BGU,A,Lengua y Literatura,6.97,8.46,8.68,8.04,sube,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-165,2do BGU,A,Matemática,8.53,8.27,7.53,8.11,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-166,2do BGU,A,Ciencias Naturales,8.52,8.06,7.40,7.99,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-166,2do BGU,A,Educación Cultural y Artística,8.44,8.87,7.32,8.21,baja,0,1,entrega_tardia_olvido|tendencia_baja,0,0,informativo,ninguna
+DOC-11,EST-166,2do BGU,A,Educación Física,7.83,7.62,9.11,8.19,sube,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-166,2do BGU,A,Estudios Sociales,8.69,7.83,7.82,8.11,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-166,2do BGU,A,Inglés,6.81,6.48,6.65,6.65,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-166,2do BGU,A,Lengua y Literatura,7.59,6.50,6.52,6.87,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-166,2do BGU,A,Matemática,8.32,8.83,8.41,8.52,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-167,2do BGU,A,Ciencias Naturales,8.92,8.26,7.55,8.24,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-167,2do BGU,A,Educación Cultural y Artística,7.74,7.98,6.19,7.30,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-167,2do BGU,A,Educación Física,8.53,8.52,8.79,8.61,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-167,2do BGU,A,Estudios Sociales,8.38,9.48,8.80,8.89,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-167,2do BGU,A,Inglés,8.14,8.82,8.85,8.60,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-167,2do BGU,A,Lengua y Literatura,10.00,9.55,10.00,9.85,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-167,2do BGU,A,Matemática,7.91,8.75,8.22,8.29,estable,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-168,2do BGU,A,Ciencias Naturales,7.29,7.56,7.88,7.58,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-168,2do BGU,A,Educación Cultural y Artística,7.89,7.42,6.92,7.41,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-11,EST-168,2do BGU,A,Educación Física,7.15,7.72,7.39,7.42,estable,1,1,tarea_no_entregada,2,0,abierto,ninguna
+DOC-07,EST-168,2do BGU,A,Estudios Sociales,8.30,8.02,9.56,8.63,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-168,2do BGU,A,Inglés,8.50,9.08,9.42,9.00,sube,0,2,,0,0,sin_caso,ninguna
+DOC-03,EST-168,2do BGU,A,Lengua y Literatura,7.96,8.82,7.85,8.21,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-168,2do BGU,A,Matemática,7.48,7.79,8.41,7.89,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-169,2do BGU,A,Ciencias Naturales,9.33,7.97,9.00,8.77,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-169,2do BGU,A,Educación Cultural y Artística,10.00,9.46,9.38,9.61,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-169,2do BGU,A,Educación Física,8.26,9.77,8.22,8.75,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-169,2do BGU,A,Estudios Sociales,9.38,8.67,8.62,8.89,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-169,2do BGU,A,Inglés,9.65,9.39,9.09,9.38,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-169,2do BGU,A,Lengua y Literatura,9.01,9.53,8.05,8.86,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-169,2do BGU,A,Matemática,10.00,10.00,9.19,9.73,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-170,2do BGU,A,Ciencias Naturales,6.33,6.79,6.69,6.60,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-13,EST-170,2do BGU,A,Educación Cultural y Artística,6.02,6.02,6.47,6.17,estable,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-11,EST-170,2do BGU,A,Educación Física,8.20,5.35,7.13,6.89,baja,0,0,promedio_bajo|tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-170,2do BGU,A,Estudios Sociales,7.53,6.56,6.43,6.84,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-170,2do BGU,A,Inglés,6.99,5.50,7.49,6.66,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-03,EST-170,2do BGU,A,Lengua y Literatura,7.49,6.54,7.50,7.18,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-170,2do BGU,A,Matemática,6.23,5.81,7.22,6.42,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-05,EST-171,2do BGU,A,Ciencias Naturales,8.40,7.77,6.29,7.49,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-171,2do BGU,A,Educación Cultural y Artística,6.32,8.51,6.09,6.97,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-171,2do BGU,A,Educación Física,9.77,9.28,8.62,9.22,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-171,2do BGU,A,Estudios Sociales,7.47,7.63,7.35,7.48,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-171,2do BGU,A,Inglés,9.20,8.28,7.91,8.46,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-171,2do BGU,A,Lengua y Literatura,7.91,7.51,8.13,7.85,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-171,2do BGU,A,Matemática,6.76,7.38,8.21,7.45,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-172,2do BGU,A,Ciencias Naturales,7.06,6.71,7.87,7.21,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-172,2do BGU,A,Educación Cultural y Artística,5.78,4.36,5.42,5.19,estable,0,1,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-172,2do BGU,A,Educación Física,6.69,5.19,6.38,6.09,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-07,EST-172,2do BGU,A,Estudios Sociales,4.40,7.60,5.70,5.90,sube,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-172,2do BGU,A,Inglés,7.38,5.73,6.45,6.52,baja,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-172,2do BGU,A,Lengua y Literatura,5.56,6.06,6.44,6.02,sube,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-01,EST-172,2do BGU,A,Matemática,6.92,6.80,6.44,6.72,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-173,2do BGU,A,Ciencias Naturales,10.00,9.71,8.47,9.39,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-173,2do BGU,A,Educación Cultural y Artística,9.44,8.79,8.67,8.97,baja,1,1,tarea_no_entregada|tendencia_baja,3,0,abierto,ninguna
+DOC-11,EST-173,2do BGU,A,Educación Física,8.39,9.78,8.77,8.98,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-173,2do BGU,A,Estudios Sociales,7.98,8.63,9.20,8.60,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-173,2do BGU,A,Inglés,9.45,8.82,8.19,8.82,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-173,2do BGU,A,Lengua y Literatura,9.82,10.00,9.23,9.68,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-173,2do BGU,A,Matemática,8.34,8.07,8.95,8.45,sube,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-174,2do BGU,A,Ciencias Naturales,9.46,7.56,8.92,8.65,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-174,2do BGU,A,Educación Cultural y Artística,10.00,10.00,9.98,9.99,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-174,2do BGU,A,Educación Física,9.91,9.67,9.28,9.62,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-174,2do BGU,A,Estudios Sociales,8.57,7.86,9.39,8.61,sube,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-174,2do BGU,A,Inglés,9.59,8.38,10.00,9.32,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-174,2do BGU,A,Lengua y Literatura,10.00,10.00,9.50,9.83,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-174,2do BGU,A,Matemática,9.77,9.87,9.35,9.66,estable,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-175,2do BGU,A,Ciencias Naturales,6.78,6.83,7.61,7.07,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-175,2do BGU,A,Educación Cultural y Artística,7.19,6.02,7.61,6.94,estable,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-11,EST-175,2do BGU,A,Educación Física,7.26,7.68,6.79,7.24,estable,0,1,nota_baja,4,0,abierto,ninguna
+DOC-07,EST-175,2do BGU,A,Estudios Sociales,7.18,6.88,6.50,6.85,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-175,2do BGU,A,Inglés,5.44,5.79,6.05,5.76,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-03,EST-175,2do BGU,A,Lengua y Literatura,6.54,5.16,7.34,6.35,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-01,EST-175,2do BGU,A,Matemática,6.89,7.69,7.24,7.27,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-176,2do BGU,A,Ciencias Naturales,7.63,7.95,7.70,7.76,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-176,2do BGU,A,Educación Cultural y Artística,8.72,8.12,7.57,8.14,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-176,2do BGU,A,Educación Física,9.01,7.77,7.48,8.09,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-176,2do BGU,A,Estudios Sociales,8.52,9.46,7.89,8.62,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-176,2do BGU,A,Inglés,9.42,9.98,10.00,9.80,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-176,2do BGU,A,Lengua y Literatura,7.56,8.12,7.50,7.73,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-176,2do BGU,A,Matemática,8.58,7.38,8.11,8.02,estable,1,2,pendientes,0,0,sin_caso,ninguna
+DOC-05,EST-177,2do BGU,A,Ciencias Naturales,6.82,7.15,6.25,6.74,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-177,2do BGU,A,Educación Cultural y Artística,5.38,6.82,7.16,6.45,sube,1,0,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-11,EST-177,2do BGU,A,Educación Física,6.54,6.10,7.97,6.87,sube,1,0,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-07,EST-177,2do BGU,A,Estudios Sociales,8.49,9.87,8.71,9.02,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-177,2do BGU,A,Inglés,6.69,7.02,9.63,7.78,sube,0,1,,0,0,sin_caso,ninguna
+DOC-03,EST-177,2do BGU,A,Lengua y Literatura,7.31,6.36,7.51,7.06,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-177,2do BGU,A,Matemática,5.98,9.01,6.85,7.28,sube,0,0,nota_baja,4,0,abierto,ninguna
+DOC-05,EST-178,2do BGU,A,Ciencias Naturales,4.26,4.90,4.76,4.64,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-178,2do BGU,A,Educación Cultural y Artística,5.58,6.02,4.92,5.51,baja,1,1,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,5,0,abierto,ninguna
+DOC-11,EST-178,2do BGU,A,Educación Física,4.21,5.18,4.60,4.66,estable,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-07,EST-178,2do BGU,A,Estudios Sociales,5.74,5.86,5.02,5.54,baja,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-178,2do BGU,A,Inglés,4.57,4.56,3.27,4.13,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-178,2do BGU,A,Lengua y Literatura,4.53,3.64,3.19,3.79,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-178,2do BGU,A,Matemática,4.47,4.45,6.03,4.98,sube,1,1,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-05,EST-179,2do BGU,A,Ciencias Naturales,8.37,9.15,8.71,8.74,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-179,2do BGU,A,Educación Cultural y Artística,9.00,8.40,8.60,8.67,estable,0,2,,0,0,sin_caso,ninguna
+DOC-11,EST-179,2do BGU,A,Educación Física,6.69,6.66,7.61,6.99,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-179,2do BGU,A,Estudios Sociales,8.49,8.43,8.83,8.58,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-179,2do BGU,A,Inglés,7.61,8.47,9.63,8.57,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-179,2do BGU,A,Lengua y Literatura,7.66,7.19,6.55,7.13,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-179,2do BGU,A,Matemática,7.49,8.21,8.55,8.08,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-180,2do BGU,A,Ciencias Naturales,5.97,5.55,6.42,5.98,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,9,0,vencido,escalar
+DOC-13,EST-180,2do BGU,A,Educación Cultural y Artística,6.16,6.43,6.72,6.44,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-180,2do BGU,A,Educación Física,6.45,6.37,6.15,6.32,estable,1,8,nota_baja|promedio_bajo|pendientes|faltas_reiteradas,4,0,abierto,ninguna
+DOC-07,EST-180,2do BGU,A,Estudios Sociales,8.13,7.35,8.15,7.88,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-180,2do BGU,A,Inglés,5.84,6.42,7.69,6.65,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-03,EST-180,2do BGU,A,Lengua y Literatura,5.98,8.04,6.47,6.83,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-01,EST-180,2do BGU,A,Matemática,6.97,6.72,6.92,6.87,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-181,2do BGU,B,Ciencias Naturales,9.41,9.01,8.50,8.97,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-181,2do BGU,B,Educación Cultural y Artística,7.73,8.49,8.29,8.17,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-181,2do BGU,B,Educación Física,7.30,7.81,7.53,7.55,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-181,2do BGU,B,Estudios Sociales,8.63,6.55,7.90,7.69,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-181,2do BGU,B,Inglés,7.71,7.77,6.71,7.40,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-181,2do BGU,B,Lengua y Literatura,8.64,7.77,6.96,7.79,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-181,2do BGU,B,Matemática,7.47,7.39,9.40,8.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-182,2do BGU,B,Ciencias Naturales,5.82,5.57,5.89,5.76,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-14,EST-182,2do BGU,B,Educación Cultural y Artística,5.96,5.38,5.90,5.75,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-182,2do BGU,B,Educación Física,5.40,4.95,5.33,5.23,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-08,EST-182,2do BGU,B,Estudios Sociales,5.34,5.33,5.94,5.54,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-10,EST-182,2do BGU,B,Inglés,7.14,7.43,6.35,6.97,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-182,2do BGU,B,Lengua y Literatura,7.19,6.70,6.42,6.77,baja,1,2,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-182,2do BGU,B,Matemática,7.43,5.27,5.67,6.12,baja,1,3,nota_baja|promedio_bajo|tendencia_baja|pendientes|faltas_reiteradas,4,0,abierto,ninguna
+DOC-06,EST-183,2do BGU,B,Ciencias Naturales,9.37,8.95,8.46,8.93,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-183,2do BGU,B,Educación Cultural y Artística,7.21,10.00,9.54,8.92,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-183,2do BGU,B,Educación Física,9.39,9.39,9.10,9.29,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-183,2do BGU,B,Estudios Sociales,9.71,9.81,10.00,9.84,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-183,2do BGU,B,Inglés,10.00,9.31,10.00,9.77,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-183,2do BGU,B,Lengua y Literatura,9.72,10.00,9.76,9.83,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-02,EST-183,2do BGU,B,Matemática,8.93,9.10,8.94,8.99,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-184,2do BGU,B,Ciencias Naturales,6.04,4.58,4.67,5.10,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-14,EST-184,2do BGU,B,Educación Cultural y Artística,5.54,6.92,5.87,6.11,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-184,2do BGU,B,Educación Física,7.14,7.01,7.81,7.32,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-184,2do BGU,B,Estudios Sociales,8.63,6.49,8.40,7.84,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-184,2do BGU,B,Inglés,7.50,8.92,8.34,8.25,sube,0,1,,0,0,sin_caso,ninguna
+DOC-04,EST-184,2do BGU,B,Lengua y Literatura,8.23,7.89,9.38,8.50,sube,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-184,2do BGU,B,Matemática,6.88,7.41,6.45,6.91,estable,0,3,nota_baja|promedio_bajo|faltas_reiteradas,4,0,abierto,ninguna
+DOC-06,EST-185,2do BGU,B,Ciencias Naturales,8.94,8.44,8.15,8.51,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-185,2do BGU,B,Educación Cultural y Artística,9.85,8.90,9.41,9.39,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-185,2do BGU,B,Educación Física,7.15,8.34,8.32,7.94,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-185,2do BGU,B,Estudios Sociales,9.93,8.40,9.65,9.33,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-185,2do BGU,B,Inglés,9.60,9.45,8.33,9.13,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-185,2do BGU,B,Lengua y Literatura,8.31,7.54,7.57,7.81,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-185,2do BGU,B,Matemática,7.07,7.62,7.33,7.34,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-186,2do BGU,B,Ciencias Naturales,6.10,7.60,5.40,6.37,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-186,2do BGU,B,Educación Cultural y Artística,7.87,6.78,8.29,7.65,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-186,2do BGU,B,Educación Física,7.44,7.83,8.74,8.00,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-186,2do BGU,B,Estudios Sociales,6.21,6.60,7.07,6.63,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-10,EST-186,2do BGU,B,Inglés,7.85,8.51,7.38,7.91,estable,1,0,tarea_no_entregada,4,0,abierto,ninguna
+DOC-04,EST-186,2do BGU,B,Lengua y Literatura,8.10,8.37,8.02,8.16,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-186,2do BGU,B,Matemática,6.80,5.91,7.48,6.73,sube,1,1,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-06,EST-187,2do BGU,B,Ciencias Naturales,6.08,6.09,4.97,5.71,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-14,EST-187,2do BGU,B,Educación Cultural y Artística,6.45,6.04,5.86,6.12,baja,2,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,7,0,vencido,escalar
+DOC-12,EST-187,2do BGU,B,Educación Física,7.93,6.64,6.13,6.90,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-187,2do BGU,B,Estudios Sociales,5.25,4.89,6.26,5.47,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-10,EST-187,2do BGU,B,Inglés,6.04,7.29,5.25,6.19,baja,1,2,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,9,0,vencido,escalar
+DOC-04,EST-187,2do BGU,B,Lengua y Literatura,4.52,4.70,5.95,5.06,sube,2,0,nota_baja|tarea_no_entregada|promedio_bajo,9,0,vencido,escalar
+DOC-02,EST-187,2do BGU,B,Matemática,4.65,4.37,4.10,4.37,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,8,0,vencido,escalar
+DOC-06,EST-188,2do BGU,B,Ciencias Naturales,10.00,10.00,9.56,9.85,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-188,2do BGU,B,Educación Cultural y Artística,8.48,9.07,9.00,8.85,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-12,EST-188,2do BGU,B,Educación Física,8.12,9.69,9.94,9.25,sube,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-188,2do BGU,B,Estudios Sociales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-188,2do BGU,B,Inglés,9.40,8.15,8.89,8.81,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-188,2do BGU,B,Lengua y Literatura,8.68,8.34,8.93,8.65,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-02,EST-188,2do BGU,B,Matemática,10.00,9.19,9.57,9.59,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-189,2do BGU,B,Ciencias Naturales,7.84,6.94,7.16,7.31,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-189,2do BGU,B,Educación Cultural y Artística,7.60,6.62,8.63,7.62,sube,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-189,2do BGU,B,Educación Física,7.50,6.41,7.48,7.13,estable,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-189,2do BGU,B,Estudios Sociales,7.53,7.09,6.87,7.16,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-189,2do BGU,B,Inglés,7.77,8.31,8.51,8.20,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-189,2do BGU,B,Lengua y Literatura,6.97,6.48,7.35,6.93,estable,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-02,EST-189,2do BGU,B,Matemática,6.74,5.88,7.51,6.71,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-06,EST-190,2do BGU,B,Ciencias Naturales,6.67,5.13,6.38,6.06,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-190,2do BGU,B,Educación Cultural y Artística,7.96,8.00,7.29,7.75,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-190,2do BGU,B,Educación Física,5.67,6.73,8.19,6.86,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-08,EST-190,2do BGU,B,Estudios Sociales,4.97,5.80,5.41,5.39,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-10,EST-190,2do BGU,B,Inglés,6.99,7.26,6.55,6.93,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-04,EST-190,2do BGU,B,Lengua y Literatura,6.98,6.54,8.04,7.19,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-190,2do BGU,B,Matemática,8.24,7.12,6.30,7.22,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-191,2do BGU,B,Ciencias Naturales,8.53,7.99,7.94,8.15,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-191,2do BGU,B,Educación Cultural y Artística,8.04,7.05,7.44,7.51,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-191,2do BGU,B,Educación Física,7.50,9.54,9.80,8.95,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-191,2do BGU,B,Estudios Sociales,9.56,8.41,10.00,9.32,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-10,EST-191,2do BGU,B,Inglés,8.56,8.33,8.84,8.58,estable,1,0,tarea_no_entregada|entrega_tardia_olvido,8,0,vencido,escalar
+DOC-04,EST-191,2do BGU,B,Lengua y Literatura,8.44,7.49,9.46,8.46,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-191,2do BGU,B,Matemática,9.86,8.27,8.90,9.01,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-192,2do BGU,B,Ciencias Naturales,6.50,7.38,6.96,6.95,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,5,0,abierto,ninguna
+DOC-14,EST-192,2do BGU,B,Educación Cultural y Artística,7.82,7.32,7.60,7.58,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-192,2do BGU,B,Educación Física,6.20,8.36,8.48,7.68,sube,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-192,2do BGU,B,Estudios Sociales,6.69,6.29,7.04,6.67,estable,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-10,EST-192,2do BGU,B,Inglés,7.05,6.15,6.01,6.40,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-192,2do BGU,B,Lengua y Literatura,6.56,7.72,7.75,7.34,sube,0,2,,0,0,sin_caso,ninguna
+DOC-02,EST-192,2do BGU,B,Matemática,8.37,8.31,7.81,8.16,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-193,2do BGU,B,Ciencias Naturales,10.00,7.95,10.00,9.32,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-193,2do BGU,B,Educación Cultural y Artística,9.92,8.63,7.99,8.85,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-193,2do BGU,B,Educación Física,10.00,9.46,9.87,9.78,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-193,2do BGU,B,Estudios Sociales,8.45,9.51,9.10,9.02,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-193,2do BGU,B,Inglés,9.67,8.40,9.68,9.25,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-193,2do BGU,B,Lengua y Literatura,8.72,8.13,7.18,8.01,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-193,2do BGU,B,Matemática,8.23,9.78,9.24,9.08,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-194,2do BGU,B,Ciencias Naturales,6.28,5.74,6.72,6.25,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-194,2do BGU,B,Educación Cultural y Artística,7.89,7.47,7.76,7.71,estable,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-194,2do BGU,B,Educación Física,7.61,6.60,7.34,7.18,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-08,EST-194,2do BGU,B,Estudios Sociales,7.24,6.57,6.37,6.73,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-10,EST-194,2do BGU,B,Inglés,7.14,8.21,8.08,7.81,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-04,EST-194,2do BGU,B,Lengua y Literatura,7.47,6.64,4.45,6.19,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-194,2do BGU,B,Matemática,7.17,7.41,6.25,6.94,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-195,2do BGU,B,Ciencias Naturales,9.32,9.25,7.97,8.85,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-195,2do BGU,B,Educación Cultural y Artística,7.28,7.42,7.88,7.53,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-195,2do BGU,B,Educación Física,7.41,7.30,8.75,7.82,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-195,2do BGU,B,Estudios Sociales,10.00,8.84,9.43,9.42,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-195,2do BGU,B,Inglés,7.39,9.04,8.77,8.40,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-195,2do BGU,B,Lengua y Literatura,8.44,8.39,8.34,8.39,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-195,2do BGU,B,Matemática,8.80,7.74,7.03,7.86,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-196,2do BGU,B,Ciencias Naturales,6.18,5.39,7.78,6.45,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-14,EST-196,2do BGU,B,Educación Cultural y Artística,7.85,8.28,8.65,8.26,sube,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-196,2do BGU,B,Educación Física,7.88,7.63,7.83,7.78,estable,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-196,2do BGU,B,Estudios Sociales,8.10,7.16,7.15,7.47,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-196,2do BGU,B,Inglés,7.13,6.24,6.22,6.53,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-196,2do BGU,B,Lengua y Literatura,7.09,6.67,6.70,6.82,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-196,2do BGU,B,Matemática,6.71,7.01,6.80,6.84,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-197,2do BGU,B,Ciencias Naturales,7.95,9.03,8.43,8.47,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-197,2do BGU,B,Educación Cultural y Artística,8.62,8.61,8.65,8.63,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-197,2do BGU,B,Educación Física,7.80,7.54,7.69,7.68,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-197,2do BGU,B,Estudios Sociales,8.53,9.73,8.60,8.95,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-10,EST-197,2do BGU,B,Inglés,8.53,7.26,9.11,8.30,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-197,2do BGU,B,Lengua y Literatura,9.36,9.46,10.00,9.61,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-197,2do BGU,B,Matemática,10.00,7.86,9.35,9.07,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-198,2do BGU,B,Ciencias Naturales,9.19,9.05,9.43,9.22,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-198,2do BGU,B,Educación Cultural y Artística,10.00,8.92,9.91,9.61,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-198,2do BGU,B,Educación Física,7.95,8.43,9.29,8.56,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-08,EST-198,2do BGU,B,Estudios Sociales,9.70,10.00,10.00,9.90,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-198,2do BGU,B,Inglés,9.90,10.00,10.00,9.97,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-198,2do BGU,B,Lengua y Literatura,10.00,10.00,10.00,10.00,estable,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-198,2do BGU,B,Matemática,7.48,8.54,8.26,8.09,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-199,2do BGU,B,Ciencias Naturales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-199,2do BGU,B,Educación Cultural y Artística,8.69,9.26,9.46,9.14,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-199,2do BGU,B,Educación Física,9.42,9.24,8.49,9.05,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-199,2do BGU,B,Estudios Sociales,9.04,10.00,9.21,9.42,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-199,2do BGU,B,Inglés,10.00,10.00,9.66,9.89,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-199,2do BGU,B,Lengua y Literatura,9.76,9.05,8.72,9.18,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-199,2do BGU,B,Matemática,9.40,10.00,10.00,9.80,sube,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-200,2do BGU,B,Ciencias Naturales,7.56,8.24,8.50,8.10,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-200,2do BGU,B,Educación Cultural y Artística,9.63,7.47,7.96,8.35,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-200,2do BGU,B,Educación Física,7.87,8.05,7.87,7.93,estable,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-200,2do BGU,B,Estudios Sociales,5.94,6.87,6.64,6.48,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-200,2do BGU,B,Inglés,7.40,7.57,5.96,6.98,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-04,EST-200,2do BGU,B,Lengua y Literatura,7.04,6.02,6.55,6.54,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-02,EST-200,2do BGU,B,Matemática,6.06,6.16,6.04,6.09,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-05,EST-201,3ro BGU,A,Ciencias Naturales,6.07,7.53,6.72,6.77,sube,1,3,nota_baja|promedio_bajo|pendientes|faltas_reiteradas,4,0,abierto,ninguna
+DOC-13,EST-201,3ro BGU,A,Educación Cultural y Artística,8.66,7.16,7.93,7.92,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-201,3ro BGU,A,Educación Física,7.64,8.08,7.03,7.58,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-201,3ro BGU,A,Estudios Sociales,7.36,6.40,7.21,6.99,estable,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-09,EST-201,3ro BGU,A,Inglés,6.08,7.47,9.06,7.54,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-201,3ro BGU,A,Lengua y Literatura,7.22,7.59,7.93,7.58,sube,0,2,,0,0,sin_caso,ninguna
+DOC-01,EST-201,3ro BGU,A,Matemática,8.64,8.28,8.87,8.60,estable,0,1,,0,0,sin_caso,ninguna
+DOC-05,EST-202,3ro BGU,A,Ciencias Naturales,7.03,7.06,9.26,7.78,sube,0,1,,0,0,sin_caso,ninguna
+DOC-13,EST-202,3ro BGU,A,Educación Cultural y Artística,7.96,7.73,6.40,7.36,baja,1,0,nota_baja|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-11,EST-202,3ro BGU,A,Educación Física,6.42,6.18,7.06,6.55,sube,0,2,promedio_bajo,0,0,sin_caso,ninguna
+DOC-07,EST-202,3ro BGU,A,Estudios Sociales,8.69,7.32,8.38,8.13,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-202,3ro BGU,A,Inglés,7.77,8.07,7.01,7.62,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-202,3ro BGU,A,Lengua y Literatura,7.02,6.62,8.45,7.36,sube,0,2,,0,0,sin_caso,ninguna
+DOC-01,EST-202,3ro BGU,A,Matemática,7.02,7.58,7.00,7.20,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-05,EST-203,3ro BGU,A,Ciencias Naturales,6.94,8.16,8.63,7.91,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-203,3ro BGU,A,Educación Cultural y Artística,7.69,8.94,8.64,8.42,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-203,3ro BGU,A,Educación Física,8.92,8.17,8.27,8.45,baja,1,0,tarea_no_entregada|tendencia_baja,2,0,abierto,ninguna
+DOC-07,EST-203,3ro BGU,A,Estudios Sociales,8.72,7.65,7.45,7.94,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-203,3ro BGU,A,Inglés,8.03,7.72,8.15,7.97,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-203,3ro BGU,A,Lengua y Literatura,8.66,6.94,9.11,8.24,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-203,3ro BGU,A,Matemática,7.97,7.24,8.32,7.84,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-204,3ro BGU,A,Ciencias Naturales,6.47,7.57,7.89,7.31,sube,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-204,3ro BGU,A,Educación Cultural y Artística,9.58,9.52,8.37,9.16,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-204,3ro BGU,A,Educación Física,8.33,9.00,8.99,8.77,sube,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-204,3ro BGU,A,Estudios Sociales,8.33,9.66,7.08,8.36,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-204,3ro BGU,A,Inglés,7.56,7.55,7.33,7.48,estable,1,0,tarea_no_entregada,8,0,vencido,escalar
+DOC-03,EST-204,3ro BGU,A,Lengua y Literatura,8.56,8.82,7.01,8.13,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-204,3ro BGU,A,Matemática,7.69,7.11,8.17,7.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-205,3ro BGU,A,Ciencias Naturales,7.77,7.82,7.37,7.65,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-205,3ro BGU,A,Educación Cultural y Artística,7.60,7.64,7.14,7.46,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-205,3ro BGU,A,Educación Física,6.36,6.54,5.97,6.29,estable,3,1,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-07,EST-205,3ro BGU,A,Estudios Sociales,6.57,6.52,5.92,6.34,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,9,0,vencido,escalar
+DOC-09,EST-205,3ro BGU,A,Inglés,8.31,7.33,5.43,7.02,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-205,3ro BGU,A,Lengua y Literatura,8.27,8.15,7.94,8.12,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-205,3ro BGU,A,Matemática,7.80,8.80,9.43,8.68,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-206,3ro BGU,A,Ciencias Naturales,8.01,6.72,7.93,7.55,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-206,3ro BGU,A,Educación Cultural y Artística,7.97,8.83,7.49,8.10,estable,0,1,,0,0,sin_caso,ninguna
+DOC-11,EST-206,3ro BGU,A,Educación Física,8.75,7.28,6.92,7.65,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-206,3ro BGU,A,Estudios Sociales,8.33,7.05,7.37,7.58,baja,1,0,tarea_no_entregada|tendencia_baja,1,0,abierto,ninguna
+DOC-09,EST-206,3ro BGU,A,Inglés,8.38,8.93,8.31,8.54,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-206,3ro BGU,A,Lengua y Literatura,9.67,8.81,8.74,9.07,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-206,3ro BGU,A,Matemática,6.52,8.24,7.61,7.46,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-207,3ro BGU,A,Ciencias Naturales,6.00,6.07,6.10,6.06,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-207,3ro BGU,A,Educación Cultural y Artística,8.17,8.53,7.79,8.16,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-207,3ro BGU,A,Educación Física,7.80,8.69,7.26,7.92,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-207,3ro BGU,A,Estudios Sociales,6.51,6.83,6.88,6.74,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-207,3ro BGU,A,Inglés,7.48,7.72,7.55,7.58,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-207,3ro BGU,A,Lengua y Literatura,7.39,9.97,9.98,9.11,sube,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-207,3ro BGU,A,Matemática,8.88,8.15,7.91,8.31,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-208,3ro BGU,A,Ciencias Naturales,6.22,7.89,6.92,7.01,sube,0,1,nota_baja,4,0,abierto,ninguna
+DOC-13,EST-208,3ro BGU,A,Educación Cultural y Artística,5.87,6.61,5.58,6.02,estable,1,2,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-11,EST-208,3ro BGU,A,Educación Física,5.27,7.53,6.58,6.46,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-07,EST-208,3ro BGU,A,Estudios Sociales,8.05,6.36,7.41,7.27,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-208,3ro BGU,A,Inglés,6.96,6.53,7.49,6.99,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-03,EST-208,3ro BGU,A,Lengua y Literatura,6.76,6.46,6.00,6.41,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-01,EST-208,3ro BGU,A,Matemática,6.62,7.78,6.01,6.80,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-209,3ro BGU,A,Ciencias Naturales,7.03,4.80,6.30,6.04,baja,0,3,nota_baja|promedio_bajo|tendencia_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-13,EST-209,3ro BGU,A,Educación Cultural y Artística,5.63,5.88,5.56,5.69,estable,1,1,nota_baja|tarea_no_entregada|promedio_bajo,4,0,abierto,ninguna
+DOC-11,EST-209,3ro BGU,A,Educación Física,8.83,6.76,6.26,7.28,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-209,3ro BGU,A,Estudios Sociales,4.72,5.75,6.09,5.52,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-09,EST-209,3ro BGU,A,Inglés,6.04,5.91,6.01,5.99,estable,1,0,nota_baja|tarea_no_entregada|promedio_bajo,9,0,vencido,escalar
+DOC-03,EST-209,3ro BGU,A,Lengua y Literatura,6.30,6.44,6.47,6.40,estable,1,3,nota_baja|promedio_bajo|pendientes|faltas_reiteradas,4,0,abierto,ninguna
+DOC-01,EST-209,3ro BGU,A,Matemática,6.95,5.53,7.61,6.70,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-05,EST-210,3ro BGU,A,Ciencias Naturales,7.87,8.84,7.99,8.23,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-210,3ro BGU,A,Educación Cultural y Artística,9.98,10.00,10.00,9.99,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-210,3ro BGU,A,Educación Física,9.45,10.00,10.00,9.82,sube,0,2,,0,0,sin_caso,ninguna
+DOC-07,EST-210,3ro BGU,A,Estudios Sociales,10.00,9.49,9.61,9.70,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-210,3ro BGU,A,Inglés,9.60,10.00,9.19,9.60,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-210,3ro BGU,A,Lengua y Literatura,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-210,3ro BGU,A,Matemática,9.95,10.00,10.00,9.98,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-211,3ro BGU,A,Ciencias Naturales,9.00,8.12,8.28,8.47,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-13,EST-211,3ro BGU,A,Educación Cultural y Artística,10.00,9.92,10.00,9.97,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-211,3ro BGU,A,Educación Física,8.36,9.07,8.33,8.59,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-211,3ro BGU,A,Estudios Sociales,8.87,8.78,6.47,8.04,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-211,3ro BGU,A,Inglés,8.72,8.60,8.55,8.62,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-211,3ro BGU,A,Lengua y Literatura,8.89,7.82,8.37,8.36,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-211,3ro BGU,A,Matemática,9.21,10.00,10.00,9.74,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-212,3ro BGU,A,Ciencias Naturales,7.38,5.75,6.55,6.56,baja,1,1,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-13,EST-212,3ro BGU,A,Educación Cultural y Artística,8.32,7.23,8.16,7.90,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-212,3ro BGU,A,Educación Física,8.11,7.79,7.45,7.78,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-212,3ro BGU,A,Estudios Sociales,6.76,7.15,6.34,6.75,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-09,EST-212,3ro BGU,A,Inglés,6.44,8.12,6.63,7.06,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-03,EST-212,3ro BGU,A,Lengua y Literatura,6.26,7.68,7.01,6.98,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-01,EST-212,3ro BGU,A,Matemática,7.23,6.43,6.70,6.79,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-213,3ro BGU,A,Ciencias Naturales,7.55,7.42,7.71,7.56,estable,0,2,,0,0,sin_caso,ninguna
+DOC-13,EST-213,3ro BGU,A,Educación Cultural y Artística,5.27,7.79,7.70,6.92,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-11,EST-213,3ro BGU,A,Educación Física,7.63,6.75,5.90,6.76,baja,0,2,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-213,3ro BGU,A,Estudios Sociales,9.18,7.78,7.33,8.10,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-213,3ro BGU,A,Inglés,7.47,7.88,7.36,7.57,estable,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-213,3ro BGU,A,Lengua y Literatura,7.52,8.03,7.66,7.74,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-213,3ro BGU,A,Matemática,7.80,7.23,8.15,7.73,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-05,EST-214,3ro BGU,A,Ciencias Naturales,6.90,6.39,7.57,6.95,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-13,EST-214,3ro BGU,A,Educación Cultural y Artística,8.35,9.53,8.18,8.69,estable,1,1,pendientes,0,0,sin_caso,ninguna
+DOC-11,EST-214,3ro BGU,A,Educación Física,7.47,7.40,6.88,7.25,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-07,EST-214,3ro BGU,A,Estudios Sociales,9.36,7.91,8.40,8.56,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-09,EST-214,3ro BGU,A,Inglés,6.90,6.51,8.79,7.40,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-214,3ro BGU,A,Lengua y Literatura,7.45,7.81,7.45,7.57,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-214,3ro BGU,A,Matemática,6.95,6.28,6.44,6.56,baja,0,1,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-215,3ro BGU,A,Ciencias Naturales,7.61,6.18,7.78,7.19,estable,0,0,,0,0,sin_caso,ninguna
+DOC-13,EST-215,3ro BGU,A,Educación Cultural y Artística,7.73,7.97,7.28,7.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-215,3ro BGU,A,Educación Física,7.83,7.99,7.05,7.62,baja,1,0,tendencia_baja|pendientes,0,0,sin_caso,ninguna
+DOC-07,EST-215,3ro BGU,A,Estudios Sociales,6.89,8.28,6.20,7.12,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-215,3ro BGU,A,Inglés,8.65,9.84,9.48,9.32,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-03,EST-215,3ro BGU,A,Lengua y Literatura,7.44,7.42,6.96,7.27,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-01,EST-215,3ro BGU,A,Matemática,6.39,6.96,8.24,7.20,sube,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-216,3ro BGU,A,Ciencias Naturales,6.54,7.15,6.74,6.81,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-13,EST-216,3ro BGU,A,Educación Cultural y Artística,6.19,7.09,9.23,7.50,sube,0,2,,0,0,sin_caso,ninguna
+DOC-11,EST-216,3ro BGU,A,Educación Física,9.77,7.81,8.67,8.75,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-07,EST-216,3ro BGU,A,Estudios Sociales,7.38,8.87,7.53,7.93,estable,0,0,,0,0,sin_caso,ninguna
+DOC-09,EST-216,3ro BGU,A,Inglés,7.55,6.20,6.54,6.76,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-03,EST-216,3ro BGU,A,Lengua y Literatura,7.11,9.07,6.82,7.67,estable,0,1,nota_baja,4,0,abierto,ninguna
+DOC-01,EST-216,3ro BGU,A,Matemática,8.00,8.97,7.71,8.23,estable,0,0,,0,0,sin_caso,ninguna
+DOC-05,EST-217,3ro BGU,A,Ciencias Naturales,7.73,8.03,8.94,8.23,sube,0,1,,0,0,sin_caso,ninguna
+DOC-13,EST-217,3ro BGU,A,Educación Cultural y Artística,8.38,7.75,7.55,7.89,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-11,EST-217,3ro BGU,A,Educación Física,9.79,8.99,9.57,9.45,estable,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-217,3ro BGU,A,Estudios Sociales,8.70,9.48,9.41,9.20,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-09,EST-217,3ro BGU,A,Inglés,6.70,7.45,7.39,7.18,sube,0,0,,0,0,sin_caso,ninguna
+DOC-03,EST-217,3ro BGU,A,Lengua y Literatura,9.94,9.92,9.64,9.83,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-217,3ro BGU,A,Matemática,10.00,10.00,9.45,9.82,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-218,3ro BGU,A,Ciencias Naturales,7.23,6.63,8.10,7.32,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-13,EST-218,3ro BGU,A,Educación Cultural y Artística,8.69,9.11,9.04,8.95,estable,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-218,3ro BGU,A,Educación Física,8.52,8.29,8.31,8.37,estable,0,0,,0,0,sin_caso,ninguna
+DOC-07,EST-218,3ro BGU,A,Estudios Sociales,7.02,7.28,6.86,7.05,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-09,EST-218,3ro BGU,A,Inglés,7.96,8.09,7.21,7.75,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-03,EST-218,3ro BGU,A,Lengua y Literatura,8.26,10.00,7.87,8.71,estable,0,0,,0,0,sin_caso,ninguna
+DOC-01,EST-218,3ro BGU,A,Matemática,8.09,7.88,7.57,7.85,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-05,EST-219,3ro BGU,A,Ciencias Naturales,7.54,6.65,6.40,6.86,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-13,EST-219,3ro BGU,A,Educación Cultural y Artística,7.34,7.94,8.05,7.78,sube,0,0,,0,0,sin_caso,ninguna
+DOC-11,EST-219,3ro BGU,A,Educación Física,6.20,5.31,5.10,5.54,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-07,EST-219,3ro BGU,A,Estudios Sociales,8.00,6.39,6.92,7.10,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-09,EST-219,3ro BGU,A,Inglés,7.24,7.07,6.69,7.00,baja,1,0,nota_baja|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-03,EST-219,3ro BGU,A,Lengua y Literatura,8.48,8.07,7.97,8.17,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-01,EST-219,3ro BGU,A,Matemática,7.68,8.38,6.65,7.57,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-05,EST-220,3ro BGU,A,Ciencias Naturales,9.08,9.97,10.00,9.68,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-13,EST-220,3ro BGU,A,Educación Cultural y Artística,8.90,10.00,10.00,9.63,sube,0,2,,0,0,sin_caso,ninguna
+DOC-11,EST-220,3ro BGU,A,Educación Física,8.63,9.61,10.00,9.41,sube,0,1,,0,0,sin_caso,ninguna
+DOC-07,EST-220,3ro BGU,A,Estudios Sociales,9.47,8.15,9.06,8.89,estable,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-09,EST-220,3ro BGU,A,Inglés,10.00,9.97,10.00,9.99,estable,1,0,tarea_no_entregada,5,0,abierto,ninguna
+DOC-03,EST-220,3ro BGU,A,Lengua y Literatura,9.66,9.79,10.00,9.82,estable,0,1,,0,0,sin_caso,ninguna
+DOC-01,EST-220,3ro BGU,A,Matemática,10.00,10.00,10.00,10.00,estable,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-221,3ro BGU,B,Ciencias Naturales,7.38,7.89,7.80,7.69,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-14,EST-221,3ro BGU,B,Educación Cultural y Artística,8.26,7.93,7.18,7.79,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-221,3ro BGU,B,Educación Física,6.55,7.25,7.91,7.24,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-221,3ro BGU,B,Estudios Sociales,6.19,6.88,7.40,6.82,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-10,EST-221,3ro BGU,B,Inglés,7.07,6.55,6.17,6.60,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-221,3ro BGU,B,Lengua y Literatura,6.52,5.86,7.46,6.61,sube,1,1,promedio_bajo|pendientes,0,0,sin_caso,ninguna
+DOC-02,EST-221,3ro BGU,B,Matemática,6.58,6.41,6.05,6.35,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-06,EST-222,3ro BGU,B,Ciencias Naturales,8.04,9.34,9.71,9.03,sube,1,0,entrega_tardia_olvido|pendientes,0,0,informativo,ninguna
+DOC-14,EST-222,3ro BGU,B,Educación Cultural y Artística,9.17,9.66,10.00,9.61,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-222,3ro BGU,B,Educación Física,9.46,10.00,10.00,9.82,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-222,3ro BGU,B,Estudios Sociales,8.75,8.75,8.83,8.78,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-222,3ro BGU,B,Inglés,9.00,10.00,9.57,9.52,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-222,3ro BGU,B,Lengua y Literatura,9.00,8.95,8.53,8.83,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-222,3ro BGU,B,Matemática,9.74,8.50,10.00,9.41,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-223,3ro BGU,B,Ciencias Naturales,7.59,8.76,7.11,7.82,estable,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-223,3ro BGU,B,Educación Cultural y Artística,8.52,7.76,7.18,7.82,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-12,EST-223,3ro BGU,B,Educación Física,6.56,7.53,7.90,7.33,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-08,EST-223,3ro BGU,B,Estudios Sociales,8.04,7.33,7.57,7.65,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-223,3ro BGU,B,Inglés,8.01,8.20,7.63,7.95,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-223,3ro BGU,B,Lengua y Literatura,7.46,6.53,7.27,7.09,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-02,EST-223,3ro BGU,B,Matemática,9.21,6.89,7.35,7.82,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-224,3ro BGU,B,Ciencias Naturales,7.25,5.81,6.95,6.67,estable,0,3,nota_baja|promedio_bajo|faltas_reiteradas,4,0,abierto,ninguna
+DOC-14,EST-224,3ro BGU,B,Educación Cultural y Artística,8.16,6.30,6.29,6.92,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-224,3ro BGU,B,Educación Física,7.87,7.61,8.34,7.94,estable,0,1,,0,0,sin_caso,ninguna
+DOC-08,EST-224,3ro BGU,B,Estudios Sociales,7.51,7.86,7.60,7.66,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-224,3ro BGU,B,Inglés,7.24,7.91,7.72,7.62,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-224,3ro BGU,B,Lengua y Literatura,8.48,8.39,8.67,8.51,estable,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-224,3ro BGU,B,Matemática,6.79,5.20,6.73,6.24,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-225,3ro BGU,B,Ciencias Naturales,7.09,6.40,6.89,6.79,estable,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-225,3ro BGU,B,Educación Cultural y Artística,7.03,6.12,8.18,7.11,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-225,3ro BGU,B,Educación Física,5.75,5.85,6.30,5.97,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-08,EST-225,3ro BGU,B,Estudios Sociales,3.75,4.94,5.80,4.83,sube,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-10,EST-225,3ro BGU,B,Inglés,4.95,4.16,4.94,4.68,estable,2,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-04,EST-225,3ro BGU,B,Lengua y Literatura,6.83,5.28,6.13,6.08,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-225,3ro BGU,B,Matemática,7.80,7.38,7.23,7.47,baja,0,1,entrega_tardia_olvido|tendencia_baja,0,0,informativo,ninguna
+DOC-06,EST-226,3ro BGU,B,Ciencias Naturales,7.94,6.49,8.07,7.50,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-226,3ro BGU,B,Educación Cultural y Artística,7.31,8.35,7.23,7.63,estable,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-226,3ro BGU,B,Educación Física,7.99,8.23,8.36,8.19,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-226,3ro BGU,B,Estudios Sociales,6.14,7.88,7.77,7.26,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-226,3ro BGU,B,Inglés,6.20,7.14,6.34,6.56,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-04,EST-226,3ro BGU,B,Lengua y Literatura,6.98,5.80,6.67,6.48,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-02,EST-226,3ro BGU,B,Matemática,6.68,5.90,6.38,6.32,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-227,3ro BGU,B,Ciencias Naturales,8.09,9.48,9.57,9.05,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-227,3ro BGU,B,Educación Cultural y Artística,8.49,6.86,8.88,8.08,estable,1,1,pendientes,0,0,sin_caso,ninguna
+DOC-12,EST-227,3ro BGU,B,Educación Física,9.47,10.00,9.62,9.70,estable,0,2,,0,0,sin_caso,ninguna
+DOC-08,EST-227,3ro BGU,B,Estudios Sociales,10.00,10.00,9.07,9.69,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-227,3ro BGU,B,Inglés,9.22,9.10,10.00,9.44,sube,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-227,3ro BGU,B,Lengua y Literatura,10.00,10.00,10.00,10.00,estable,0,2,,0,0,sin_caso,ninguna
+DOC-02,EST-227,3ro BGU,B,Matemática,6.85,8.30,8.52,7.89,sube,0,1,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-06,EST-228,3ro BGU,B,Ciencias Naturales,9.83,8.70,9.36,9.30,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-228,3ro BGU,B,Educación Cultural y Artística,9.02,9.72,10.00,9.58,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-12,EST-228,3ro BGU,B,Educación Física,8.19,8.43,8.51,8.38,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-228,3ro BGU,B,Estudios Sociales,7.96,7.47,8.80,8.08,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-228,3ro BGU,B,Inglés,8.77,8.09,8.31,8.39,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-228,3ro BGU,B,Lengua y Literatura,7.96,6.93,6.69,7.19,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-228,3ro BGU,B,Matemática,8.09,8.72,8.44,8.42,estable,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-06,EST-229,3ro BGU,B,Ciencias Naturales,8.29,7.96,8.05,8.10,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-229,3ro BGU,B,Educación Cultural y Artística,8.07,8.82,9.28,8.72,sube,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-229,3ro BGU,B,Educación Física,8.90,10.00,7.78,8.89,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-229,3ro BGU,B,Estudios Sociales,9.03,8.99,8.05,8.69,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-10,EST-229,3ro BGU,B,Inglés,9.68,7.62,9.11,8.80,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-229,3ro BGU,B,Lengua y Literatura,8.83,7.59,8.48,8.30,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-229,3ro BGU,B,Matemática,9.05,9.06,9.31,9.14,estable,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-230,3ro BGU,B,Ciencias Naturales,5.68,6.02,6.53,6.08,sube,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-230,3ro BGU,B,Educación Cultural y Artística,6.41,6.33,6.56,6.43,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-12,EST-230,3ro BGU,B,Educación Física,6.68,6.21,5.53,6.14,baja,1,0,nota_baja|promedio_bajo|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-08,EST-230,3ro BGU,B,Estudios Sociales,6.77,7.72,6.66,7.05,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-10,EST-230,3ro BGU,B,Inglés,6.43,7.79,5.54,6.59,baja,1,0,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,9,0,vencido,escalar
+DOC-04,EST-230,3ro BGU,B,Lengua y Literatura,5.08,6.09,7.58,6.25,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-02,EST-230,3ro BGU,B,Matemática,6.80,6.98,5.63,6.47,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-231,3ro BGU,B,Ciencias Naturales,7.01,6.37,6.75,6.71,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-231,3ro BGU,B,Educación Cultural y Artística,8.35,7.85,8.50,8.23,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-231,3ro BGU,B,Educación Física,7.65,7.34,7.62,7.54,estable,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-231,3ro BGU,B,Estudios Sociales,8.41,7.17,9.34,8.31,sube,0,0,entrega_tardia_olvido,0,0,informativo,ninguna
+DOC-10,EST-231,3ro BGU,B,Inglés,9.75,7.86,6.99,8.20,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-231,3ro BGU,B,Lengua y Literatura,7.90,7.66,7.22,7.59,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-231,3ro BGU,B,Matemática,6.72,8.10,6.88,7.23,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-06,EST-232,3ro BGU,B,Ciencias Naturales,6.53,7.61,7.31,7.15,sube,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-232,3ro BGU,B,Educación Cultural y Artística,6.42,5.77,7.23,6.47,sube,0,0,promedio_bajo,0,0,sin_caso,ninguna
+DOC-12,EST-232,3ro BGU,B,Educación Física,7.14,7.79,6.44,7.12,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-08,EST-232,3ro BGU,B,Estudios Sociales,5.20,5.37,5.93,5.50,sube,0,0,nota_baja|entrega_tardia_olvido|promedio_bajo,4,0,abierto,ninguna
+DOC-10,EST-232,3ro BGU,B,Inglés,7.75,7.69,7.65,7.70,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-232,3ro BGU,B,Lengua y Literatura,6.75,6.81,7.99,7.18,sube,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-232,3ro BGU,B,Matemática,7.92,7.48,6.21,7.20,baja,1,1,nota_baja|tarea_no_entregada|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-233,3ro BGU,B,Ciencias Naturales,8.91,9.76,9.53,9.40,sube,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-233,3ro BGU,B,Educación Cultural y Artística,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-12,EST-233,3ro BGU,B,Educación Física,8.67,8.57,9.82,9.02,sube,0,0,,0,0,sin_caso,ninguna
+DOC-08,EST-233,3ro BGU,B,Estudios Sociales,10.00,10.00,10.00,10.00,estable,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-233,3ro BGU,B,Inglés,10.00,9.62,10.00,9.87,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-233,3ro BGU,B,Lengua y Literatura,9.36,9.40,10.00,9.59,sube,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-233,3ro BGU,B,Matemática,9.76,9.46,10.00,9.74,estable,0,0,,0,0,sin_caso,ninguna
+DOC-06,EST-234,3ro BGU,B,Ciencias Naturales,7.10,7.74,7.28,7.37,estable,0,0,,0,0,sin_caso,ninguna
+DOC-14,EST-234,3ro BGU,B,Educación Cultural y Artística,7.78,7.63,8.46,7.96,sube,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-12,EST-234,3ro BGU,B,Educación Física,7.48,6.90,7.01,7.13,estable,1,2,pendientes,0,0,sin_caso,ninguna
+DOC-08,EST-234,3ro BGU,B,Estudios Sociales,7.12,8.09,9.84,8.35,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-234,3ro BGU,B,Inglés,7.33,7.03,7.36,7.24,estable,0,0,,0,0,sin_caso,ninguna
+DOC-04,EST-234,3ro BGU,B,Lengua y Literatura,8.03,7.69,7.82,7.85,estable,0,0,,0,0,sin_caso,ninguna
+DOC-02,EST-234,3ro BGU,B,Matemática,8.25,9.12,7.99,8.45,estable,0,1,,0,0,sin_caso,ninguna
+DOC-06,EST-235,3ro BGU,B,Ciencias Naturales,5.29,4.82,6.81,5.64,sube,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-235,3ro BGU,B,Educación Cultural y Artística,6.22,5.65,6.20,6.02,estable,0,2,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-12,EST-235,3ro BGU,B,Educación Física,6.72,6.75,7.37,6.95,sube,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-08,EST-235,3ro BGU,B,Estudios Sociales,5.91,6.10,6.30,6.10,estable,1,0,nota_baja|entrega_tardia_olvido|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-10,EST-235,3ro BGU,B,Inglés,5.93,4.33,4.77,5.01,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-235,3ro BGU,B,Lengua y Literatura,6.63,5.38,5.54,5.85,baja,0,1,nota_baja|entrega_tardia_olvido|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-235,3ro BGU,B,Matemática,7.16,6.44,6.03,6.54,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-236,3ro BGU,B,Ciencias Naturales,7.07,6.64,8.26,7.32,sube,0,2,,0,0,sin_caso,ninguna
+DOC-14,EST-236,3ro BGU,B,Educación Cultural y Artística,8.58,8.27,7.37,8.07,baja,0,3,tendencia_baja|faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-12,EST-236,3ro BGU,B,Educación Física,7.95,7.80,8.37,8.04,estable,0,2,,0,0,sin_caso,ninguna
+DOC-08,EST-236,3ro BGU,B,Estudios Sociales,7.21,7.34,6.28,6.94,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-236,3ro BGU,B,Inglés,8.58,8.95,7.43,8.32,baja,1,0,tendencia_baja|pendientes,0,0,sin_caso,ninguna
+DOC-04,EST-236,3ro BGU,B,Lengua y Literatura,7.55,8.52,8.29,8.12,sube,0,1,,0,0,sin_caso,ninguna
+DOC-02,EST-236,3ro BGU,B,Matemática,6.18,7.52,6.58,6.76,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-06,EST-237,3ro BGU,B,Ciencias Naturales,9.25,9.24,7.36,8.62,baja,0,2,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-237,3ro BGU,B,Educación Cultural y Artística,6.74,8.76,7.53,7.68,sube,0,1,,0,0,sin_caso,ninguna
+DOC-12,EST-237,3ro BGU,B,Educación Física,8.11,6.46,7.41,7.33,baja,0,1,tendencia_baja,0,0,sin_caso,ninguna
+DOC-08,EST-237,3ro BGU,B,Estudios Sociales,7.70,7.38,8.61,7.90,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-237,3ro BGU,B,Inglés,7.16,7.40,6.84,7.13,estable,0,0,nota_baja,4,0,abierto,ninguna
+DOC-04,EST-237,3ro BGU,B,Lengua y Literatura,7.32,5.58,7.33,6.74,estable,0,1,promedio_bajo,0,0,sin_caso,ninguna
+DOC-02,EST-237,3ro BGU,B,Matemática,8.92,8.86,8.42,8.73,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-06,EST-238,3ro BGU,B,Ciencias Naturales,8.59,8.20,7.45,8.08,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-14,EST-238,3ro BGU,B,Educación Cultural y Artística,7.78,7.43,6.86,7.36,baja,0,0,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-238,3ro BGU,B,Educación Física,7.31,6.74,8.64,7.56,sube,0,2,,0,0,sin_caso,ninguna
+DOC-08,EST-238,3ro BGU,B,Estudios Sociales,7.62,7.96,9.17,8.25,sube,0,0,,0,0,sin_caso,ninguna
+DOC-10,EST-238,3ro BGU,B,Inglés,7.94,7.17,6.90,7.34,baja,1,0,nota_baja|entrega_tardia_olvido|tendencia_baja|pendientes,4,0,abierto,ninguna
+DOC-04,EST-238,3ro BGU,B,Lengua y Literatura,9.83,9.09,9.09,9.34,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-02,EST-238,3ro BGU,B,Matemática,7.77,6.92,6.28,6.99,baja,1,1,nota_baja|tarea_no_entregada|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-06,EST-239,3ro BGU,B,Ciencias Naturales,5.22,5.11,6.16,5.50,sube,0,1,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-14,EST-239,3ro BGU,B,Educación Cultural y Artística,8.25,7.79,6.49,7.51,baja,0,1,nota_baja|tendencia_baja,4,0,abierto,ninguna
+DOC-12,EST-239,3ro BGU,B,Educación Física,6.95,6.57,6.64,6.72,estable,0,0,nota_baja|promedio_bajo,4,0,abierto,ninguna
+DOC-08,EST-239,3ro BGU,B,Estudios Sociales,7.79,7.39,8.94,8.04,sube,1,0,pendientes,0,0,sin_caso,ninguna
+DOC-10,EST-239,3ro BGU,B,Inglés,9.06,7.94,7.59,8.20,baja,0,0,tendencia_baja,0,0,sin_caso,ninguna
+DOC-04,EST-239,3ro BGU,B,Lengua y Literatura,7.74,6.21,5.53,6.49,baja,0,2,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-02,EST-239,3ro BGU,B,Matemática,7.52,8.82,7.40,7.91,estable,0,2,,0,0,sin_caso,ninguna
+DOC-06,EST-240,3ro BGU,B,Ciencias Naturales,7.55,7.20,7.43,7.39,estable,0,1,,0,0,sin_caso,ninguna
+DOC-14,EST-240,3ro BGU,B,Educación Cultural y Artística,6.80,7.93,6.20,6.98,baja,0,3,nota_baja|promedio_bajo|tendencia_baja|faltas_reiteradas,4,0,abierto,ninguna
+DOC-12,EST-240,3ro BGU,B,Educación Física,6.02,6.71,6.44,6.39,estable,1,0,nota_baja|promedio_bajo|pendientes,4,0,abierto,ninguna
+DOC-08,EST-240,3ro BGU,B,Estudios Sociales,7.47,5.81,6.48,6.59,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-10,EST-240,3ro BGU,B,Inglés,6.96,7.37,6.26,6.86,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna
+DOC-04,EST-240,3ro BGU,B,Lengua y Literatura,7.99,7.01,7.93,7.64,estable,0,3,faltas_reiteradas,0,0,sin_caso,ninguna
+DOC-02,EST-240,3ro BGU,B,Matemática,7.67,6.60,4.98,6.42,baja,0,0,nota_baja|promedio_bajo|tendencia_baja,4,0,abierto,ninguna

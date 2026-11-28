@@ -1,0 +1,398 @@
+{
+  "hoy": "2026-01-15",
+  "docente": "DOC-01",
+  "curso": "10mo EGB",
+  "paralelo": "A",
+  "materia": "Matemática",
+  "est": {
+    "A": "EST-096",
+    "B": "EST-100",
+    "C": "EST-093",
+    "D": "EST-092"
+  },
+  "nota": "Datos sintéticos. Escenario de DOC-01 Matemática en 10mo EGB A, el peor grupo del docente. A, B y D tienen una tarea pendiente dentro del plazo de 5 días hábiles (A día 4, B día 5, D día 2); su caso está abierto y el borrador al estudiante queda pendiente de aprobación. C está en nivel padre y vencido: propone DECE (plantilla neutra, sin IA, requiere confirmar:true). Los borradores usan solo códigos EST, sin nombres.",
+  "promedios_grupos_matematica_doc01": [
+    {
+      "curso": "10mo EGB",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "promedio": 6.923
+    },
+    {
+      "curso": "1ro BGU",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "promedio": 7.33
+    },
+    {
+      "curso": "2do BGU",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "promedio": 7.552
+    },
+    {
+      "curso": "8vo EGB",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "promedio": 7.599
+    },
+    {
+      "curso": "9no EGB",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "promedio": 7.991
+    },
+    {
+      "curso": "3ro BGU",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "promedio": 8.034
+    }
+  ],
+  "peor_grupo": {
+    "curso": "10mo EGB",
+    "paralelo": "A",
+    "promedio": 6.923
+  },
+  "mejor_grupo": {
+    "curso": "3ro BGU",
+    "paralelo": "A",
+    "promedio": 8.034
+  },
+  "casos": [
+    {
+      "docente": "DOC-01",
+      "caso_id": "C-001",
+      "est": "EST-096",
+      "curso": "10mo EGB",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "motivo": "tarea_no_entregada",
+      "evidencia": "{\"evento\":\"2026-01-09\",\"tarea_id\":\"T-013438\"}",
+      "explicacion": "Tarea no entregada en Matemática (ultima nota 7,19), 3 pendientes, día 4 de 5",
+      "fecha_inicio": "2026-01-15",
+      "fecha_limite": "2026-01-16",
+      "dia_plazo": 4,
+      "nota_maxima": 10,
+      "nivel": 0,
+      "estado": "abierto",
+      "propuesta": "ninguna",
+      "borrador_texto": "Hola, EST-096. Soy tu docente de Matemática. Vimos que la tarea con fecha límite del viernes 9 de enero aún no está entregada, y todavía estás a tiempo: puedes entregarla hasta el viernes 16 de enero. Si la entregas en ese plazo, te pones al día sin que el caso avance. Si algo te está dificultando hacerla, cuéntamelo y buscamos juntos cómo apoyarte. Gracias.",
+      "borrador_para": "estudiante",
+      "borrador_origen": "precalculado",
+      "borrador_estado": "pendiente",
+      "payload_ia": "{\"est\":\"EST-096\",\"materia\":\"Matemática\",\"motivo\":\"tarea_no_entregada\",\"notas\":[6.87,8.13,7.19],\"pendientes\":3,\"dia_plazo\":4}",
+      "actualizado": "2026-01-15T08:00:00-05:00"
+    },
+    {
+      "docente": "DOC-01",
+      "caso_id": "C-002",
+      "est": "EST-100",
+      "curso": "10mo EGB",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "motivo": "tarea_no_entregada",
+      "evidencia": "{\"evento\":\"2026-01-08\",\"tarea_id\":\"T-013998\"}",
+      "explicacion": "Tarea no entregada en Matemática (ultima nota 7,04), 3 pendientes, día 5 de 5",
+      "fecha_inicio": "2026-01-15",
+      "fecha_limite": "2026-01-15",
+      "dia_plazo": 5,
+      "nota_maxima": 10,
+      "nivel": 0,
+      "estado": "abierto",
+      "propuesta": "ninguna",
+      "borrador_texto": "Hola, EST-100. Soy tu docente de Matemática. Vimos que la tarea con fecha límite del jueves 8 de enero aún no está entregada, y todavía estás a tiempo: puedes entregarla hasta el jueves 15 de enero. Si la entregas en ese plazo, te pones al día sin que el caso avance. Si algo te está dificultando hacerla, cuéntamelo y buscamos juntos cómo apoyarte. Gracias.",
+      "borrador_para": "estudiante",
+      "borrador_origen": "precalculado",
+      "borrador_estado": "pendiente",
+      "payload_ia": "{\"est\":\"EST-100\",\"materia\":\"Matemática\",\"motivo\":\"tarea_no_entregada\",\"notas\":[4.99,4.87,7.04],\"pendientes\":3,\"dia_plazo\":5}",
+      "actualizado": "2026-01-15T08:00:00-05:00"
+    },
+    {
+      "docente": "DOC-01",
+      "caso_id": "C-003",
+      "est": "EST-093",
+      "curso": "10mo EGB",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "motivo": "tarea_no_entregada",
+      "evidencia": "{\"evento\":\"2025-12-10\",\"tarea_id\":\"T-013014\"}",
+      "explicacion": "Tarea no entregada en Matemática (ultima nota 8,09), 2 pendientes, día 6 de 5",
+      "fecha_inicio": "2026-01-08",
+      "fecha_limite": "2026-01-14",
+      "dia_plazo": 6,
+      "nota_maxima": 10,
+      "nivel": 3,
+      "estado": "vencido",
+      "propuesta": "dece",
+      "borrador_texto": "Se solicita su acompañamiento para el seguimiento académico del estudiante EST-093 en Matemática. Detalle: 1 entregas pendientes. Fecha: jueves 15 de enero.",
+      "borrador_para": "dece",
+      "borrador_origen": "precalculado",
+      "borrador_estado": "pendiente",
+      "payload_ia": "",
+      "actualizado": "2026-01-15T08:00:00-05:00"
+    },
+    {
+      "docente": "DOC-01",
+      "caso_id": "C-004",
+      "est": "EST-092",
+      "curso": "10mo EGB",
+      "paralelo": "A",
+      "materia": "Matemática",
+      "motivo": "tarea_no_entregada",
+      "evidencia": "{\"evento\":\"2026-01-13\",\"tarea_id\":\"T-012879\"}",
+      "explicacion": "Tarea no entregada en Matemática (ultima nota 8,21), 2 pendientes, día 2 de 5",
+      "fecha_inicio": "2026-01-15",
+      "fecha_limite": "2026-01-20",
+      "dia_plazo": 2,
+      "nota_maxima": 10,
+      "nivel": 0,
+      "estado": "abierto",
+      "propuesta": "ninguna",
+      "borrador_texto": "Hola, EST-092. Soy tu docente de Matemática. Vimos que la tarea con fecha límite del martes 13 de enero aún no está entregada, y todavía estás a tiempo: puedes entregarla hasta el martes 20 de enero. Si la entregas en ese plazo, te pones al día sin que el caso avance. Si algo te está dificultando hacerla, cuéntamelo y buscamos juntos cómo apoyarte. Gracias.",
+      "borrador_para": "estudiante",
+      "borrador_origen": "precalculado",
+      "borrador_estado": "pendiente",
+      "payload_ia": "{\"est\":\"EST-092\",\"materia\":\"Matemática\",\"motivo\":\"tarea_no_entregada\",\"notas\":[7.07,7.79,8.21],\"pendientes\":2,\"dia_plazo\":2}",
+      "actualizado": "2026-01-15T08:00:00-05:00"
+    }
+  ],
+  "bitacora": [
+    {
+      "ts": "2026-01-15T08:00:00-05:00",
+      "caso_id": "C-001",
+      "actor": "sistema",
+      "accion": "detectar",
+      "detalle": "Caso abierto: tarea no entregada con límite 2026-01-09"
+    },
+    {
+      "ts": "2026-01-15T08:00:00-05:00",
+      "caso_id": "C-002",
+      "actor": "sistema",
+      "accion": "detectar",
+      "detalle": "Caso abierto: tarea no entregada con límite 2026-01-08"
+    },
+    {
+      "ts": "2026-01-15T08:00:00-05:00",
+      "caso_id": "C-004",
+      "actor": "sistema",
+      "accion": "detectar",
+      "detalle": "Caso abierto: tarea no entregada con límite 2026-01-13"
+    },
+    {
+      "ts": "2025-12-15T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "sistema",
+      "accion": "detectar",
+      "detalle": "Caso abierto: tarea no entregada con límite 2025-12-10"
+    },
+    {
+      "ts": "2025-12-15T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "docente",
+      "accion": "aprobar",
+      "detalle": "Mensaje al estudiante aprobado y enviado (nivel 0 docente)"
+    },
+    {
+      "ts": "2025-12-22T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "docente",
+      "accion": "confirmar_escalar",
+      "detalle": "Plazo vencido; escala a mentoría (nivel 1)"
+    },
+    {
+      "ts": "2025-12-22T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "docente",
+      "accion": "aprobar",
+      "detalle": "Mensaje a mentoría aprobado y enviado"
+    },
+    {
+      "ts": "2025-12-30T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "docente",
+      "accion": "confirmar_escalar",
+      "detalle": "Plazo vencido; escala a coordinación (nivel 2)"
+    },
+    {
+      "ts": "2025-12-30T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "docente",
+      "accion": "aprobar",
+      "detalle": "Mensaje a coordinación aprobado y enviado"
+    },
+    {
+      "ts": "2026-01-07T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "docente",
+      "accion": "confirmar_escalar",
+      "detalle": "Plazo vencido; escala a padre (nivel 3)"
+    },
+    {
+      "ts": "2026-01-07T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "docente",
+      "accion": "aprobar",
+      "detalle": "Mensaje a la familia aprobado y enviado"
+    },
+    {
+      "ts": "2026-01-15T08:00:00-05:00",
+      "caso_id": "C-003",
+      "actor": "sistema",
+      "accion": "vencido",
+      "detalle": "Plazo vencido en nivel padre; se propone derivar a DECE (requiere confirmar)"
+    }
+  ],
+  "borradores_por_nivel": {
+    "C-001": {
+      "nivel0_estudiante": {
+        "para": "estudiante",
+        "texto": "Hola, EST-096. Soy tu docente de Matemática. Vimos que la tarea con fecha límite del viernes 9 de enero aún no está entregada, y todavía estás a tiempo: puedes entregarla hasta el viernes 16 de enero. Si la entregas en ese plazo, te pones al día sin que el caso avance. Si algo te está dificultando hacerla, cuéntamelo y buscamos juntos cómo apoyarte. Gracias."
+      },
+      "nivel1_mentoria": {
+        "para": "mentoria",
+        "texto": "Hola, equipo de mentoría. Les escribo para pedir su acompañamiento con EST-096 en Matemática: la tarea con fecha límite del viernes 9 de enero sigue sin entregarse y terminó el plazo de 5 días hábiles. Agradecería que conversen con el estudiante para conocer cómo se siente y qué apoyo necesita. Quedo a disposición para coordinar."
+      },
+      "nivel2_coordinacion": {
+        "para": "coordinacion",
+        "texto": "Hola, coordinación académica. Compartimos el seguimiento de EST-096 en Matemática: tras el aviso al estudiante y el acompañamiento de mentoría, la tarea con fecha límite del viernes 9 de enero continúa pendiente. Pedimos su orientación para definir una ruta de recuperación y los apoyos disponibles. Gracias por su ayuda."
+      },
+      "nivel3_padre": {
+        "para": "padre",
+        "texto": "Estimada familia de EST-096: les escribimos con respeto y con ánimo de colaborar. En Matemática, una tarea con fecha límite del viernes 9 de enero sigue pendiente, a pesar del acompañamiento del colegio. Queremos conocer su mirada y acordar juntos cómo apoyar al estudiante. Pueden responder este mensaje o proponernos un horario para conversar. Gracias por su confianza."
+      },
+      "nivel4_dece": {
+        "para": "dece",
+        "texto": "Se solicita su acompañamiento para el seguimiento académico del estudiante EST-096 en Matemática. Detalle: 1 entregas pendientes. Fecha: jueves 15 de enero."
+      }
+    },
+    "C-002": {
+      "nivel0_estudiante": {
+        "para": "estudiante",
+        "texto": "Hola, EST-100. Soy tu docente de Matemática. Vimos que la tarea con fecha límite del jueves 8 de enero aún no está entregada, y todavía estás a tiempo: puedes entregarla hasta el jueves 15 de enero. Si la entregas en ese plazo, te pones al día sin que el caso avance. Si algo te está dificultando hacerla, cuéntamelo y buscamos juntos cómo apoyarte. Gracias."
+      },
+      "nivel1_mentoria": {
+        "para": "mentoria",
+        "texto": "Hola, equipo de mentoría. Les escribo para pedir su acompañamiento con EST-100 en Matemática: la tarea con fecha límite del jueves 8 de enero sigue sin entregarse y terminó el plazo de 5 días hábiles. Agradecería que conversen con el estudiante para conocer cómo se siente y qué apoyo necesita. Quedo a disposición para coordinar."
+      },
+      "nivel2_coordinacion": {
+        "para": "coordinacion",
+        "texto": "Hola, coordinación académica. Compartimos el seguimiento de EST-100 en Matemática: tras el aviso al estudiante y el acompañamiento de mentoría, la tarea con fecha límite del jueves 8 de enero continúa pendiente. Pedimos su orientación para definir una ruta de recuperación y los apoyos disponibles. Gracias por su ayuda."
+      },
+      "nivel3_padre": {
+        "para": "padre",
+        "texto": "Estimada familia de EST-100: les escribimos con respeto y con ánimo de colaborar. En Matemática, una tarea con fecha límite del jueves 8 de enero sigue pendiente, a pesar del acompañamiento del colegio. Queremos conocer su mirada y acordar juntos cómo apoyar al estudiante. Pueden responder este mensaje o proponernos un horario para conversar. Gracias por su confianza."
+      },
+      "nivel4_dece": {
+        "para": "dece",
+        "texto": "Se solicita su acompañamiento para el seguimiento académico del estudiante EST-100 en Matemática. Detalle: 1 entregas pendientes. Fecha: jueves 15 de enero."
+      }
+    },
+    "C-003": {
+      "nivel0_estudiante": {
+        "para": "estudiante",
+        "texto": "Hola, EST-093. Soy tu docente de Matemática. Vimos que la tarea con fecha límite del miércoles 10 de diciembre aún no está entregada, y todavía estás a tiempo: puedes entregarla hasta el miércoles 17 de diciembre. Si la entregas en ese plazo, te pones al día sin que el caso avance. Si algo te está dificultando hacerla, cuéntamelo y buscamos juntos cómo apoyarte. Gracias."
+      },
+      "nivel1_mentoria": {
+        "para": "mentoria",
+        "texto": "Hola, equipo de mentoría. Les escribo para pedir su acompañamiento con EST-093 en Matemática: la tarea con fecha límite del miércoles 10 de diciembre sigue sin entregarse y terminó el plazo de 5 días hábiles. Agradecería que conversen con el estudiante para conocer cómo se siente y qué apoyo necesita. Quedo a disposición para coordinar."
+      },
+      "nivel2_coordinacion": {
+        "para": "coordinacion",
+        "texto": "Hola, coordinación académica. Compartimos el seguimiento de EST-093 en Matemática: tras el aviso al estudiante y el acompañamiento de mentoría, la tarea con fecha límite del miércoles 10 de diciembre continúa pendiente. Pedimos su orientación para definir una ruta de recuperación y los apoyos disponibles. Gracias por su ayuda."
+      },
+      "nivel3_padre": {
+        "para": "padre",
+        "texto": "Estimada familia de EST-093: les escribimos con respeto y con ánimo de colaborar. En Matemática, una tarea con fecha límite del miércoles 10 de diciembre sigue pendiente, a pesar del acompañamiento del colegio. Queremos conocer su mirada y acordar juntos cómo apoyar al estudiante. Pueden responder este mensaje o proponernos un horario para conversar. Gracias por su confianza."
+      },
+      "nivel4_dece": {
+        "para": "dece",
+        "texto": "Se solicita su acompañamiento para el seguimiento académico del estudiante EST-093 en Matemática. Detalle: 1 entregas pendientes. Fecha: jueves 15 de enero."
+      }
+    },
+    "C-004": {
+      "nivel0_estudiante": {
+        "para": "estudiante",
+        "texto": "Hola, EST-092. Soy tu docente de Matemática. Vimos que la tarea con fecha límite del martes 13 de enero aún no está entregada, y todavía estás a tiempo: puedes entregarla hasta el martes 20 de enero. Si la entregas en ese plazo, te pones al día sin que el caso avance. Si algo te está dificultando hacerla, cuéntamelo y buscamos juntos cómo apoyarte. Gracias."
+      },
+      "nivel1_mentoria": {
+        "para": "mentoria",
+        "texto": "Hola, equipo de mentoría. Les escribo para pedir su acompañamiento con EST-092 en Matemática: la tarea con fecha límite del martes 13 de enero sigue sin entregarse y terminó el plazo de 5 días hábiles. Agradecería que conversen con el estudiante para conocer cómo se siente y qué apoyo necesita. Quedo a disposición para coordinar."
+      },
+      "nivel2_coordinacion": {
+        "para": "coordinacion",
+        "texto": "Hola, coordinación académica. Compartimos el seguimiento de EST-092 en Matemática: tras el aviso al estudiante y el acompañamiento de mentoría, la tarea con fecha límite del martes 13 de enero continúa pendiente. Pedimos su orientación para definir una ruta de recuperación y los apoyos disponibles. Gracias por su ayuda."
+      },
+      "nivel3_padre": {
+        "para": "padre",
+        "texto": "Estimada familia de EST-092: les escribimos con respeto y con ánimo de colaborar. En Matemática, una tarea con fecha límite del martes 13 de enero sigue pendiente, a pesar del acompañamiento del colegio. Queremos conocer su mirada y acordar juntos cómo apoyar al estudiante. Pueden responder este mensaje o proponernos un horario para conversar. Gracias por su confianza."
+      },
+      "nivel4_dece": {
+        "para": "dece",
+        "texto": "Se solicita su acompañamiento para el seguimiento académico del estudiante EST-092 en Matemática. Detalle: 1 entregas pendientes. Fecha: jueves 15 de enero."
+      }
+    }
+  },
+  "casos_detectados_por_reglas": [
+    {
+      "est": "EST-082",
+      "motivo": "nota_baja",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-083",
+      "motivo": "nota_baja",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-086",
+      "motivo": "nota_baja",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-088",
+      "motivo": "nota_baja",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-089",
+      "motivo": "nota_baja",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-092",
+      "motivo": "tarea_no_entregada",
+      "fecha_evento": "2026-01-13",
+      "dia_plazo": 2
+    },
+    {
+      "est": "EST-094",
+      "motivo": "nota_baja",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-096",
+      "motivo": "tarea_no_entregada",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-099",
+      "motivo": "nota_baja",
+      "fecha_evento": "2026-01-09",
+      "dia_plazo": 4
+    },
+    {
+      "est": "EST-100",
+      "motivo": "tarea_no_entregada",
+      "fecha_evento": "2026-01-08",
+      "dia_plazo": 5
+    }
+  ]
+}
