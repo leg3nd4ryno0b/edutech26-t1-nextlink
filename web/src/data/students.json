@@ -1,0 +1,14 @@
+[
+ {"code":"EST-001","group":"8.º A","subject":"Matemática","grade":6.2,"absences":3,"trend":"bajando","status":"attention","reason":"Rendimiento y asistencia","day":3,"grades":[6.2,8.1,7.4,8.6,9]},
+ {"code":"EST-002","group":"9.º B","subject":"Lengua y Literatura","grade":5.8,"absences":2,"trend":"bajando","status":"attention","reason":"Bajo rendimiento","day":2,"grades":[7.5,5.8,8,7.2,8.5]},
+ {"code":"EST-003","group":"8.º A","subject":"Ciencias Naturales","grade":6.5,"absences":4,"trend":"bajando","status":"attention","reason":"Faltas recurrentes","day":4,"grades":[7,7.3,6.5,8,8.4]},
+ {"code":"EST-004","group":"10.º A","subject":"Matemática","grade":5.4,"absences":1,"trend":"bajando","status":"attention","reason":"Bajo rendimiento","day":1,"grades":[5.4,7.8,7.2,8.1,9]},
+ {"code":"EST-005","group":"9.º A","subject":"Estudios Sociales","grade":6.8,"absences":3,"trend":"bajando","status":"attention","reason":"Entregas pendientes","day":3,"grades":[7.2,8,7.6,6.8,8.8]},
+ {"code":"EST-006","group":"8.º B","subject":"Matemática","grade":7.1,"absences":2,"trend":"estable","status":"following","reason":"Plan de refuerzo activo","day":3,"grades":[7.1,8,7.4,8.2,8.7]},
+ {"code":"EST-007","group":"9.º B","subject":"Inglés","grade":7.3,"absences":1,"trend":"mejorando","status":"following","reason":"Seguimiento de tareas","day":2,"grades":[8,7.5,7.8,8,7.3]},
+ {"code":"EST-008","group":"10.º A","subject":"Ciencias Naturales","grade":7,"absences":2,"trend":"estable","status":"following","reason":"Plan de refuerzo activo","day":4,"grades":[7.8,8,7,8.3,8.6]},
+ {"code":"EST-009","group":"8.º A","subject":"Lengua y Literatura","grade":7.4,"absences":1,"trend":"mejorando","status":"following","reason":"Seguimiento de tareas","day":2,"grades":[8,7.4,8.2,7.9,9]},
+ {"code":"EST-010","group":"9.º A","subject":"Matemática","grade":8.2,"absences":0,"trend":"mejorando","status":"recovered","reason":"Objetivo alcanzado","day":5,"grades":[8.2,8.5,8,8.6,9]},
+ {"code":"EST-011","group":"8.º B","subject":"Inglés","grade":8.5,"absences":0,"trend":"mejorando","status":"recovered","reason":"Objetivo alcanzado","day":5,"grades":[8,8.6,8.2,8,8.5]},
+ {"code":"EST-012","group":"10.º A","subject":"Estudios Sociales","grade":8.1,"absences":1,"trend":"mejorando","status":"recovered","reason":"Objetivo alcanzado","day":5,"grades":[8.3,8,8.6,8.1,9]}
+]

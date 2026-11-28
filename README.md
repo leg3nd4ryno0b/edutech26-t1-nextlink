@@ -45,7 +45,7 @@ Resumen de las entrevistas: [`docs/entrevistas/resumen.md`](docs/entrevistas/res
 > **Estado (sábado madrugada):**
 > - ✅ **En este repo** (`npm test`, 70 pruebas): reglas de detección, generador de datos sintéticos, base de conocimiento y buscador, lógica del panel (`src/panel.mjs`) y workflow de aprobación (`n8n/W-aprobar.json`).
 > - ✅ **En n8n Cloud:** inicio de sesión del docente (`W-login`, contraseña con hash PBKDF2 y token de 8 h) y agente del docente (`W-agente-web`), que valida el token antes de responder. _Pendiente exportarlos a `n8n/`._
-> - ✅ **Web del docente:** repositorio aparte conectado a Lovable ([eight-academy-student-studio](https://github.com/Cristopher5917K/eight-academy-student-studio)), con pantalla de acceso y chat conectados a n8n.
+> - ✅ **Web del docente:** código en [`web/`](web/) (copia del proyecto de Lovable `eight-academy-student-studio`, commit 97c4e53). Incluye inicio de sesión, Hoy, lista de Estudiantes con filtros, ficha, asistente y mensajes por aprobar. Para correrla: `cd web && npm install && npm run dev`.
 > - ✅ **Base académica en Azure SQL Database** (`NextLinkSeguimiento`): modelo, datos sintéticos, procedimientos por docente y los 3 casos de la demo. Conexión y scripts en [`sqlserver/`](sqlserver/README.md).
 > - 🛠️ **En construcción:** webhook del panel sobre la base (n8n ya se conecta a Azure SQL), las pantallas de la web con datos reales y el MCP.
 > - 📁 `alternativas/supabase/` es una **propuesta alternativa, no usada** (PostgreSQL con permisos por docente). La base elegida es SQL Server.
