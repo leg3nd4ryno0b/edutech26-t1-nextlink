@@ -1,0 +1,9 @@
+{
+  "name": "edutech26-t1-nextlink",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"src/*.test.mjs\"",
+    "build:panel": "node src/build-panel.mjs"
+  }
+}
